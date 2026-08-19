@@ -1,0 +1,4706 @@
+{
+  "S1Q01": {
+    "id": "S1Q01",
+    "label": "Identifiant personnel",
+    "n_total": 36,
+    "n_analysable": 34,
+    "n_evitement": 0,
+    "n_hors_sujet": 2,
+    "n_sarcasme": 0,
+    "taux_reponse_valide": 0.944,
+    "word_frequencies": [
+      {
+        "word": "ajs",
+        "freq": 1
+      },
+      {
+        "word": "yely",
+        "freq": 1
+      },
+      {
+        "word": "abeille",
+        "freq": 1
+      },
+      {
+        "word": "sabine",
+        "freq": 1
+      },
+      {
+        "word": "najb",
+        "freq": 1
+      },
+      {
+        "word": "monster",
+        "freq": 1
+      },
+      {
+        "word": "kaido",
+        "freq": 1
+      },
+      {
+        "word": "michel",
+        "freq": 1
+      },
+      {
+        "word": "rytgggy",
+        "freq": 1
+      },
+      {
+        "word": "dwfm",
+        "freq": 1
+      },
+      {
+        "word": "ghost",
+        "freq": 1
+      },
+      {
+        "word": "nor",
+        "freq": 1
+      }
+    ],
+    "qualite_distribution": {
+      "V_courte": 34,
+      "NR2_hors_sujet": 2
+    },
+    "sentiment_distribution": {
+      "positif": {
+        "n": 0,
+        "pct": 0
+      },
+      "négatif": {
+        "n": 0,
+        "pct": 0
+      },
+      "neutre": {
+        "n": 36,
+        "pct": 1
+      }
+    },
+    "categorie_distribution": {},
+    "longueur_stats": {
+      "moyenne": 1,
+      "max": 2,
+      "min": 1,
+      "distribution": {
+        "1": 33,
+        "2": 1
+      }
+    },
+    "verbatims": {
+      "V_riche": [],
+      "V_standard": [],
+      "NR3_sarcasme": []
+    }
+  },
+  "S2Q01": {
+    "id": "S2Q01",
+    "label": "Centres d'intérêt",
+    "n_total": 36,
+    "n_analysable": 36,
+    "n_evitement": 0,
+    "n_hors_sujet": 0,
+    "n_sarcasme": 0,
+    "taux_reponse_valide": 1,
+    "word_frequencies": [
+      {
+        "word": "lecture",
+        "freq": 10
+      },
+      {
+        "word": "musique",
+        "freq": 10
+      },
+      {
+        "word": "football",
+        "freq": 7
+      },
+      {
+        "word": "jeux",
+        "freq": 5
+      },
+      {
+        "word": "aime",
+        "freq": 4
+      },
+      {
+        "word": "sport",
+        "freq": 4
+      },
+      {
+        "word": "films",
+        "freq": 4
+      },
+      {
+        "word": "vidéos",
+        "freq": 3
+      },
+      {
+        "word": "animés",
+        "freq": 3
+      },
+      {
+        "word": "cours",
+        "freq": 3
+      },
+      {
+        "word": "séries",
+        "freq": 3
+      },
+      {
+        "word": "beaucoup",
+        "freq": 3
+      },
+      {
+        "word": "général",
+        "freq": 2
+      },
+      {
+        "word": "sorties",
+        "freq": 2
+      },
+      {
+        "word": "footing",
+        "freq": 2
+      },
+      {
+        "word": "basketball",
+        "freq": 2
+      },
+      {
+        "word": "mangas",
+        "freq": 2
+      },
+      {
+        "word": "nouvelles",
+        "freq": 2
+      },
+      {
+        "word": "technologies",
+        "freq": 2
+      },
+      {
+        "word": "documentaires",
+        "freq": 2
+      },
+      {
+        "word": "dehors",
+        "freq": 2
+      },
+      {
+        "word": "suivre",
+        "freq": 2
+      },
+      {
+        "word": "cinéma",
+        "freq": 2
+      },
+      {
+        "word": "danse",
+        "freq": 2
+      },
+      {
+        "word": "business",
+        "freq": 1
+      },
+      {
+        "word": "dessin",
+        "freq": 1
+      },
+      {
+        "word": "art",
+        "freq": 1
+      },
+      {
+        "word": "series",
+        "freq": 1
+      },
+      {
+        "word": "cuisine",
+        "freq": 1
+      },
+      {
+        "word": "ciné",
+        "freq": 1
+      },
+      {
+        "word": "recherche",
+        "freq": 1
+      },
+      {
+        "word": "personnel",
+        "freq": 1
+      },
+      {
+        "word": "tennis",
+        "freq": 1
+      },
+      {
+        "word": "etc",
+        "freq": 1
+      },
+      {
+        "word": "amicales",
+        "freq": 1
+      },
+      {
+        "word": "sommeil",
+        "freq": 1
+      },
+      {
+        "word": "sociétés",
+        "freq": 1
+      },
+      {
+        "word": "scrabble",
+        "freq": 1
+      },
+      {
+        "word": "échec",
+        "freq": 1
+      },
+      {
+        "word": "monopoly",
+        "freq": 1
+      },
+      {
+        "word": "parlent",
+        "freq": 1
+      },
+      {
+        "word": "principaux",
+        "freq": 1
+      },
+      {
+        "word": "centres",
+        "freq": 1
+      },
+      {
+        "word": "intérêt",
+        "freq": 1
+      },
+      {
+        "word": "automobile",
+        "freq": 1
+      },
+      {
+        "word": "passion",
+        "freq": 1
+      },
+      {
+        "word": "formule",
+        "freq": 1
+      },
+      {
+        "word": "motogp",
+        "freq": 1
+      },
+      {
+        "word": "ainsi",
+        "freq": 1
+      },
+      {
+        "word": "sports",
+        "freq": 1
+      }
+    ],
+    "qualite_distribution": {
+      "V_courte": 21,
+      "V_standard": 12,
+      "V_riche": 3
+    },
+    "sentiment_distribution": {
+      "positif": {
+        "n": 3,
+        "pct": 0.083
+      },
+      "négatif": {
+        "n": 1,
+        "pct": 0.028
+      },
+      "neutre": {
+        "n": 32,
+        "pct": 0.889
+      }
+    },
+    "categorie_distribution": {},
+    "longueur_stats": {
+      "moyenne": 6.7,
+      "max": 38,
+      "min": 1,
+      "distribution": {
+        "1": 5,
+        "2": 8,
+        "3": 6,
+        "4": 2,
+        "5": 4,
+        "6": 1,
+        "7": 1,
+        "8": 2,
+        "10": 1,
+        "11": 1,
+        "16": 2,
+        "25": 1,
+        "28": 1,
+        "38": 1
+      }
+    },
+    "verbatims": {
+      "V_riche": [
+        {
+          "S2Q01_texte_brut": "J'aime les sport en général (football, tennis, basketball, etc); j'aime aussi la musique, la lecture, les animés et mangas et les nouvelles technologies."
+        },
+        {
+          "S2Q01_texte_brut": "Mes principaux centres d'intérêt en dehors des cours sont le sport automobile, avec une passion pour la Formule 1 et la MotoGP, ainsi que les sports de combat et collectifs, notamment le MMA et le basket-ball."
+        },
+        {
+          "S2Q01_texte_brut": "Je m'intéresse beaucoup aux jeux vidéos et à la découverte de nouvelles technologies surtout sur l'IA. J'essaie d'apprendre deux trois trucs à l'occasion."
+        }
+      ],
+      "V_standard": [
+        {
+          "S2Q01_texte_brut": "Lecture, Dessin ( Art en général) et musique"
+        },
+        {
+          "S2Q01_texte_brut": "Football, sorties, jeux vidéos, series"
+        },
+        {
+          "S2Q01_texte_brut": "Cuisine, footing, musique et ciné"
+        },
+        {
+          "S2Q01_texte_brut": "Les mangas/animés, les documentaires, les sorties amicales"
+        },
+        {
+          "S2Q01_texte_brut": "En dehors des cours j'aime les jeux de sociétés comme scrabble, jeux d'échec, monopoly..."
+        }
+      ],
+      "NR3_sarcasme": []
+    }
+  },
+  "S2Q02": {
+    "id": "S2Q02",
+    "label": "Seul ou en équipe ?",
+    "n_total": 36,
+    "n_analysable": 36,
+    "n_evitement": 0,
+    "n_hors_sujet": 0,
+    "n_sarcasme": 0,
+    "taux_reponse_valide": 1,
+    "word_frequencies": [
+      {
+        "word": "équipe",
+        "freq": 21
+      },
+      {
+        "word": "seul",
+        "freq": 19
+      },
+      {
+        "word": "travailler",
+        "freq": 12
+      },
+      {
+        "word": "préfère",
+        "freq": 9
+      },
+      {
+        "word": "permet",
+        "freq": 7
+      },
+      {
+        "word": "autres",
+        "freq": 6
+      },
+      {
+        "word": "mieux",
+        "freq": 6
+      },
+      {
+        "word": "idées",
+        "freq": 5
+      },
+      {
+        "word": "deux",
+        "freq": 5
+      },
+      {
+        "word": "travaille",
+        "freq": 4
+      },
+      {
+        "word": "cela",
+        "freq": 4
+      },
+      {
+        "word": "seule",
+        "freq": 4
+      },
+      {
+        "word": "suis",
+        "freq": 4
+      },
+      {
+        "word": "pas",
+        "freq": 4
+      },
+      {
+        "word": "groupe",
+        "freq": 3
+      },
+      {
+        "word": "vite",
+        "freq": 2
+      },
+      {
+        "word": "temps",
+        "freq": 2
+      },
+      {
+        "word": "demande",
+        "freq": 2
+      },
+      {
+        "word": "travail",
+        "freq": 2
+      },
+      {
+        "word": "choses",
+        "freq": 2
+      },
+      {
+        "word": "comprendre",
+        "freq": 2
+      },
+      {
+        "word": "cas",
+        "freq": 2
+      },
+      {
+        "word": "dépend",
+        "freq": 2
+      },
+      {
+        "word": "aime",
+        "freq": 2
+      },
+      {
+        "word": "sûrement",
+        "freq": 1
+      },
+      {
+        "word": "gérer",
+        "freq": 1
+      },
+      {
+        "word": "humeurs",
+        "freq": 1
+      },
+      {
+        "word": "attitudes",
+        "freq": 1
+      },
+      {
+        "word": "compliqué",
+        "freq": 1
+      },
+      {
+        "word": "complètent",
+        "freq": 1
+      },
+      {
+        "word": "bcp",
+        "freq": 1
+      },
+      {
+        "word": "remise",
+        "freq": 1
+      },
+      {
+        "word": "question",
+        "freq": 1
+      },
+      {
+        "word": "généralement",
+        "freq": 1
+      },
+      {
+        "word": "lorsque",
+        "freq": 1
+      },
+      {
+        "word": "serré",
+        "freq": 1
+      },
+      {
+        "word": "abord",
+        "freq": 1
+      },
+      {
+        "word": "avis",
+        "freq": 1
+      },
+      {
+        "word": "meilleure",
+        "freq": 1
+      },
+      {
+        "word": "vision",
+        "freq": 1
+      },
+      {
+        "word": "multiple",
+        "freq": 1
+      },
+      {
+        "word": "complémentairesla",
+        "freq": 1
+      },
+      {
+        "word": "première",
+        "freq": 1
+      },
+      {
+        "word": "proposition",
+        "freq": 1
+      },
+      {
+        "word": "allège",
+        "freq": 1
+      },
+      {
+        "word": "grandement",
+        "freq": 1
+      },
+      {
+        "word": "développe",
+        "freq": 1
+      },
+      {
+        "word": "communication",
+        "freq": 1
+      },
+      {
+        "word": "esprit",
+        "freq": 1
+      },
+      {
+        "word": "découvrir",
+        "freq": 1
+      }
+    ],
+    "qualite_distribution": {
+      "V_standard": 19,
+      "V_riche": 9,
+      "V_courte": 8
+    },
+    "sentiment_distribution": {
+      "positif": {
+        "n": 7,
+        "pct": 0.194
+      },
+      "négatif": {
+        "n": 6,
+        "pct": 0.167
+      },
+      "neutre": {
+        "n": 23,
+        "pct": 0.639
+      }
+    },
+    "categorie_distribution": {
+      "seul": 13,
+      "les_deux": 10,
+      "equipe": 9,
+      "contextuel": 4
+    },
+    "longueur_stats": {
+      "moyenne": 14.9,
+      "max": 55,
+      "min": 1,
+      "distribution": {
+        "1": 2,
+        "2": 4,
+        "4": 2,
+        "5": 1,
+        "6": 2,
+        "7": 1,
+        "8": 2,
+        "9": 2,
+        "11": 1,
+        "12": 1,
+        "13": 2,
+        "15": 1,
+        "16": 2,
+        "18": 1,
+        "19": 3,
+        "21": 1,
+        "23": 1,
+        "26": 1,
+        "28": 1,
+        "30": 1,
+        "32": 1,
+        "33": 1,
+        "43": 1,
+        "55": 1
+      }
+    },
+    "verbatims": {
+      "V_riche": [
+        {
+          "S2Q02_texte_brut": "Généralement lorsque le temps est très serré je travaille seul d'abord et je demande les avis après. Mais l'équipe permet d'avoir une meilleure vision et souvent multiple.",
+          "S2Q02_categorie": "contextuel"
+        },
+        {
+          "S2Q02_texte_brut": "Je préfère travailler en équipe, car cela allège grandement le travail à faire, développe la communication et l'esprit d'équipe et permet de découvrir de nouvelles choses.",
+          "S2Q02_categorie": "equipe"
+        },
+        {
+          "S2Q02_texte_brut": "Je préfère travailler en équipe, on évolue toujours mieux quand on est nombreux . Mais une équipe d'au plus 5 personnes",
+          "S2Q02_categorie": "equipe"
+        },
+        {
+          "S2Q02_texte_brut": "Je préfère travailler en équipe, car la confrontation des idées et l'entraide permettent d'aboutir à un résultat plus riche et plus solide que ce que l'on pourrait produire individuellement.",
+          "S2Q02_categorie": "equipe"
+        },
+        {
+          "S2Q02_texte_brut": "Seul parce que cela me permet d'être autonome et de ne pas dépendre des autres mais également de travailler en toute liberté",
+          "S2Q02_categorie": "seul"
+        }
+      ],
+      "V_standard": [
+        {
+          "S2Q02_texte_brut": "Seul on va vite en équipe on va sûrement",
+          "S2Q02_categorie": "les_deux"
+        },
+        {
+          "S2Q02_texte_brut": "Seul car gérer les humeurs et attitudes des autres est souvent compliqué",
+          "S2Q02_categorie": "seul"
+        },
+        {
+          "S2Q02_texte_brut": "En équipe car les idées se complètent et il y a bcp de remise en question",
+          "S2Q02_categorie": "equipe"
+        },
+        {
+          "S2Q02_texte_brut": "Les deux sont complémentairesla première proposition pour moi",
+          "S2Q02_categorie": "les_deux"
+        },
+        {
+          "S2Q02_texte_brut": "Seul. Pour faire tout ce que je veux comme je l'entends et à mon rythme",
+          "S2Q02_categorie": "seul"
+        }
+      ],
+      "NR3_sarcasme": []
+    }
+  },
+  "S2Q03": {
+    "id": "S2Q03",
+    "label": "Intérêt vs crédits",
+    "n_total": 36,
+    "n_analysable": 36,
+    "n_evitement": 0,
+    "n_hors_sujet": 0,
+    "n_sarcasme": 1,
+    "taux_reponse_valide": 1,
+    "word_frequencies": [
+      {
+        "word": "projet",
+        "freq": 26
+      },
+      {
+        "word": "intéressant",
+        "freq": 18
+      },
+      {
+        "word": "crédité",
+        "freq": 16
+      },
+      {
+        "word": "faiblement",
+        "freq": 9
+      },
+      {
+        "word": "moins",
+        "freq": 6
+      },
+      {
+        "word": "travail",
+        "freq": 4
+      },
+      {
+        "word": "motivant",
+        "freq": 4
+      },
+      {
+        "word": "mieux",
+        "freq": 4
+      },
+      {
+        "word": "motivation",
+        "freq": 4
+      },
+      {
+        "word": "nouvelles",
+        "freq": 3
+      },
+      {
+        "word": "choses",
+        "freq": 3
+      },
+      {
+        "word": "faut",
+        "freq": 3
+      },
+      {
+        "word": "valider",
+        "freq": 2
+      },
+      {
+        "word": "plaisir",
+        "freq": 2
+      },
+      {
+        "word": "projets",
+        "freq": 2
+      },
+      {
+        "word": "passer",
+        "freq": 2
+      },
+      {
+        "word": "donne",
+        "freq": 2
+      },
+      {
+        "word": "cela",
+        "freq": 2
+      },
+      {
+        "word": "juge",
+        "freq": 2
+      },
+      {
+        "word": "crédit",
+        "freq": 2
+      },
+      {
+        "word": "choisis",
+        "freq": 2
+      },
+      {
+        "word": "important",
+        "freq": 2
+      },
+      {
+        "word": "apprendre",
+        "freq": 2
+      },
+      {
+        "word": "premier",
+        "freq": 2
+      },
+      {
+        "word": "envie",
+        "freq": 2
+      },
+      {
+        "word": "savoir",
+        "freq": 2
+      },
+      {
+        "word": "permet",
+        "freq": 2
+      },
+      {
+        "word": "veux",
+        "freq": 1
+      },
+      {
+        "word": "réponse",
+        "freq": 1
+      },
+      {
+        "word": "évidente",
+        "freq": 1
+      },
+      {
+        "word": "type",
+        "freq": 1
+      },
+      {
+        "word": "aura",
+        "freq": 1
+      },
+      {
+        "word": "sera",
+        "freq": 1
+      },
+      {
+        "word": "fais",
+        "freq": 1
+      },
+      {
+        "word": "efforts",
+        "freq": 1
+      },
+      {
+        "word": "temps",
+        "freq": 1
+      },
+      {
+        "word": "possible",
+        "freq": 1
+      },
+      {
+        "word": "comprendre",
+        "freq": 1
+      },
+      {
+        "word": "fond",
+        "freq": 1
+      },
+      {
+        "word": "remarqué",
+        "freq": 1
+      },
+      {
+        "word": "ont",
+        "freq": 1
+      },
+      {
+        "word": "figuré",
+        "freq": 1
+      },
+      {
+        "word": "parmi",
+        "freq": 1
+      },
+      {
+        "word": "meilleurs",
+        "freq": 1
+      },
+      {
+        "word": "année",
+        "freq": 1
+      },
+      {
+        "word": "première",
+        "freq": 1
+      },
+      {
+        "word": "choisirais",
+        "freq": 1
+      },
+      {
+        "word": "priorise",
+        "freq": 1
+      },
+      {
+        "word": "effet",
+        "freq": 1
+      },
+      {
+        "word": "acquisition",
+        "freq": 1
+      }
+    ],
+    "qualite_distribution": {
+      "V_standard": 19,
+      "V_courte": 9,
+      "V_riche": 7,
+      "NR3_sarcasme": 1
+    },
+    "sentiment_distribution": {
+      "positif": {
+        "n": 10,
+        "pct": 0.278
+      },
+      "négatif": {
+        "n": 4,
+        "pct": 0.111
+      },
+      "neutre": {
+        "n": 22,
+        "pct": 0.611
+      }
+    },
+    "categorie_distribution": {
+      "interesant_1credit": 21,
+      "credite_15credits": 11,
+      "ambigu": 4
+    },
+    "longueur_stats": {
+      "moyenne": 13.5,
+      "max": 60,
+      "min": 1,
+      "distribution": {
+        "1": 1,
+        "2": 4,
+        "3": 3,
+        "4": 1,
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "9": 2,
+        "10": 2,
+        "12": 2,
+        "15": 2,
+        "16": 2,
+        "17": 1,
+        "18": 2,
+        "19": 1,
+        "22": 1,
+        "23": 1,
+        "24": 2,
+        "28": 1,
+        "50": 1,
+        "60": 1
+      }
+    },
+    "verbatims": {
+      "V_riche": [
+        {
+          "S2Q03_texte_brut": "Projet très intéressant mais faiblement crédité parce qu'il y aura plus de plaisir à le faire et le travail sera donc bien fait",
+          "S2Q03_categorie": "interesant_1credit",
+          "interpretation_reelle": null
+        },
+        {
+          "S2Q03_texte_brut": "Pour moi les projets c'est notre travail je fais des efforts pour toujours très bien le faire. Passer le plus de temps que possible, comprendre, .... Je me donne à fond. Cela c'est souvent remarqué du fait que mes projets ont toujours figuré parmi les 3 meilleurs cette année.",
+          "S2Q03_categorie": "credite_15credits",
+          "interpretation_reelle": null
+        },
+        {
+          "S2Q03_texte_brut": "Je choisirais un projet intéressant mais faiblement crédité. Je priorise en effet l'acquisition de nouvelles compétences solides qui m'aideront dans le futurs.",
+          "S2Q03_categorie": "interesant_1credit",
+          "interpretation_reelle": null
+        },
+        {
+          "S2Q03_texte_brut": "Je prioriserais le projet très intéressant mais faiblement crédité, car je considère que la motivation personnelle et le plaisir que l'on retire d'un travail sont des moteurs essentiels pour s'investir pleinement et produire un résultat de qualité. Un projet passionnant est également plus formateur sur le long terme qu'un projet suivi uniquement pour sa valeur académique.",
+          "S2Q03_categorie": "interesant_1credit",
+          "interpretation_reelle": null
+        },
+        {
+          "S2Q03_texte_brut": "Le projet plus crédité, parce que je juge que dans la vie il faut savoir prendre en main les choses même sans motivation. Il faut savoir être objectif.",
+          "S2Q03_categorie": "credite_15credits",
+          "interpretation_reelle": null
+        }
+      ],
+      "V_standard": [
+        {
+          "S2Q03_texte_brut": "Projet intéressant. Je n'ai aucun engouement à faire les choses que je juge peu utiles ou inutiles",
+          "S2Q03_categorie": "interesant_1credit",
+          "interpretation_reelle": null
+        },
+        {
+          "S2Q03_texte_brut": "Un projet moins motivant mais mieux crédité",
+          "S2Q03_categorie": "credite_15credits",
+          "interpretation_reelle": null
+        },
+        {
+          "S2Q03_texte_brut": "Je choisis un projet très intéressant mais faiblement crédité car l’important moi c’est d’apprendre",
+          "S2Q03_categorie": "interesant_1credit",
+          "interpretation_reelle": null
+        },
+        {
+          "S2Q03_texte_brut": "Un projet intéressant mais faiblement crédité",
+          "S2Q03_categorie": "interesant_1credit",
+          "interpretation_reelle": null
+        },
+        {
+          "S2Q03_texte_brut": "Le premier, c'est plus facile de se bouger quand il y'a de l'intérêt",
+          "S2Q03_categorie": "interesant_1credit",
+          "interpretation_reelle": null
+        }
+      ],
+      "NR3_sarcasme": [
+        {
+          "S2Q03_texte_brut": "Je veux valider donc la réponse est évidente mon type",
+          "S2Q03_categorie": "credite_15credits",
+          "interpretation_reelle": "Choisit le projet mieux crédité. Raisonnement utilitaire masqué par le ton désinvolte"
+        }
+      ]
+    }
+  },
+  "S3Q01": {
+    "id": "S3Q01",
+    "label": "Réaction aux conflits",
+    "n_total": 36,
+    "n_analysable": 36,
+    "n_evitement": 0,
+    "n_hors_sujet": 0,
+    "n_sarcasme": 0,
+    "taux_reponse_valide": 1,
+    "word_frequencies": [
+      {
+        "word": "essaie",
+        "freq": 11
+      },
+      {
+        "word": "pas",
+        "freq": 8
+      },
+      {
+        "word": "comprendre",
+        "freq": 7
+      },
+      {
+        "word": "calmer",
+        "freq": 6
+      },
+      {
+        "word": "groupe",
+        "freq": 5
+      },
+      {
+        "word": "chacun",
+        "freq": 5
+      },
+      {
+        "word": "conflit",
+        "freq": 5
+      },
+      {
+        "word": "silence",
+        "freq": 4
+      },
+      {
+        "word": "point",
+        "freq": 3
+      },
+      {
+        "word": "afin",
+        "freq": 3
+      },
+      {
+        "word": "essaye",
+        "freq": 3
+      },
+      {
+        "word": "travail",
+        "freq": 3
+      },
+      {
+        "word": "trouver",
+        "freq": 3
+      },
+      {
+        "word": "prendre",
+        "freq": 3
+      },
+      {
+        "word": "raison",
+        "freq": 3
+      },
+      {
+        "word": "calme",
+        "freq": 3
+      },
+      {
+        "word": "situation",
+        "freq": 2
+      },
+      {
+        "word": "laisse",
+        "freq": 2
+      },
+      {
+        "word": "suis",
+        "freq": 2
+      },
+      {
+        "word": "chef",
+        "freq": 2
+      },
+      {
+        "word": "sais",
+        "freq": 2
+      },
+      {
+        "word": "vrai",
+        "freq": 2
+      },
+      {
+        "word": "perdre",
+        "freq": 2
+      },
+      {
+        "word": "voir",
+        "freq": 2
+      },
+      {
+        "word": "faut",
+        "freq": 2
+      },
+      {
+        "word": "tais",
+        "freq": 2
+      },
+      {
+        "word": "reste",
+        "freq": 2
+      },
+      {
+        "word": "apaiser",
+        "freq": 2
+      },
+      {
+        "word": "celui",
+        "freq": 2
+      },
+      {
+        "word": "écoute",
+        "freq": 2
+      },
+      {
+        "word": "vue",
+        "freq": 2
+      },
+      {
+        "word": "propose",
+        "freq": 2
+      },
+      {
+        "word": "projet",
+        "freq": 2
+      },
+      {
+        "word": "terrain",
+        "freq": 2
+      },
+      {
+        "word": "entente",
+        "freq": 2
+      },
+      {
+        "word": "donner",
+        "freq": 2
+      },
+      {
+        "word": "écouter",
+        "freq": 2
+      },
+      {
+        "word": "avancer",
+        "freq": 2
+      },
+      {
+        "word": "généralement",
+        "freq": 2
+      },
+      {
+        "word": "raisonner",
+        "freq": 2
+      },
+      {
+        "word": "autres",
+        "freq": 2
+      },
+      {
+        "word": "façon",
+        "freq": 2
+      },
+      {
+        "word": "éviter",
+        "freq": 1
+      },
+      {
+        "word": "comas",
+        "freq": 1
+      },
+      {
+        "word": "points",
+        "freq": 1
+      },
+      {
+        "word": "danger",
+        "freq": 1
+      },
+      {
+        "word": "passer",
+        "freq": 1
+      },
+      {
+        "word": "étant",
+        "freq": 1
+      },
+      {
+        "word": "donné",
+        "freq": 1
+      },
+      {
+        "word": "cela",
+        "freq": 1
+      }
+    ],
+    "qualite_distribution": {
+      "V_standard": 22,
+      "V_courte": 7,
+      "V_riche": 7
+    },
+    "sentiment_distribution": {
+      "positif": {
+        "n": 5,
+        "pct": 0.139
+      },
+      "négatif": {
+        "n": 5,
+        "pct": 0.139
+      },
+      "neutre": {
+        "n": 26,
+        "pct": 0.722
+      }
+    },
+    "categorie_distribution": {},
+    "longueur_stats": {
+      "moyenne": 15.7,
+      "max": 60,
+      "min": 1,
+      "distribution": {
+        "1": 1,
+        "2": 1,
+        "3": 3,
+        "4": 2,
+        "5": 2,
+        "6": 3,
+        "7": 2,
+        "9": 1,
+        "10": 3,
+        "12": 1,
+        "13": 1,
+        "14": 3,
+        "15": 1,
+        "16": 1,
+        "19": 2,
+        "20": 2,
+        "24": 1,
+        "25": 1,
+        "30": 1,
+        "47": 1,
+        "50": 1,
+        "51": 1,
+        "60": 1
+      }
+    },
+    "verbatims": {
+      "V_riche": [
+        {
+          "S3Q01_texte_brut": "Drole mais vrai je suis comme l'arbitre dans les groupe. L'idée ici est de ne pas perdre en temps mais aussi ne pas perdre en information lors d'un confit. J'observe et j'essaie de comprendre ce que chacun veut dire et je réexplique et je donne mon point de vu en cas de conflit on vote."
+        },
+        {
+          "S3Q01_texte_brut": "D'habitude je laisse faire et j'attends pour voir si le conflit n'est que passager, car il faut le savoir : nombre de ces conflits créent de fortes amitiés."
+        },
+        {
+          "S3Q01_texte_brut": "Lorsqu'un conflit apparaît dans un travail de groupe, je réagis en privilégiant d'abord l'écoute active pour comprendre le point de vue de chacun, puis je propose de recentrer la discussion sur l'objectif commun du projet afin de trouver une solution qui satisfait l'ensemble de l'équipe."
+        },
+        {
+          "S3Q01_texte_brut": "Je m'éloigne du groupe et évite les problèmes, j'apporte ma contribution au travail et je m'arrête là. Mais bon si c'est moi le chef du groupe et que dois prendre une décision radicale pour la bonne avancée du travail, je n'hésiterais pas."
+        },
+        {
+          "S3Q01_texte_brut": "J’essaie de comprendre la raison du conflit. Si une des personnes du conflit a clairement raison j’essayerais de le faire comprendre à l’autre. Et si je le fais en vain je leur ferais comprendre qu’on peut pas tous être d'accord et qu’il faut avancer."
+        }
+      ],
+      "V_standard": [
+        {
+          "S3Q01_texte_brut": "J'essaie de calmer la situation pour éviter les comas car mes points sont en danger"
+        },
+        {
+          "S3Q01_texte_brut": "Étant donné que cela ne m’est jamais arrivé depuis que je suis chef de groupe, je ne sais pas"
+        },
+        {
+          "S3Q01_texte_brut": "Ramener chacun vers l'essentiel."
+        },
+        {
+          "S3Q01_texte_brut": "J'essaie comme je peux de calmer le jeu donc de résoudre le différend"
+        },
+        {
+          "S3Q01_texte_brut": "La voix pacifique reste la meilleur..."
+        }
+      ],
+      "NR3_sarcasme": []
+    }
+  },
+  "S3Q02": {
+    "id": "S3Q02",
+    "label": "Absence d'initiative",
+    "n_total": 36,
+    "n_analysable": 36,
+    "n_evitement": 0,
+    "n_hors_sujet": 0,
+    "n_sarcasme": 0,
+    "taux_reponse_valide": 1,
+    "word_frequencies": [
+      {
+        "word": "prends",
+        "freq": 15
+      },
+      {
+        "word": "initiative",
+        "freq": 12
+      },
+      {
+        "word": "fais",
+        "freq": 6
+      },
+      {
+        "word": "peux",
+        "freq": 5
+      },
+      {
+        "word": "travail",
+        "freq": 4
+      },
+      {
+        "word": "prendre",
+        "freq": 4
+      },
+      {
+        "word": "autres",
+        "freq": 4
+      },
+      {
+        "word": "essaie",
+        "freq": 4
+      },
+      {
+        "word": "main",
+        "freq": 3
+      },
+      {
+        "word": "motiver",
+        "freq": 3
+      },
+      {
+        "word": "commence",
+        "freq": 2
+      },
+      {
+        "word": "stimuler",
+        "freq": 2
+      },
+      {
+        "word": "initiatives",
+        "freq": 2
+      },
+      {
+        "word": "personne",
+        "freq": 2
+      },
+      {
+        "word": "temps",
+        "freq": 2
+      },
+      {
+        "word": "choses",
+        "freq": 2
+      },
+      {
+        "word": "mieux",
+        "freq": 2
+      },
+      {
+        "word": "décider",
+        "freq": 2
+      },
+      {
+        "word": "essaye",
+        "freq": 2
+      },
+      {
+        "word": "participer",
+        "freq": 2
+      },
+      {
+        "word": "seul",
+        "freq": 2
+      },
+      {
+        "word": "tâches",
+        "freq": 2
+      },
+      {
+        "word": "obligé",
+        "freq": 2
+      },
+      {
+        "word": "seule",
+        "freq": 2
+      },
+      {
+        "word": "menace",
+        "freq": 1
+      },
+      {
+        "word": "dénoncer",
+        "freq": 1
+      },
+      {
+        "word": "essaies",
+        "freq": 1
+      },
+      {
+        "word": "essayant",
+        "freq": 1
+      },
+      {
+        "word": "toutefois",
+        "freq": 1
+      },
+      {
+        "word": "avis",
+        "freq": 1
+      },
+      {
+        "word": "amène",
+        "freq": 1
+      },
+      {
+        "word": "parler",
+        "freq": 1
+      },
+      {
+        "word": "donne",
+        "freq": 1
+      },
+      {
+        "word": "minimum",
+        "freq": 1
+      },
+      {
+        "word": "revoir",
+        "freq": 1
+      },
+      {
+        "word": "habitant",
+        "freq": 1
+      },
+      {
+        "word": "recherches",
+        "freq": 1
+      },
+      {
+        "word": "avance",
+        "freq": 1
+      },
+      {
+        "word": "pris",
+        "freq": 1
+      },
+      {
+        "word": "connaissance",
+        "freq": 1
+      },
+      {
+        "word": "tâche",
+        "freq": 1
+      },
+      {
+        "word": "rien",
+        "freq": 1
+      },
+      {
+        "word": "proposé",
+        "freq": 1
+      },
+      {
+        "word": "silence",
+        "freq": 1
+      },
+      {
+        "word": "pas",
+        "freq": 1
+      },
+      {
+        "word": "rencontré",
+        "freq": 1
+      },
+      {
+        "word": "cas",
+        "freq": 1
+      },
+      {
+        "word": "participants",
+        "freq": 1
+      },
+      {
+        "word": "montrant",
+        "freq": 1
+      },
+      {
+        "word": "intérêt",
+        "freq": 1
+      }
+    ],
+    "qualite_distribution": {
+      "V_standard": 25,
+      "V_courte": 10,
+      "V_riche": 1
+    },
+    "sentiment_distribution": {
+      "positif": {
+        "n": 1,
+        "pct": 0.028
+      },
+      "négatif": {
+        "n": 2,
+        "pct": 0.056
+      },
+      "neutre": {
+        "n": 33,
+        "pct": 0.917
+      }
+    },
+    "categorie_distribution": {},
+    "longueur_stats": {
+      "moyenne": 9.4,
+      "max": 36,
+      "min": 1,
+      "distribution": {
+        "1": 1,
+        "3": 1,
+        "4": 8,
+        "6": 3,
+        "7": 2,
+        "8": 3,
+        "9": 4,
+        "10": 1,
+        "11": 3,
+        "12": 2,
+        "13": 2,
+        "14": 2,
+        "15": 1,
+        "19": 1,
+        "20": 1,
+        "36": 1
+      }
+    },
+    "verbatims": {
+      "V_riche": [
+        {
+          "S3Q02_texte_brut": "Je prends le temps de faire des recherches, je prends de l'avance. Si après avoir bien pris connaissance de la tâche à faire personne n'a toujours rien proposé, je prends les choses en main."
+        }
+      ],
+      "V_standard": [
+        {
+          "S3Q02_texte_brut": "Je commence le travail je menace de dénoncer pour les stimuler."
+        },
+        {
+          "S3Q02_texte_brut": "Tu essaies de prendre les initiatives essayant toutefois d'avoir l'avis des autres"
+        },
+        {
+          "S3Q02_texte_brut": "J’amène cette personne à parler"
+        },
+        {
+          "S3Q02_texte_brut": "Je fais tout et je lui donne un travail minimum. Que je peut encore revoir si j'ai le temps"
+        },
+        {
+          "S3Q02_texte_brut": "Je prends par habitant l'initiative"
+        }
+      ],
+      "NR3_sarcasme": []
+    }
+  },
+  "S3Q03": {
+    "id": "S3Q03",
+    "label": "Passager clandestin",
+    "n_total": 36,
+    "n_analysable": 36,
+    "n_evitement": 0,
+    "n_hors_sujet": 0,
+    "n_sarcasme": 0,
+    "taux_reponse_valide": 1,
+    "word_frequencies": [
+      {
+        "word": "pas",
+        "freq": 11
+      },
+      {
+        "word": "travail",
+        "freq": 7
+      },
+      {
+        "word": "fais",
+        "freq": 5
+      },
+      {
+        "word": "sans",
+        "freq": 5
+      },
+      {
+        "word": "cas",
+        "freq": 4
+      },
+      {
+        "word": "tâche",
+        "freq": 4
+      },
+      {
+        "word": "ignore",
+        "freq": 4
+      },
+      {
+        "word": "implique",
+        "freq": 3
+      },
+      {
+        "word": "essaie",
+        "freq": 3
+      },
+      {
+        "word": "laisse",
+        "freq": 2
+      },
+      {
+        "word": "gère",
+        "freq": 2
+      },
+      {
+        "word": "membres",
+        "freq": 2
+      },
+      {
+        "word": "impliquer",
+        "freq": 2
+      },
+      {
+        "word": "rien",
+        "freq": 2
+      },
+      {
+        "word": "donner",
+        "freq": 2
+      },
+      {
+        "word": "tâches",
+        "freq": 2
+      },
+      {
+        "word": "travaille",
+        "freq": 2
+      },
+      {
+        "word": "laisses",
+        "freq": 2
+      },
+      {
+        "word": "peux",
+        "freq": 2
+      },
+      {
+        "word": "demander",
+        "freq": 2
+      },
+      {
+        "word": "personne",
+        "freq": 2
+      },
+      {
+        "word": "simplement",
+        "freq": 2
+      },
+      {
+        "word": "sorte",
+        "freq": 2
+      },
+      {
+        "word": "faut",
+        "freq": 2
+      },
+      {
+        "word": "existe",
+        "freq": 1
+      },
+      {
+        "word": "continues",
+        "freq": 1
+      },
+      {
+        "word": "avertis",
+        "freq": 1
+      },
+      {
+        "word": "pire",
+        "freq": 1
+      },
+      {
+        "word": "ajoute",
+        "freq": 1
+      },
+      {
+        "word": "juste",
+        "freq": 1
+      },
+      {
+        "word": "nom",
+        "freq": 1
+      },
+      {
+        "word": "suite",
+        "freq": 1
+      },
+      {
+        "word": "échange",
+        "freq": 1
+      },
+      {
+        "word": "cela",
+        "freq": 1
+      },
+      {
+        "word": "marche",
+        "freq": 1
+      },
+      {
+        "word": "procure",
+        "freq": 1
+      },
+      {
+        "word": "responsabilités",
+        "freq": 1
+      },
+      {
+        "word": "informe",
+        "freq": 1
+      },
+      {
+        "word": "professeur",
+        "freq": 1
+      },
+      {
+        "word": "lourde",
+        "freq": 1
+      },
+      {
+        "word": "opte",
+        "freq": 1
+      },
+      {
+        "word": "négociation",
+        "freq": 1
+      },
+      {
+        "word": "sinon",
+        "freq": 1
+      },
+      {
+        "word": "demande",
+        "freq": 1
+      },
+      {
+        "word": "volontaires",
+        "freq": 1
+      },
+      {
+        "word": "répartissent",
+        "freq": 1
+      },
+      {
+        "word": "temps",
+        "freq": 1
+      },
+      {
+        "word": "gérer",
+        "freq": 1
+      },
+      {
+        "word": "humeurs",
+        "freq": 1
+      },
+      {
+        "word": "autres",
+        "freq": 1
+      }
+    ],
+    "qualite_distribution": {
+      "V_standard": 22,
+      "V_courte": 7,
+      "V_riche": 7
+    },
+    "sentiment_distribution": {
+      "positif": {
+        "n": 1,
+        "pct": 0.028
+      },
+      "négatif": {
+        "n": 12,
+        "pct": 0.333
+      },
+      "neutre": {
+        "n": 23,
+        "pct": 0.639
+      }
+    },
+    "categorie_distribution": {},
+    "longueur_stats": {
+      "moyenne": 12.9,
+      "max": 29,
+      "min": 1,
+      "distribution": {
+        "1": 1,
+        "3": 3,
+        "4": 3,
+        "5": 1,
+        "6": 1,
+        "7": 2,
+        "8": 1,
+        "10": 2,
+        "11": 1,
+        "12": 3,
+        "13": 3,
+        "14": 2,
+        "16": 1,
+        "17": 1,
+        "19": 2,
+        "20": 2,
+        "21": 2,
+        "22": 1,
+        "23": 2,
+        "25": 1,
+        "29": 1
+      }
+    },
+    "verbatims": {
+      "V_riche": [
+        {
+          "S3Q03_texte_brut": "J'avertis. Au pire des cas j'ajoute juste son nom dans le travail et je ne gère pas la suite"
+        },
+        {
+          "S3Q03_texte_brut": "Si la tâche est très lourde, j'opte pour la négociation. Sinon, je demande aux membres volontaires qu'on se répartissent sa tâche."
+        },
+        {
+          "S3Q03_texte_brut": "Je l'ignore. Je n'ai pas le temps de gérer les humeurs des autres car moi aussi j'ai les problèmes"
+        },
+        {
+          "S3Q03_texte_brut": "Si son apport n'est pas indispensable je ne le gère tout simplement pas. Au cas contraire, je le raisonne et je fais en sorte qu'il s'implique."
+        },
+        {
+          "S3Q03_texte_brut": "Je vais en sorte de le faire faire au moins une petite chose. Même s'il faut que je l'amadou. Généralement c'est ça"
+        }
+      ],
+      "V_standard": [
+        {
+          "S3Q03_texte_brut": "Je fais comme s'il n'existe pas moi quoi ?"
+        },
+        {
+          "S3Q03_texte_brut": "Je continues le travail sans lui"
+        },
+        {
+          "S3Q03_texte_brut": "J'échange avec lui si cela ne marche pas je me procure de ses responsabilités ou j'informe le professeur."
+        },
+        {
+          "S3Q03_texte_brut": "Je m'approche de lui pour comprendre ce qui ne vas pas ."
+        },
+        {
+          "S3Q03_texte_brut": "Le travail est partagé et tout le monde s’implique"
+        }
+      ],
+      "NR3_sarcasme": []
+    }
+  },
+  "S3Q04": {
+    "id": "S3Q04",
+    "label": "Responsable strict/flexible",
+    "n_total": 36,
+    "n_analysable": 36,
+    "n_evitement": 0,
+    "n_hors_sujet": 0,
+    "n_sarcasme": 0,
+    "taux_reponse_valide": 1,
+    "word_frequencies": [
+      {
+        "word": "flexible",
+        "freq": 24
+      },
+      {
+        "word": "strict",
+        "freq": 12
+      },
+      {
+        "word": "responsable",
+        "freq": 11
+      },
+      {
+        "word": "pas",
+        "freq": 11
+      },
+      {
+        "word": "travailler",
+        "freq": 7
+      },
+      {
+        "word": "travail",
+        "freq": 6
+      },
+      {
+        "word": "préfère",
+        "freq": 5
+      },
+      {
+        "word": "aime",
+        "freq": 4
+      },
+      {
+        "word": "permet",
+        "freq": 3
+      },
+      {
+        "word": "chef",
+        "freq": 3
+      },
+      {
+        "word": "pression",
+        "freq": 3
+      },
+      {
+        "word": "temps",
+        "freq": 3
+      },
+      {
+        "word": "pense",
+        "freq": 2
+      },
+      {
+        "word": "apporter",
+        "freq": 2
+      },
+      {
+        "word": "idées",
+        "freq": 2
+      },
+      {
+        "word": "cas",
+        "freq": 2
+      },
+      {
+        "word": "direction",
+        "freq": 2
+      },
+      {
+        "word": "meilleure",
+        "freq": 2
+      },
+      {
+        "word": "groupe",
+        "freq": 2
+      },
+      {
+        "word": "chacun",
+        "freq": 2
+      },
+      {
+        "word": "cela",
+        "freq": 2
+      },
+      {
+        "word": "avis",
+        "freq": 2
+      },
+      {
+        "word": "côté",
+        "freq": 2
+      },
+      {
+        "word": "ami",
+        "freq": 2
+      },
+      {
+        "word": "doit",
+        "freq": 2
+      },
+      {
+        "word": "deux",
+        "freq": 2
+      },
+      {
+        "word": "efficacement",
+        "freq": 2
+      },
+      {
+        "word": "autres",
+        "freq": 2
+      },
+      {
+        "word": "parceque",
+        "freq": 1
+      },
+      {
+        "word": "imprévus",
+        "freq": 1
+      },
+      {
+        "word": "existent",
+        "freq": 1
+      },
+      {
+        "word": "ouvert",
+        "freq": 1
+      },
+      {
+        "word": "touche",
+        "freq": 1
+      },
+      {
+        "word": "voit",
+        "freq": 1
+      },
+      {
+        "word": "intéressante",
+        "freq": 1
+      },
+      {
+        "word": "bonnes",
+        "freq": 1
+      },
+      {
+        "word": "deteste",
+        "freq": 1
+      },
+      {
+        "word": "écouté",
+        "freq": 1
+      },
+      {
+        "word": "contraire",
+        "freq": 1
+      },
+      {
+        "word": "reste",
+        "freq": 1
+      },
+      {
+        "word": "sans",
+        "freq": 1
+      },
+      {
+        "word": "mot",
+        "freq": 1
+      },
+      {
+        "word": "effet",
+        "freq": 1
+      },
+      {
+        "word": "façon",
+        "freq": 1
+      },
+      {
+        "word": "disposer",
+        "freq": 1
+      },
+      {
+        "word": "maximum",
+        "freq": 1
+      },
+      {
+        "word": "capacités",
+        "freq": 1
+      },
+      {
+        "word": "membres",
+        "freq": 1
+      },
+      {
+        "word": "certaine",
+        "freq": 1
+      },
+      {
+        "word": "liberté",
+        "freq": 1
+      }
+    ],
+    "qualite_distribution": {
+      "V_standard": 19,
+      "V_riche": 9,
+      "V_courte": 8
+    },
+    "sentiment_distribution": {
+      "positif": {
+        "n": 2,
+        "pct": 0.056
+      },
+      "négatif": {
+        "n": 9,
+        "pct": 0.25
+      },
+      "neutre": {
+        "n": 25,
+        "pct": 0.694
+      }
+    },
+    "categorie_distribution": {
+      "flexible": 22,
+      "strict": 9,
+      "les_deux": 5
+    },
+    "longueur_stats": {
+      "moyenne": 12.9,
+      "max": 45,
+      "min": 1,
+      "distribution": {
+        "1": 4,
+        "2": 2,
+        "3": 1,
+        "4": 1,
+        "5": 3,
+        "6": 4,
+        "7": 1,
+        "8": 3,
+        "9": 1,
+        "10": 1,
+        "11": 1,
+        "15": 1,
+        "17": 1,
+        "19": 2,
+        "20": 1,
+        "21": 2,
+        "22": 1,
+        "25": 1,
+        "28": 1,
+        "30": 1,
+        "31": 1,
+        "38": 1,
+        "45": 1
+      }
+    },
+    "verbatims": {
+      "V_riche": [
+        {
+          "S3Q04_texte_brut": "Flexible car j'ai de bonnes idées et je deteste ne pas être écouté au cas contraire, je reste sans mot.",
+          "S3Q04_categorie": "flexible"
+        },
+        {
+          "S3Q04_texte_brut": "Je préfère travailler sous la direction d’un responsable flexible. En effet, je pense que la meilleure façon de disposer du maximum des capacités des membres d'un groupe est que chacun est une certaine liberté de travail.",
+          "S3Q04_categorie": "flexible"
+        },
+        {
+          "S3Q04_texte_brut": "Flexible. Je n'aime pas travailler au rythme d'un autre mais au mien. Je rendrai néanmoins le travail demandé si l'échéance est convenable",
+          "S3Q04_categorie": "flexible"
+        },
+        {
+          "S3Q04_texte_brut": "Pas d'avis prononcé. Dans le cas strict t'es obligé de travailler et c'est bien côté flexible si t'es pas motivé tu risques de Bâcler le taf",
+          "S3Q04_categorie": "les_deux"
+        },
+        {
+          "S3Q04_texte_brut": "J'aurais tendance à préférer travailler avec un chef plus flexible dans la mesure où je ne suis pas encore apte à supporter certains niveaux de pression de la part d'un chef très strict , j'aime également avoir des relations conviviales avec le chef",
+          "S3Q04_categorie": "les_deux"
+        }
+      ],
+      "V_standard": [
+        {
+          "S3Q04_texte_brut": "Flexible parceque les imprévus existent",
+          "S3Q04_categorie": "flexible"
+        },
+        {
+          "S3Q04_texte_brut": "Flexible car plus ouvert je pense",
+          "S3Q04_categorie": "flexible"
+        },
+        {
+          "S3Q04_texte_brut": "Flexible car on peut aussi apporter une touche que le responsable ne voit pas et qui peut être intéressante",
+          "S3Q04_categorie": "flexible"
+        },
+        {
+          "S3Q04_texte_brut": "Flexible. Un responsable trop strict stress les membre",
+          "S3Q04_categorie": "les_deux"
+        },
+        {
+          "S3Q04_texte_brut": "Je préfère travailler sous la direction d’un responsable flexible puisque cela permet que tout le monde s’implique",
+          "S3Q04_categorie": "flexible"
+        }
+      ],
+      "NR3_sarcasme": []
+    }
+  },
+  "S4Q01": {
+    "id": "S4Q01",
+    "label": "Idée projet DataTech",
+    "n_total": 36,
+    "n_analysable": 22,
+    "n_evitement": 13,
+    "n_hors_sujet": 1,
+    "n_sarcasme": 0,
+    "taux_reponse_valide": 0.611,
+    "word_frequencies": [
+      {
+        "word": "application",
+        "freq": 7
+      },
+      {
+        "word": "étudiants",
+        "freq": 6
+      },
+      {
+        "word": "projet",
+        "freq": 5
+      },
+      {
+        "word": "issea",
+        "freq": 5
+      },
+      {
+        "word": "pourrait",
+        "freq": 4
+      },
+      {
+        "word": "fax",
+        "freq": 4
+      },
+      {
+        "word": "cours",
+        "freq": 4
+      },
+      {
+        "word": "bibliothèque",
+        "freq": 4
+      },
+      {
+        "word": "créer",
+        "freq": 3
+      },
+      {
+        "word": "permet",
+        "freq": 3
+      },
+      {
+        "word": "mettre",
+        "freq": 3
+      },
+      {
+        "word": "classe",
+        "freq": 3
+      },
+      {
+        "word": "gestion",
+        "freq": 3
+      },
+      {
+        "word": "chaque",
+        "freq": 3
+      },
+      {
+        "word": "ligne",
+        "freq": 3
+      },
+      {
+        "word": "notes",
+        "freq": 2
+      },
+      {
+        "word": "permettant",
+        "freq": 2
+      },
+      {
+        "word": "matières",
+        "freq": 2
+      },
+      {
+        "word": "doit",
+        "freq": 2
+      },
+      {
+        "word": "disposition",
+        "freq": 2
+      },
+      {
+        "word": "école",
+        "freq": 2
+      },
+      {
+        "word": "anciens",
+        "freq": 2
+      },
+      {
+        "word": "matière",
+        "freq": 2
+      },
+      {
+        "word": "données",
+        "freq": 2
+      },
+      {
+        "word": "permettra",
+        "freq": 2
+      },
+      {
+        "word": "création",
+        "freq": 2
+      },
+      {
+        "word": "entreprise",
+        "freq": 2
+      },
+      {
+        "word": "éducation",
+        "freq": 2
+      },
+      {
+        "word": "exemple",
+        "freq": 2
+      },
+      {
+        "word": "comment",
+        "freq": 2
+      },
+      {
+        "word": "utiliser",
+        "freq": 2
+      },
+      {
+        "word": "plateforme",
+        "freq": 2
+      },
+      {
+        "word": "logiciels",
+        "freq": 2
+      },
+      {
+        "word": "spark",
+        "freq": 2
+      },
+      {
+        "word": "sujets",
+        "freq": 2
+      },
+      {
+        "word": "pas",
+        "freq": 2
+      },
+      {
+        "word": "suivi",
+        "freq": 2
+      },
+      {
+        "word": "developer",
+        "freq": 1
+      },
+      {
+        "word": "plate",
+        "freq": 1
+      },
+      {
+        "word": "forme",
+        "freq": 1
+      },
+      {
+        "word": "laquelle",
+        "freq": 1
+      },
+      {
+        "word": "partir",
+        "freq": 1
+      },
+      {
+        "word": "matricule",
+        "freq": 1
+      },
+      {
+        "word": "consulter",
+        "freq": 1
+      },
+      {
+        "word": "disponibles",
+        "freq": 1
+      },
+      {
+        "word": "gerer",
+        "freq": 1
+      },
+      {
+        "word": "pression",
+        "freq": 1
+      },
+      {
+        "word": "entre",
+        "freq": 1
+      },
+      {
+        "word": "pouvoir",
+        "freq": 1
+      },
+      {
+        "word": "guidé",
+        "freq": 1
+      }
+    ],
+    "qualite_distribution": {
+      "NR1_evitement": 13,
+      "V_standard": 12,
+      "V_riche": 8,
+      "V_courte": 2,
+      "NR2_hors_sujet": 1
+    },
+    "sentiment_distribution": {
+      "positif": {
+        "n": 2,
+        "pct": 0.056
+      },
+      "négatif": {
+        "n": 3,
+        "pct": 0.083
+      },
+      "neutre": {
+        "n": 31,
+        "pct": 0.861
+      }
+    },
+    "categorie_distribution": {
+      "plateforme_ressources_academiques": 8,
+      "ia_education": 6,
+      "analyse_donnees_issea": 4,
+      "competences_tech": 3,
+      "infrastructure_services": 1
+    },
+    "longueur_stats": {
+      "moyenne": 22,
+      "max": 67,
+      "min": 1,
+      "distribution": {
+        "1": 1,
+        "2": 1,
+        "6": 1,
+        "9": 1,
+        "11": 1,
+        "12": 2,
+        "13": 3,
+        "14": 2,
+        "17": 1,
+        "20": 1,
+        "22": 1,
+        "23": 1,
+        "28": 1,
+        "38": 1,
+        "47": 1,
+        "48": 1,
+        "54": 1,
+        "67": 1
+      }
+    },
+    "verbatims": {
+      "V_riche": [
+        {
+          "S4Q01_texte_brut": "Pour moi c'est créer une application permettant de gerer la pression, entre les matières, les TD,.... On doit pouvoir être guidé pour les moins discipliné comme nous.",
+          "S4Q01_categorie": "ia_education"
+        },
+        {
+          "S4Q01_texte_brut": "Une application qui permet de mettre à disposition de toute l'école les anciens mémoires et rapport de stage des ainés. Ou encore, une application qui permet de mettre à la disposition de tous les étudiants les anciennes épreuves classées selon la classe la matière et l'année.",
+          "S4Q01_categorie": "plateforme_ressources_academiques"
+        },
+        {
+          "S4Q01_texte_brut": "Un projet sur la reconnaissance faciale des étudiants de l'ISSEA. Ou un projet sur la modélisation des amitiés à l'ISSEA.",
+          "S4Q01_categorie": "analyse_donnees_issea"
+        },
+        {
+          "S4Q01_texte_brut": "Projet portant sur la conception d'une application interactive sur un sujet précis (exemple : gestion des activités d'une entreprise ) et sur comment utiliser des outils innovants comme Github (plateforme utilisée par des développeurs pour collaborer sur des projets informatiques ) \nFormation sur de nouveaux logiciels d'analyse et de visualisation des données ,de Big Data et de cloud computing : exemple : power BI ,Eviews,Nvivo ,Spark ,Adobe Spark",
+          "S4Q01_categorie": "plateforme_ressources_academiques"
+        },
+        {
+          "S4Q01_texte_brut": "Une application web permettant de répertorier harmonieusement toutes les anciens sujets (fax) et mêmes les notes de cours de chaque classe et qui est accessible en ligne exclusivement pour les étudiants de l'ISSEA en demandant leur identité et leurs ID étudiant. L'accès en ligne permet",
+          "S4Q01_categorie": "plateforme_ressources_academiques"
+        }
+      ],
+      "V_standard": [
+        {
+          "S4Q01_texte_brut": "Developer une plate forme dans laquelle à partir de son matricule on pourrait consulter les notes disponibles",
+          "S4Q01_categorie": "plateforme_ressources_academiques"
+        },
+        {
+          "S4Q01_texte_brut": "Mettre sur pied une base de données qui permettra de savoir l’évolution professionnelle des statisticiens économistes après leur sortie.",
+          "S4Q01_categorie": "ia_education"
+        },
+        {
+          "S4Q01_texte_brut": "La création d'un projet de gestion automatique du personnel d'une entreprise",
+          "S4Q01_categorie": "infrastructure_services"
+        },
+        {
+          "S4Q01_texte_brut": "L'impact des IA sur l'éducation actuelle : doit-on repenser l'éducation ?",
+          "S4Q01_categorie": "ia_education"
+        },
+        {
+          "S4Q01_texte_brut": "L'étude des techniques d'apprentissage des étudiants de l'issea.",
+          "S4Q01_categorie": "analyse_donnees_issea"
+        }
+      ],
+      "NR3_sarcasme": []
+    }
+  },
+  "S4Q02": {
+    "id": "S4Q02",
+    "label": "Sortie de fin de semestre",
+    "n_total": 36,
+    "n_analysable": 33,
+    "n_evitement": 3,
+    "n_hors_sujet": 0,
+    "n_sarcasme": 1,
+    "taux_reponse_valide": 0.917,
+    "word_frequencies": [
+      {
+        "word": "activités",
+        "freq": 7
+      },
+      {
+        "word": "parc",
+        "freq": 6
+      },
+      {
+        "word": "plage",
+        "freq": 4
+      },
+      {
+        "word": "kribi",
+        "freq": 4
+      },
+      {
+        "word": "pas",
+        "freq": 4
+      },
+      {
+        "word": "cameroun",
+        "freq": 3
+      },
+      {
+        "word": "sport",
+        "freq": 3
+      },
+      {
+        "word": "lieu",
+        "freq": 3
+      },
+      {
+        "word": "sortie",
+        "freq": 2
+      },
+      {
+        "word": "mont",
+        "freq": 2
+      },
+      {
+        "word": "danse",
+        "freq": 2
+      },
+      {
+        "word": "exotique",
+        "freq": 2
+      },
+      {
+        "word": "restaurant",
+        "freq": 2
+      },
+      {
+        "word": "visiter",
+        "freq": 2
+      },
+      {
+        "word": "randonnée",
+        "freq": 2
+      },
+      {
+        "word": "organisation",
+        "freq": 2
+      },
+      {
+        "word": "activité",
+        "freq": 2
+      },
+      {
+        "word": "jeux",
+        "freq": 2
+      },
+      {
+        "word": "picnic",
+        "freq": 2
+      },
+      {
+        "word": "baka",
+        "freq": 1
+      },
+      {
+        "word": "monsieur",
+        "freq": 1
+      },
+      {
+        "word": "parfait",
+        "freq": 1
+      },
+      {
+        "word": "soyez",
+        "freq": 1
+      },
+      {
+        "word": "sérieux",
+        "freq": 1
+      },
+      {
+        "word": "musé",
+        "freq": 1
+      },
+      {
+        "word": "zoo",
+        "freq": 1
+      },
+      {
+        "word": "présidence",
+        "freq": 1
+      },
+      {
+        "word": "whaou",
+        "freq": 1
+      },
+      {
+        "word": "crée",
+        "freq": 1
+      },
+      {
+        "word": "nos",
+        "freq": 1
+      },
+      {
+        "word": "propres",
+        "freq": 1
+      },
+      {
+        "word": "jeu",
+        "freq": 1
+      },
+      {
+        "word": "desociété",
+        "freq": 1
+      },
+      {
+        "word": "action",
+        "freq": 1
+      },
+      {
+        "word": "vérité",
+        "freq": 1
+      },
+      {
+        "word": "concours",
+        "freq": 1
+      },
+      {
+        "word": "chant",
+        "freq": 1
+      },
+      {
+        "word": "propose",
+        "freq": 1
+      },
+      {
+        "word": "aille",
+        "freq": 1
+      },
+      {
+        "word": "endroit",
+        "freq": 1
+      },
+      {
+        "word": "nouveau",
+        "freq": 1
+      },
+      {
+        "word": "pourra",
+        "freq": 1
+      },
+      {
+        "word": "belles",
+        "freq": 1
+      },
+      {
+        "word": "photos",
+        "freq": 1
+      },
+      {
+        "word": "souvenir",
+        "freq": 1
+      },
+      {
+        "word": "piscine",
+        "freq": 1
+      },
+      {
+        "word": "etc",
+        "freq": 1
+      },
+      {
+        "word": "quelque",
+        "freq": 1
+      },
+      {
+        "word": "chose",
+        "freq": 1
+      },
+      {
+        "word": "beau",
+        "freq": 1
+      }
+    ],
+    "qualite_distribution": {
+      "V_standard": 17,
+      "V_courte": 12,
+      "NR1_evitement": 3,
+      "V_riche": 3,
+      "NR3_sarcasme": 1
+    },
+    "sentiment_distribution": {
+      "positif": {
+        "n": 3,
+        "pct": 0.083
+      },
+      "négatif": {
+        "n": 3,
+        "pct": 0.083
+      },
+      "neutre": {
+        "n": 30,
+        "pct": 0.833
+      }
+    },
+    "categorie_distribution": {
+      "detente_urbaine": 14,
+      "nature_plage": 12,
+      "sport_activite": 3,
+      "refus_scepticisme": 2,
+      "culturel_educatif": 2
+    },
+    "longueur_stats": {
+      "moyenne": 9.2,
+      "max": 37,
+      "min": 1,
+      "distribution": {
+        "1": 2,
+        "2": 4,
+        "3": 4,
+        "4": 2,
+        "5": 1,
+        "6": 3,
+        "7": 3,
+        "8": 2,
+        "10": 1,
+        "11": 2,
+        "12": 1,
+        "13": 1,
+        "14": 1,
+        "17": 2,
+        "20": 1,
+        "23": 1,
+        "29": 1,
+        "37": 1
+      }
+    },
+    "verbatims": {
+      "V_riche": [
+        {
+          "S4Q02_texte_brut": "Je propose qu'on aille dans un endroit nouveau, un peu exotique où on pourra faire de belles photos souvenir. ça peut être à la plage, piscine, restaurant, etc",
+          "S4Q02_categorie": "nature_plage",
+          "interpretation_reelle": null
+        },
+        {
+          "S4Q02_texte_brut": "Exemples de lieu : lieux de détente ( centres sportifs ) ,entreprises pour des journées portes ouvertes \nExemple d'activité : sport , immersion professionnelle , colloque ou Conférence",
+          "S4Q02_categorie": "sport_activite",
+          "interpretation_reelle": null
+        },
+        {
+          "S4Q02_texte_brut": "N'importe quel lieu et activités me conviendraient à condition que les dites activités demandent la participation active et simultané des participants (pas de chacun sur son téléphone ou de ceux ayant la tête dans les nuages)",
+          "S4Q02_categorie": "culturel_educatif",
+          "interpretation_reelle": null
+        }
+      ],
+      "V_standard": [
+        {
+          "S4Q02_texte_brut": "Un musé, un zoo, la présidence",
+          "S4Q02_categorie": "detente_urbaine",
+          "interpretation_reelle": null
+        },
+        {
+          "S4Q02_texte_brut": "Whaou pour moi le parc et on crée nos propres activités, jeu desociété, action vérité, les concours de danse, chant,....",
+          "S4Q02_categorie": "detente_urbaine",
+          "interpretation_reelle": null
+        },
+        {
+          "S4Q02_texte_brut": "Parc ou quelque chose d'exotique, beau dans la nature.",
+          "S4Q02_categorie": "detente_urbaine",
+          "interpretation_reelle": null
+        },
+        {
+          "S4Q02_texte_brut": "Les picnics dans les bois de sainte Anastasie",
+          "S4Q02_categorie": "nature_plage",
+          "interpretation_reelle": null
+        },
+        {
+          "S4Q02_texte_brut": "En dehors de Yaoundé afin de permettre aux étrangers de visiter le Cameroun profond avec ses cultures",
+          "S4Q02_categorie": "nature_plage",
+          "interpretation_reelle": null
+        }
+      ],
+      "NR3_sarcasme": [
+        {
+          "S4Q02_texte_brut": "Une sortie avec le baka de monsieur Parfait là ? Soyez sérieux",
+          "S4Q02_categorie": "refus_scepticisme",
+          "interpretation_reelle": "Scepticisme envers l'organisation des sorties scolaires passées avec le chauffeur du bus Monsieur Parfait"
+        }
+      ]
+    }
+  },
+  "S4Q03": {
+    "id": "S4Q03",
+    "label": "Améliorer l'école",
+    "n_total": 36,
+    "n_analysable": 33,
+    "n_evitement": 3,
+    "n_hors_sujet": 0,
+    "n_sarcasme": 0,
+    "taux_reponse_valide": 0.917,
+    "word_frequencies": [
+      {
+        "word": "étudiants",
+        "freq": 5
+      },
+      {
+        "word": "école",
+        "freq": 4
+      },
+      {
+        "word": "cours",
+        "freq": 4
+      },
+      {
+        "word": "bancs",
+        "freq": 4
+      },
+      {
+        "word": "mettre",
+        "freq": 4
+      },
+      {
+        "word": "abidjan",
+        "freq": 3
+      },
+      {
+        "word": "terminer",
+        "freq": 3
+      },
+      {
+        "word": "trop",
+        "freq": 3
+      },
+      {
+        "word": "changer",
+        "freq": 3
+      },
+      {
+        "word": "tables",
+        "freq": 3
+      },
+      {
+        "word": "wifi",
+        "freq": 3
+      },
+      {
+        "word": "toilettes",
+        "freq": 2
+      },
+      {
+        "word": "bus",
+        "freq": 2
+      },
+      {
+        "word": "pourtant",
+        "freq": 2
+      },
+      {
+        "word": "construction",
+        "freq": 2
+      },
+      {
+        "word": "bâtiments",
+        "freq": 2
+      },
+      {
+        "word": "acheter",
+        "freq": 2
+      },
+      {
+        "word": "terrain",
+        "freq": 2
+      },
+      {
+        "word": "sport",
+        "freq": 2
+      },
+      {
+        "word": "améliorer",
+        "freq": 2
+      },
+      {
+        "word": "infrastructures",
+        "freq": 2
+      },
+      {
+        "word": "confort",
+        "freq": 2
+      },
+      {
+        "word": "entreprises",
+        "freq": 2
+      },
+      {
+        "word": "faciliter",
+        "freq": 2
+      },
+      {
+        "word": "bonne",
+        "freq": 2
+      },
+      {
+        "word": "place",
+        "freq": 2
+      },
+      {
+        "word": "vidéos",
+        "freq": 2
+      },
+      {
+        "word": "projecteur",
+        "freq": 2
+      },
+      {
+        "word": "formation",
+        "freq": 2
+      },
+      {
+        "word": "pas",
+        "freq": 2
+      },
+      {
+        "word": "trouve",
+        "freq": 2
+      },
+      {
+        "word": "confortables",
+        "freq": 2
+      },
+      {
+        "word": "amphi",
+        "freq": 2
+      },
+      {
+        "word": "importe",
+        "freq": 2
+      },
+      {
+        "word": "finir",
+        "freq": 1
+      },
+      {
+        "word": "construire",
+        "freq": 1
+      },
+      {
+        "word": "issea",
+        "freq": 1
+      },
+      {
+        "word": "vraies",
+        "freq": 1
+      },
+      {
+        "word": "sales",
+        "freq": 1
+      },
+      {
+        "word": "classe",
+        "freq": 1
+      },
+      {
+        "word": "vrais",
+        "freq": 1
+      },
+      {
+        "word": "augmenter",
+        "freq": 1
+      },
+      {
+        "word": "nombre",
+        "freq": 1
+      },
+      {
+        "word": "arrêter",
+        "freq": 1
+      },
+      {
+        "word": "faux",
+        "freq": 1
+      },
+      {
+        "word": "prouving",
+        "freq": 1
+      },
+      {
+        "word": "rien",
+        "freq": 1
+      },
+      {
+        "word": "contrairement",
+        "freq": 1
+      },
+      {
+        "word": "pige",
+        "freq": 1
+      },
+      {
+        "word": "partout",
+        "freq": 1
+      }
+    ],
+    "qualite_distribution": {
+      "V_standard": 16,
+      "V_riche": 10,
+      "V_courte": 7,
+      "NR1_evitement": 3
+    },
+    "sentiment_distribution": {
+      "positif": {
+        "n": 5,
+        "pct": 0.139
+      },
+      "négatif": {
+        "n": 7,
+        "pct": 0.194
+      },
+      "neutre": {
+        "n": 24,
+        "pct": 0.667
+      }
+    },
+    "categorie_distribution": {},
+    "longueur_stats": {
+      "moyenne": 15,
+      "max": 40,
+      "min": 2,
+      "distribution": {
+        "2": 1,
+        "3": 1,
+        "4": 5,
+        "6": 1,
+        "7": 5,
+        "9": 1,
+        "10": 1,
+        "11": 3,
+        "12": 1,
+        "14": 1,
+        "17": 1,
+        "19": 1,
+        "20": 1,
+        "21": 1,
+        "23": 1,
+        "28": 3,
+        "30": 1,
+        "31": 1,
+        "32": 1,
+        "33": 1,
+        "40": 1
+      }
+    },
+    "verbatims": {
+      "V_riche": [
+        {
+          "S4Q03_texte_brut": "Finir de construire l'ISSEA avec de vraies sales de classe de vrais toilettes et augmenter le nombre de Bus arrêter avec le faux prouving de l'école pourtant il n'y a rien contrairement à Abidjan qui pige partout"
+        },
+        {
+          "S4Q03_texte_brut": "Le batiment de l'école c'est trop désagréable et changer d'emplacement ou acheter une autre partie en integrant un terrain de sport. Un environnement aussi ou meilleur que Abidjan."
+        },
+        {
+          "S4Q03_texte_brut": "Je commencerais par améliorer les infrastructures (bâtiments, bus, terrain de sport, etc) et à arranger le côté réseaux sociaux afin d'améliorer la visibilité de l'école au niveau national et international."
+        },
+        {
+          "S4Q03_texte_brut": "La flexibilité trop de pression unitile, \nEssayez de copier ce que fais l'ENSEA d'Abidjan en terme d'ouverture pour les etudiant et d'activités extra académique"
+        },
+        {
+          "S4Q03_texte_brut": "Si j’ai le pouvoir j’installerai un wifi et je chercherai des accords avec les entreprises pour faciliter le stage des étudiants"
+        }
+      ],
+      "V_standard": [
+        {
+          "S4Q03_texte_brut": "Terminer la construction des bâtiments en cours"
+        },
+        {
+          "S4Q03_texte_brut": "J’annulerai les cours de dimanche"
+        },
+        {
+          "S4Q03_texte_brut": "Le confort des bancs et des tables. C'est juste inacceptable !"
+        },
+        {
+          "S4Q03_texte_brut": "Mettre le Wi-Fi pour les étudiants"
+        },
+        {
+          "S4Q03_texte_brut": "Revoir la formation des apprenants et l'adaptater au concept actuel"
+        }
+      ],
+      "NR3_sarcasme": []
+    }
+  },
+  "S4Q04": {
+    "id": "S4Q04",
+    "label": "Priorité président COMET",
+    "n_total": 36,
+    "n_analysable": 30,
+    "n_evitement": 6,
+    "n_hors_sujet": 0,
+    "n_sarcasme": 2,
+    "taux_reponse_valide": 0.833,
+    "word_frequencies": [
+      {
+        "word": "étudiants",
+        "freq": 14
+      },
+      {
+        "word": "activités",
+        "freq": 4
+      },
+      {
+        "word": "aînés",
+        "freq": 4
+      },
+      {
+        "word": "supplication",
+        "freq": 4
+      },
+      {
+        "word": "cours",
+        "freq": 3
+      },
+      {
+        "word": "vie",
+        "freq": 3
+      },
+      {
+        "word": "conditions",
+        "freq": 3
+      },
+      {
+        "word": "pas",
+        "freq": 3
+      },
+      {
+        "word": "epsi",
+        "freq": 3
+      },
+      {
+        "word": "mettrai",
+        "freq": 3
+      },
+      {
+        "word": "travailler",
+        "freq": 3
+      },
+      {
+        "word": "compétences",
+        "freq": 2
+      },
+      {
+        "word": "priorité",
+        "freq": 2
+      },
+      {
+        "word": "serait",
+        "freq": 2
+      },
+      {
+        "word": "projecteur",
+        "freq": 2
+      },
+      {
+        "word": "école",
+        "freq": 2
+      },
+      {
+        "word": "administration",
+        "freq": 2
+      },
+      {
+        "word": "amélioration",
+        "freq": 2
+      },
+      {
+        "word": "formation",
+        "freq": 2
+      },
+      {
+        "word": "issea",
+        "freq": 2
+      },
+      {
+        "word": "place",
+        "freq": 2
+      },
+      {
+        "word": "droits",
+        "freq": 2
+      },
+      {
+        "word": "maximum",
+        "freq": 2
+      },
+      {
+        "word": "cadets",
+        "freq": 2
+      },
+      {
+        "word": "estudiantine",
+        "freq": 2
+      },
+      {
+        "word": "organiser",
+        "freq": 2
+      },
+      {
+        "word": "clubs",
+        "freq": 2
+      },
+      {
+        "word": "évite",
+        "freq": 2
+      },
+      {
+        "word": "supprimer",
+        "freq": 1
+      },
+      {
+        "word": "cpi",
+        "freq": 1
+      },
+      {
+        "word": "annulation",
+        "freq": 1
+      },
+      {
+        "word": "dimanche",
+        "freq": 1
+      },
+      {
+        "word": "créer",
+        "freq": 1
+      },
+      {
+        "word": "plate",
+        "freq": 1
+      },
+      {
+        "word": "forme",
+        "freq": 1
+      },
+      {
+        "word": "consultation",
+        "freq": 1
+      },
+      {
+        "word": "notes",
+        "freq": 1
+      },
+      {
+        "word": "aider",
+        "freq": 1
+      },
+      {
+        "word": "renforcer",
+        "freq": 1
+      },
+      {
+        "word": "pratiques",
+        "freq": 1
+      },
+      {
+        "word": "distrayant",
+        "freq": 1
+      },
+      {
+        "word": "encourager",
+        "freq": 1
+      },
+      {
+        "word": "associative",
+        "freq": 1
+      },
+      {
+        "word": "extrascolaires",
+        "freq": 1
+      },
+      {
+        "word": "améliorer",
+        "freq": 1
+      },
+      {
+        "word": "apprentissage",
+        "freq": 1
+      },
+      {
+        "word": "rallonges",
+        "freq": 1
+      },
+      {
+        "word": "rideaux",
+        "freq": 1
+      },
+      {
+        "word": "tables",
+        "freq": 1
+      },
+      {
+        "word": "bancs",
+        "freq": 1
+      }
+    ],
+    "qualite_distribution": {
+      "V_standard": 17,
+      "NR1_evitement": 6,
+      "V_riche": 6,
+      "V_courte": 5,
+      "NR3_sarcasme": 2
+    },
+    "sentiment_distribution": {
+      "positif": {
+        "n": 5,
+        "pct": 0.139
+      },
+      "négatif": {
+        "n": 4,
+        "pct": 0.111
+      },
+      "neutre": {
+        "n": 27,
+        "pct": 0.75
+      }
+    },
+    "categorie_distribution": {},
+    "longueur_stats": {
+      "moyenne": 14.9,
+      "max": 72,
+      "min": 3,
+      "distribution": {
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 1,
+        "8": 3,
+        "10": 2,
+        "11": 1,
+        "12": 2,
+        "14": 2,
+        "15": 1,
+        "18": 1,
+        "19": 1,
+        "20": 1,
+        "26": 2,
+        "31": 1,
+        "34": 1,
+        "36": 1,
+        "72": 1
+      }
+    },
+    "verbatims": {
+      "V_riche": [
+        {
+          "S4Q04_texte_brut": "Améliorer les conditions d'apprentissage ( projecteur, rallonges, rideaux, tables bancs et SURTOUT climatisation). Les étudiants n'ont pas vraiment le temps de faire de vraies activités. Le confort est la priorité.",
+          "interpretation_reelle": null
+        },
+        {
+          "S4Q04_texte_brut": "Je solliciterai des don, pour ouvrir une reprographie dans l'école, je mettrai une cagnotte pour l'aide santé, et je mettrai en place un comité de droits et des devoirs de l'étudiant.",
+          "interpretation_reelle": null
+        },
+        {
+          "S4Q04_texte_brut": "Faciliter au maximum l'insertion professionnelle des étudiants à travers la diversification des partenariats ,des rencontres aînés -cadets pour la présentation des opportunités après la formation",
+          "interpretation_reelle": null
+        },
+        {
+          "S4Q04_texte_brut": "La propriété serait de mettre en œuvre les stratégies nécessaires dans la préparation des étudiants aux examens pour qu'il n'y ait plus d'échoués.",
+          "interpretation_reelle": null
+        },
+        {
+          "S4Q04_texte_brut": "Je pense que le problème principal de la plupart des camarades est de pouvoir valider sans trop de stress, pour ce faire, je mettrai en place des groupes d'aînés qui s'en sortent afin de périodiquement travailler avec des cadets, pour que de 1, on évite l'accumulation des cours et de 2, on évite le travail inutile grâce à l'expérience des aînés. Les aînés auront bien sûr une motivation",
+          "interpretation_reelle": null
+        }
+      ],
+      "V_standard": [
+        {
+          "S4Q04_texte_brut": "Annulation des cours du dimanche et créer cette plate forme de consultation des notes",
+          "interpretation_reelle": null
+        },
+        {
+          "S4Q04_texte_brut": "Aider les étudiants à renforcer leurs compétences pratiques tout en se distrayant.",
+          "interpretation_reelle": null
+        },
+        {
+          "S4Q04_texte_brut": "Ma priorité serait d'encourager la vie associative et les activités extrascolaires",
+          "interpretation_reelle": null
+        },
+        {
+          "S4Q04_texte_brut": "Faire un deployer pour qu'on ne fasse pas cours samedis",
+          "interpretation_reelle": null
+        },
+        {
+          "S4Q04_texte_brut": "Convaincre les responsables de l’école d’installer le wifi",
+          "interpretation_reelle": null
+        }
+      ],
+      "NR3_sarcasme": [
+        {
+          "S4Q04_texte_brut": "Supprimer la CPI",
+          "interpretation_reelle": "Réaction forte contre les conseils de classe institutionnels perçus comme humiliants"
+        },
+        {
+          "S4Q04_texte_brut": "EPSI, EPSI et encore EPSI",
+          "interpretation_reelle": "Priorité absolue: faire en sorte que la bourse EPSI arrive plus tôt"
+        }
+      ]
+    }
+  },
+  "S5Q01": {
+    "id": "S5Q01",
+    "label": "Conseil au filleul",
+    "n_total": 36,
+    "n_analysable": 35,
+    "n_evitement": 1,
+    "n_hors_sujet": 0,
+    "n_sarcasme": 2,
+    "taux_reponse_valide": 0.972,
+    "word_frequencies": [
+      {
+        "word": "travailler",
+        "freq": 10
+      },
+      {
+        "word": "cours",
+        "freq": 8
+      },
+      {
+        "word": "jour",
+        "freq": 8
+      },
+      {
+        "word": "fax",
+        "freq": 7
+      },
+      {
+        "word": "temps",
+        "freq": 7
+      },
+      {
+        "word": "travail",
+        "freq": 7
+      },
+      {
+        "word": "pas",
+        "freq": 5
+      },
+      {
+        "word": "anciens",
+        "freq": 4
+      },
+      {
+        "word": "comprendre",
+        "freq": 3
+      },
+      {
+        "word": "lire",
+        "freq": 3
+      },
+      {
+        "word": "rythme",
+        "freq": 3
+      },
+      {
+        "word": "chaque",
+        "freq": 3
+      },
+      {
+        "word": "accumuler",
+        "freq": 3
+      },
+      {
+        "word": "jours",
+        "freq": 3
+      },
+      {
+        "word": "bon",
+        "freq": 2
+      },
+      {
+        "word": "façon",
+        "freq": 2
+      },
+      {
+        "word": "suivre",
+        "freq": 2
+      },
+      {
+        "word": "sujets",
+        "freq": 2
+      },
+      {
+        "word": "fur",
+        "freq": 2
+      },
+      {
+        "word": "mesure",
+        "freq": 2
+      },
+      {
+        "word": "trouver",
+        "freq": 2
+      },
+      {
+        "word": "objectifs",
+        "freq": 2
+      },
+      {
+        "word": "constant",
+        "freq": 2
+      },
+      {
+        "word": "essayer",
+        "freq": 2
+      },
+      {
+        "word": "éviter",
+        "freq": 2
+      },
+      {
+        "word": "autres",
+        "freq": 2
+      },
+      {
+        "word": "cas",
+        "freq": 2
+      },
+      {
+        "word": "dormir",
+        "freq": 2
+      },
+      {
+        "word": "organiser",
+        "freq": 2
+      },
+      {
+        "word": "gérer",
+        "freq": 2
+      },
+      {
+        "word": "gars",
+        "freq": 1
+      },
+      {
+        "word": "petit",
+        "freq": 1
+      },
+      {
+        "word": "faut",
+        "freq": 1
+      },
+      {
+        "word": "humble",
+        "freq": 1
+      },
+      {
+        "word": "devant",
+        "freq": 1
+      },
+      {
+        "word": "sans",
+        "freq": 1
+      },
+      {
+        "word": "correction",
+        "freq": 1
+      },
+      {
+        "word": "laisse",
+        "freq": 1
+      },
+      {
+        "word": "génie",
+        "freq": 1
+      },
+      {
+        "word": "fini",
+        "freq": 1
+      },
+      {
+        "word": "concours",
+        "freq": 1
+      },
+      {
+        "word": "mettre",
+        "freq": 1
+      },
+      {
+        "word": "école",
+        "freq": 1
+      },
+      {
+        "word": "dos",
+        "freq": 1
+      },
+      {
+        "word": "seule",
+        "freq": 1
+      },
+      {
+        "word": "traiter",
+        "freq": 1
+      },
+      {
+        "word": "toutes",
+        "freq": 1
+      },
+      {
+        "word": "fiches",
+        "freq": 1
+      },
+      {
+        "word": "explications",
+        "freq": 1
+      },
+      {
+        "word": "prof",
+        "freq": 1
+      }
+    ],
+    "qualite_distribution": {
+      "V_standard": 21,
+      "V_riche": 7,
+      "V_courte": 5,
+      "NR3_sarcasme": 2,
+      "NR1_evitement": 1
+    },
+    "sentiment_distribution": {
+      "positif": {
+        "n": 9,
+        "pct": 0.25
+      },
+      "négatif": {
+        "n": 5,
+        "pct": 0.139
+      },
+      "neutre": {
+        "n": 22,
+        "pct": 0.611
+      }
+    },
+    "categorie_distribution": {},
+    "longueur_stats": {
+      "moyenne": 12.2,
+      "max": 32,
+      "min": 1,
+      "distribution": {
+        "1": 1,
+        "2": 1,
+        "3": 2,
+        "4": 1,
+        "5": 4,
+        "6": 2,
+        "7": 2,
+        "8": 1,
+        "9": 2,
+        "10": 1,
+        "11": 2,
+        "12": 2,
+        "13": 1,
+        "14": 2,
+        "15": 2,
+        "19": 1,
+        "21": 1,
+        "22": 2,
+        "23": 1,
+        "24": 2,
+        "27": 1,
+        "32": 1
+      }
+    },
+    "verbatims": {
+      "V_riche": [
+        {
+          "S5Q01_texte_brut": "Une seule façon \nBien suivre les cours, traiter toutes les fiches de td, faire tous les anciens sujets, bien comprendre les explications du prof .",
+          "interpretation_reelle": null
+        },
+        {
+          "S5Q01_texte_brut": "Il va devoir serrer les dents[RIRE_FORT]. Et trouver un emplois de temps ou une méthode qui marche pour LUI et s'y tenir !",
+          "interpretation_reelle": null
+        },
+        {
+          "S5Q01_texte_brut": "Garder toujours l'équilibre personnel en faisant du sport et se divertir de temps en temps, ainsi que discuter avec les autres",
+          "interpretation_reelle": null
+        },
+        {
+          "S5Q01_texte_brut": "De bien répartir son temps de travail, de le respecter sérieusement et de toujours trouver un peu de temps pour s'amuser.",
+          "interpretation_reelle": null
+        },
+        {
+          "S5Q01_texte_brut": "Dans le meilleur des cas, un travail tous les jours et un programme stricte incluant des Moments de détente. \nDans le pire des cas, faxer, lire le cours et comprendre les fax",
+          "interpretation_reelle": null
+        }
+      ],
+      "V_standard": [
+        {
+          "S5Q01_texte_brut": "Faire tous ces TD, lire le cours après et faire les anciens épreuves. Tout faaire et chercher les corrections.",
+          "interpretation_reelle": null
+        },
+        {
+          "S5Q01_texte_brut": "Suivre tous les cours et les lire au fur et à mesure.",
+          "interpretation_reelle": null
+        },
+        {
+          "S5Q01_texte_brut": "Qu'il se fixe des objectifs clairs",
+          "interpretation_reelle": null
+        },
+        {
+          "S5Q01_texte_brut": "Être attentif en salle et travailler les anciens sujer",
+          "interpretation_reelle": null
+        },
+        {
+          "S5Q01_texte_brut": "En ayant un rythme de travail constant il y'a toujours un bon résultat",
+          "interpretation_reelle": null
+        }
+      ],
+      "NR3_sarcasme": [
+        {
+          "S5Q01_texte_brut": "Gars mon petit il faut être humble devant le bon fax , un fax sans correction n'est pas un fax laisse le génie ça fini au concours",
+          "interpretation_reelle": "Conseille de faxer intensivement et de ne pas chercher à comprendre comme au concours"
+        },
+        {
+          "S5Q01_texte_brut": "Mettre l'école au dos",
+          "interpretation_reelle": "Paradoxal: étudiant reconnu pour faxer intensivement. Façade de désinvolture"
+        }
+      ]
+    }
+  },
+  "S5Q02": {
+    "id": "S5Q02",
+    "label": "Compréhension réelle ?",
+    "n_total": 36,
+    "n_analysable": 35,
+    "n_evitement": 1,
+    "n_hors_sujet": 0,
+    "n_sarcasme": 1,
+    "taux_reponse_valide": 0.972,
+    "word_frequencies": [
+      {
+        "word": "oui",
+        "freq": 23
+      },
+      {
+        "word": "pas",
+        "freq": 13
+      },
+      {
+        "word": "comprendre",
+        "freq": 9
+      },
+      {
+        "word": "certaines",
+        "freq": 8
+      },
+      {
+        "word": "comprends",
+        "freq": 7
+      },
+      {
+        "word": "matières",
+        "freq": 7
+      },
+      {
+        "word": "cours",
+        "freq": 5
+      },
+      {
+        "word": "autres",
+        "freq": 5
+      },
+      {
+        "word": "temps",
+        "freq": 5
+      },
+      {
+        "word": "fais",
+        "freq": 4
+      },
+      {
+        "word": "apprends",
+        "freq": 4
+      },
+      {
+        "word": "suis",
+        "freq": 4
+      },
+      {
+        "word": "notes",
+        "freq": 3
+      },
+      {
+        "word": "indicateur",
+        "freq": 3
+      },
+      {
+        "word": "certains",
+        "freq": 3
+      },
+      {
+        "word": "non",
+        "freq": 3
+      },
+      {
+        "word": "projets",
+        "freq": 3
+      },
+      {
+        "word": "cas",
+        "freq": 3
+      },
+      {
+        "word": "valider",
+        "freq": 3
+      },
+      {
+        "word": "celles",
+        "freq": 3
+      },
+      {
+        "word": "vie",
+        "freq": 2
+      },
+      {
+        "word": "réelle",
+        "freq": 2
+      },
+      {
+        "word": "assez",
+        "freq": 2
+      },
+      {
+        "word": "sais",
+        "freq": 2
+      },
+      {
+        "word": "matière",
+        "freq": 2
+      },
+      {
+        "word": "compliqué",
+        "freq": 2
+      },
+      {
+        "word": "théorie",
+        "freq": 2
+      },
+      {
+        "word": "pratiques",
+        "freq": 2
+      },
+      {
+        "word": "cela",
+        "freq": 2
+      },
+      {
+        "word": "doit",
+        "freq": 2
+      },
+      {
+        "word": "capable",
+        "freq": 2
+      },
+      {
+        "word": "concepts",
+        "freq": 2
+      },
+      {
+        "word": "intéresse",
+        "freq": 2
+      },
+      {
+        "word": "rythme",
+        "freq": 2
+      },
+      {
+        "word": "disciplines",
+        "freq": 2
+      },
+      {
+        "word": "notions",
+        "freq": 2
+      },
+      {
+        "word": "permet",
+        "freq": 2
+      },
+      {
+        "word": "pense",
+        "freq": 2
+      },
+      {
+        "word": "réellement",
+        "freq": 2
+      },
+      {
+        "word": "économie",
+        "freq": 2
+      },
+      {
+        "word": "manière",
+        "freq": 2
+      },
+      {
+        "word": "simplement",
+        "freq": 2
+      },
+      {
+        "word": "juste",
+        "freq": 2
+      },
+      {
+        "word": "valide",
+        "freq": 2
+      },
+      {
+        "word": "bonne",
+        "freq": 2
+      },
+      {
+        "word": "compréhension",
+        "freq": 2
+      },
+      {
+        "word": "contre",
+        "freq": 2
+      },
+      {
+        "word": "sans",
+        "freq": 2
+      },
+      {
+        "word": "métier",
+        "freq": 2
+      },
+      {
+        "word": "statisticien",
+        "freq": 2
+      }
+    ],
+    "qualite_distribution": {
+      "V_standard": 18,
+      "V_riche": 12,
+      "V_courte": 4,
+      "NR1_evitement": 1,
+      "NR3_sarcasme": 1
+    },
+    "sentiment_distribution": {
+      "positif": {
+        "n": 24,
+        "pct": 0.667
+      },
+      "négatif": {
+        "n": 5,
+        "pct": 0.139
+      },
+      "neutre": {
+        "n": 7,
+        "pct": 0.194
+      }
+    },
+    "categorie_distribution": {},
+    "longueur_stats": {
+      "moyenne": 20.2,
+      "max": 77,
+      "min": 1,
+      "distribution": {
+        "1": 2,
+        "2": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "9": 2,
+        "10": 2,
+        "11": 3,
+        "12": 3,
+        "13": 2,
+        "15": 1,
+        "16": 1,
+        "17": 1,
+        "18": 1,
+        "19": 1,
+        "21": 1,
+        "25": 1,
+        "27": 2,
+        "32": 2,
+        "34": 1,
+        "35": 1,
+        "38": 1,
+        "50": 1,
+        "73": 1,
+        "77": 1
+      }
+    },
+    "verbatims": {
+      "V_riche": [
+        {
+          "S5Q02_texte_brut": "Déjà je ne m'attarde pas sur les notes comme indicateur de performance, si oui comme un indicateur de niveau de récitation des corrections c'est le meilleur indicateur. Pour être certain de comprendre ce que tu fais il faut faire les gombos voilà où tu te confrontes un peu à la vie réelle tu apprends tout en te faisant de l'argent et tu t'en sors un peu avec le eru à l'hôpital central.",
+          "interpretation_reelle": null
+        },
+        {
+          "S5Q02_texte_brut": "Pas vraiment, j’ai l’impression que je ne sais mm pas ce que je fais, puis qu’il y a aucune matière clé que je maitrise",
+          "interpretation_reelle": null
+        },
+        {
+          "S5Q02_texte_brut": "Je dirai que tout ce qui est technique en déhors des Matrh abstrait je suis très fort avec un accent en informatique. Vraiment les maths compliqué comme les théorie de proba, processus stoch je suis perdu. Mais les trucs pratiques avec ma participations dans certaines activité je suis très bien.",
+          "interpretation_reelle": null
+        },
+        {
+          "S5Q02_texte_brut": "Oui, cela ce vérifie lorsqu'on doit travailler sur les projets académiques. Je me sens capable dans ces cas d'utiliser ce que j'apprends en classe.",
+          "interpretation_reelle": null
+        },
+        {
+          "S5Q02_texte_brut": "Oui. Je comprends les concepts de base et je suis capable de trouver l'application réel de ces que j'apprends. Bien-sûr je n'apprends pas tout notamment les matières qui ne m'intéresse pas du tout.",
+          "interpretation_reelle": null
+        }
+      ],
+      "V_standard": [
+        {
+          "S5Q02_texte_brut": "Dans l'ensemble oui, spécifiquement oui pour certains cours mais non pour les cours théoriques et assez abstraits",
+          "interpretation_reelle": null
+        },
+        {
+          "S5Q02_texte_brut": "Oui puisque j'arrive à expliquer",
+          "interpretation_reelle": null
+        },
+        {
+          "S5Q02_texte_brut": "Non. Le rythme de dispensation des cours est rapide",
+          "interpretation_reelle": null
+        },
+        {
+          "S5Q02_texte_brut": "Oui il y'a certaines matières que je comprends",
+          "interpretation_reelle": null
+        },
+        {
+          "S5Q02_texte_brut": "Pour certaines disciplines. Pour d'autres la pression ne me permets pas",
+          "interpretation_reelle": null
+        }
+      ],
+      "NR3_sarcasme": [
+        {
+          "S5Q02_texte_brut": "Noho je veux juste valider",
+          "interpretation_reelle": "Sarcasme/ironie détecté - annotation manuelle requise"
+        }
+      ]
+    }
+  },
+  "S5Q03a": {
+    "id": "S5Q03a",
+    "label": "Domaines d'aisance",
+    "n_total": 36,
+    "n_analysable": 33,
+    "n_evitement": 3,
+    "n_hors_sujet": 0,
+    "n_sarcasme": 1,
+    "taux_reponse_valide": 0.917,
+    "word_frequencies": [
+      {
+        "word": "statistique",
+        "freq": 7
+      },
+      {
+        "word": "matières",
+        "freq": 7
+      },
+      {
+        "word": "économie",
+        "freq": 6
+      },
+      {
+        "word": "théorie",
+        "freq": 5
+      },
+      {
+        "word": "estimation",
+        "freq": 5
+      },
+      {
+        "word": "programmation",
+        "freq": 5
+      },
+      {
+        "word": "statistiques",
+        "freq": 4
+      },
+      {
+        "word": "aime",
+        "freq": 4
+      },
+      {
+        "word": "base_de_données",
+        "freq": 3
+      },
+      {
+        "word": "informatiques",
+        "freq": 3
+      },
+      {
+        "word": "machine_learning",
+        "freq": 3
+      },
+      {
+        "word": "mathématiques",
+        "freq": 3
+      },
+      {
+        "word": "pas",
+        "freq": 3
+      },
+      {
+        "word": "économiques",
+        "freq": 3
+      },
+      {
+        "word": "terme",
+        "freq": 2
+      },
+      {
+        "word": "pense",
+        "freq": 2
+      },
+      {
+        "word": "comprends",
+        "freq": 2
+      },
+      {
+        "word": "suis",
+        "freq": 2
+      },
+      {
+        "word": "aise",
+        "freq": 2
+      },
+      {
+        "word": "outils",
+        "freq": 2
+      },
+      {
+        "word": "numériques",
+        "freq": 2
+      },
+      {
+        "word": "tests",
+        "freq": 2
+      },
+      {
+        "word": "partout",
+        "freq": 2
+      },
+      {
+        "word": "logiciel",
+        "freq": 2
+      },
+      {
+        "word": "economie",
+        "freq": 2
+      },
+      {
+        "word": "économétrie",
+        "freq": 2
+      },
+      {
+        "word": "rire_fort",
+        "freq": 2
+      },
+      {
+        "word": "donner",
+        "freq": 1
+      },
+      {
+        "word": "argent",
+        "freq": 1
+      },
+      {
+        "word": "court",
+        "freq": 1
+      },
+      {
+        "word": "long",
+        "freq": 1
+      },
+      {
+        "word": "mets",
+        "freq": 1
+      },
+      {
+        "word": "cœur",
+        "freq": 1
+      },
+      {
+        "word": "autres",
+        "freq": 1
+      },
+      {
+        "word": "trop",
+        "freq": 1
+      },
+      {
+        "word": "easy",
+        "freq": 1
+      },
+      {
+        "word": "exasperation",
+        "freq": 1
+      },
+      {
+        "word": "ras",
+        "freq": 1
+      },
+      {
+        "word": "zéro",
+        "freq": 1
+      },
+      {
+        "word": "vie",
+        "freq": 1
+      },
+      {
+        "word": "processus",
+        "freq": 1
+      },
+      {
+        "word": "stochastique",
+        "freq": 1
+      },
+      {
+        "word": "informatique",
+        "freq": 1
+      },
+      {
+        "word": "mathématique",
+        "freq": 1
+      },
+      {
+        "word": "appliquée",
+        "freq": 1
+      },
+      {
+        "word": "test",
+        "freq": 1
+      },
+      {
+        "word": "éco",
+        "freq": 1
+      },
+      {
+        "word": "macro",
+        "freq": 1
+      },
+      {
+        "word": "logiciels",
+        "freq": 1
+      },
+      {
+        "word": "moyennement",
+        "freq": 1
+      }
+    ],
+    "qualite_distribution": {
+      "V_standard": 17,
+      "V_courte": 12,
+      "V_riche": 3,
+      "NR1_evitement": 3,
+      "NR3_sarcasme": 1
+    },
+    "sentiment_distribution": {
+      "positif": {
+        "n": 4,
+        "pct": 0.111
+      },
+      "négatif": {
+        "n": 3,
+        "pct": 0.083
+      },
+      "neutre": {
+        "n": 29,
+        "pct": 0.806
+      }
+    },
+    "categorie_distribution": {},
+    "longueur_stats": {
+      "moyenne": 10.7,
+      "max": 76,
+      "min": 1,
+      "distribution": {
+        "1": 2,
+        "2": 3,
+        "3": 4,
+        "4": 4,
+        "5": 2,
+        "6": 4,
+        "7": 1,
+        "8": 1,
+        "10": 1,
+        "11": 1,
+        "12": 2,
+        "17": 1,
+        "18": 1,
+        "20": 3,
+        "21": 1,
+        "32": 1,
+        "76": 1
+      }
+    },
+    "verbatims": {
+      "V_riche": [
+        {
+          "S5Q03a_texte_brut": "Tout ce qui peut me donner de l'argent à court terme et à long terme je mets le cœur les autres où il y'a trop la théorie là easy [EXASPERATION]",
+          "interpretation_reelle": null
+        },
+        {
+          "S5Q03a_texte_brut": "Je suis le plus à l'aise sur les matières informatiques (Machine learning, logiciels statistiques et programmation), et moyennement en économie.",
+          "interpretation_reelle": null
+        },
+        {
+          "S5Q03a_texte_brut": "Statistique et outils numériques. Pour la statistique je comprends sa magie: faire parler des données et en tirer des conclusions fiables. Ce que j'ai beaucoup apprécié cette année c'est l'estimation et les tests: les soupçons créés par la statistique descriptive peuvent maintenant être confirmés ou infirmés avec une rigueur scientifique. Pour ce qui est des outils numériques, je pense qu'avec l'intelligence artificielle et de la détermination, je peux TOUT faire [RIRE] !",
+          "interpretation_reelle": null
+        }
+      ],
+      "V_standard": [
+        {
+          "S5Q03a_texte_brut": "Processus stochastique et peut être bdd 2",
+          "interpretation_reelle": null
+        },
+        {
+          "S5Q03a_texte_brut": "L'informatique, l'économie et la mathématique appliquée (Statistique, Estimation, Test,...). En éco la macro je pense que comprends bien.",
+          "interpretation_reelle": null
+        },
+        {
+          "S5Q03a_texte_brut": "Un peu partout sauf en mathématiques",
+          "interpretation_reelle": null
+        },
+        {
+          "S5Q03a_texte_brut": "Estimation : une matière que jai toujours aimé depuis ma licence en statistique",
+          "interpretation_reelle": null
+        },
+        {
+          "S5Q03a_texte_brut": "Économie et les techniques d'expression",
+          "interpretation_reelle": null
+        }
+      ],
+      "NR3_sarcasme": [
+        {
+          "S5Q03a_texte_brut": "RAS, zéro la vie",
+          "interpretation_reelle": "Absence de domaine + résignation légère. 'Zéro la vie' = vanité perçue des efforts"
+        }
+      ]
+    }
+  },
+  "S5Q03b": {
+    "id": "S5Q03b",
+    "label": "Excellent data scientist",
+    "n_total": 36,
+    "n_analysable": 30,
+    "n_evitement": 6,
+    "n_hors_sujet": 0,
+    "n_sarcasme": 1,
+    "taux_reponse_valide": 0.833,
+    "word_frequencies": [
+      {
+        "word": "données",
+        "freq": 9
+      },
+      {
+        "word": "capacité",
+        "freq": 9
+      },
+      {
+        "word": "excellent",
+        "freq": 4
+      },
+      {
+        "word": "statisticien",
+        "freq": 4
+      },
+      {
+        "word": "analyse",
+        "freq": 4
+      },
+      {
+        "word": "rire",
+        "freq": 3
+      },
+      {
+        "word": "data_scientist",
+        "freq": 3
+      },
+      {
+        "word": "pas",
+        "freq": 3
+      },
+      {
+        "word": "modèle",
+        "freq": 3
+      },
+      {
+        "word": "donnée",
+        "freq": 3
+      },
+      {
+        "word": "distinction",
+        "freq": 3
+      },
+      {
+        "word": "résultats",
+        "freq": 3
+      },
+      {
+        "word": "comprendre",
+        "freq": 3
+      },
+      {
+        "word": "bons",
+        "freq": 2
+      },
+      {
+        "word": "moyens",
+        "freq": 2
+      },
+      {
+        "word": "compréhension",
+        "freq": 2
+      },
+      {
+        "word": "pertinence",
+        "freq": 2
+      },
+      {
+        "word": "bonne",
+        "freq": 2
+      },
+      {
+        "word": "rigueur",
+        "freq": 2
+      },
+      {
+        "word": "maîtrise",
+        "freq": 2
+      },
+      {
+        "word": "informations",
+        "freq": 2
+      },
+      {
+        "word": "pertinentes",
+        "freq": 2
+      },
+      {
+        "word": "statistique",
+        "freq": 2
+      },
+      {
+        "word": "part",
+        "freq": 2
+      },
+      {
+        "word": "technologies",
+        "freq": 2
+      },
+      {
+        "word": "tels",
+        "freq": 2
+      },
+      {
+        "word": "etc",
+        "freq": 2
+      },
+      {
+        "word": "niveau",
+        "freq": 2
+      },
+      {
+        "word": "problèmes",
+        "freq": 2
+      },
+      {
+        "word": "adaptabilité",
+        "freq": 1
+      },
+      {
+        "word": "sinon",
+        "freq": 1
+      },
+      {
+        "word": "évolue",
+        "freq": 1
+      },
+      {
+        "word": "grandes",
+        "freq": 1
+      },
+      {
+        "word": "vitesses",
+        "freq": 1
+      },
+      {
+        "word": "termes",
+        "freq": 1
+      },
+      {
+        "word": "révolus",
+        "freq": 1
+      },
+      {
+        "word": "sujet",
+        "freq": 1
+      },
+      {
+        "word": "classique",
+        "freq": 1
+      },
+      {
+        "word": "graphiques",
+        "freq": 1
+      },
+      {
+        "word": "statistiques",
+        "freq": 1
+      },
+      {
+        "word": "sans",
+        "freq": 1
+      },
+      {
+        "word": "réelle",
+        "freq": 1
+      },
+      {
+        "word": "mettre",
+        "freq": 1
+      },
+      {
+        "word": "accent",
+        "freq": 1
+      },
+      {
+        "word": "non",
+        "freq": 1
+      },
+      {
+        "word": "seulement",
+        "freq": 1
+      },
+      {
+        "word": "beauté",
+        "freq": 1
+      },
+      {
+        "word": "clarté",
+        "freq": 1
+      },
+      {
+        "word": "rendus",
+        "freq": 1
+      },
+      {
+        "word": "cohérence",
+        "freq": 1
+      }
+    ],
+    "qualite_distribution": {
+      "V_standard": 15,
+      "V_riche": 8,
+      "NR1_evitement": 6,
+      "V_courte": 6,
+      "NR3_sarcasme": 1
+    },
+    "sentiment_distribution": {
+      "positif": {
+        "n": 5,
+        "pct": 0.139
+      },
+      "négatif": {
+        "n": 6,
+        "pct": 0.167
+      },
+      "neutre": {
+        "n": 25,
+        "pct": 0.694
+      }
+    },
+    "categorie_distribution": {},
+    "longueur_stats": {
+      "moyenne": 16.4,
+      "max": 50,
+      "min": 3,
+      "distribution": {
+        "3": 5,
+        "4": 1,
+        "5": 2,
+        "7": 3,
+        "8": 1,
+        "9": 1,
+        "10": 1,
+        "11": 1,
+        "12": 2,
+        "13": 2,
+        "14": 1,
+        "18": 1,
+        "21": 1,
+        "26": 2,
+        "27": 1,
+        "28": 1,
+        "46": 1,
+        "48": 1,
+        "50": 2
+      }
+    },
+    "verbatims": {
+      "V_riche": [
+        {
+          "S5Q03b_texte_brut": "La compréhension du sujet.\nUn data scientist classique va faire des graphiques, des statistiques pour faire sans réelle pertinence alors qu’un excellent data scientist va mettre l’accent non seulement sur la beauté et la clarté des rendus mais aussi sur la pertinence et la cohérence de ces derniers",
+          "interpretation_reelle": null
+        },
+        {
+          "S5Q03b_texte_brut": "Un statisticien ne se limite pas à entrainer un modèle. Il comprends ses données et se rassure qu'il a la bonne donnée avant de lancer un modèle. Il a assez de connaissance pour reconnaitre la bonne donnée. Il a très souvent des conclusion très pertinente.",
+          "interpretation_reelle": null
+        },
+        {
+          "S5Q03b_texte_brut": "Sa capacité à déceler, construire ou élaborer une problématique nouvelle dans un domaine nouveau pour lui et la rigueur qu'il met dans le traitement des données collectées.",
+          "interpretation_reelle": null
+        },
+        {
+          "S5Q03b_texte_brut": "La capacité d'une part à savoir identifier pour un problème donné la démarche statistique à adopter (choix des variables d'intérêt ,apurement des données , identification du modèle approprié ) et d'autre part sa capacité à communiquer et à présenter de manière simple ses résultats au grand public",
+          "interpretation_reelle": null
+        },
+        {
+          "S5Q03b_texte_brut": "La culture de l'excellence et l'integration des nouvelles technologies dans leurs professions pour booster la productivité et être en phase avec l'évolution technologique tels que L'I.A, R, Python, Docker, Git, Julia, Apache Spark, Mongodb, etc, au lieu des technologies archaïques tels que SPSS, CSPro, etc",
+          "interpretation_reelle": null
+        }
+      ],
+      "V_standard": [
+        {
+          "S5Q03b_texte_brut": "C'est l'intuition et l'imagination.",
+          "interpretation_reelle": null
+        },
+        {
+          "S5Q03b_texte_brut": "L'excellent au delà de connaître juste les codes maîtrise les interprétation et peux formuler des bons conseils",
+          "interpretation_reelle": null
+        },
+        {
+          "S5Q03b_texte_brut": "La distinction se voit par la capacité de réfléchir pour aboutir aux résultats percutant",
+          "interpretation_reelle": null
+        },
+        {
+          "S5Q03b_texte_brut": "La capacité de pouvoir tirer des informations pertinentes des données",
+          "interpretation_reelle": null
+        },
+        {
+          "S5Q03b_texte_brut": "La compréhension et l'analyse des données.",
+          "interpretation_reelle": null
+        }
+      ],
+      "NR3_sarcasme": [
+        {
+          "S5Q03b_texte_brut": "L'adaptabilité sinon avec l'IA qui évolue à grandes vitesses les termes bons et moyens sont révolus [RIRE][RIRE][RIRE]",
+          "interpretation_reelle": "Sarcasme/ironie détecté - annotation manuelle requise"
+        }
+      ]
+    }
+  }
+}

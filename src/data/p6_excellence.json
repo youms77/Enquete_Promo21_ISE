@@ -1,0 +1,200 @@
+{
+  "vision_promo": [
+    {
+      "theme": "non_classifie",
+      "freq": 11,
+      "pct": 0.367
+    },
+    {
+      "theme": "comprehension_donnees",
+      "freq": 10,
+      "pct": 0.333
+    },
+    {
+      "theme": "analyse_interpretation",
+      "freq": 8,
+      "pct": 0.267
+    },
+    {
+      "theme": "vision_probleme",
+      "freq": 5,
+      "pct": 0.167
+    },
+    {
+      "theme": "adaptabilite_ia",
+      "freq": 4,
+      "pct": 0.133
+    },
+    {
+      "theme": "communication_vulgarisation",
+      "freq": 3,
+      "pct": 0.1
+    },
+    {
+      "theme": "rigueur",
+      "freq": 3,
+      "pct": 0.1
+    },
+    {
+      "theme": "intuition_imagination",
+      "freq": 2,
+      "pct": 0.067
+    }
+  ],
+  "n_repondants_valides": 30,
+  "referentiels_marche": {
+    "linkedin_future_jobs_2025": {
+      "source": "LinkedIn Future of Jobs Report 2025",
+      "top_competences_data_scientist": [
+        {
+          "competence": "Pensée analytique",
+          "rang_marche": 1
+        },
+        {
+          "competence": "Apprentissage automatique / IA",
+          "rang_marche": 2
+        },
+        {
+          "competence": "Communication des résultats",
+          "rang_marche": 3
+        },
+        {
+          "competence": "Maîtrise des données (data literacy)",
+          "rang_marche": 4
+        },
+        {
+          "competence": "Adaptabilité technologique",
+          "rang_marche": 5
+        },
+        {
+          "competence": "Rigueur et souci du détail",
+          "rang_marche": 6
+        },
+        {
+          "competence": "Résolution de problèmes complexes",
+          "rang_marche": 7
+        },
+        {
+          "competence": "Collaboration interdisciplinaire",
+          "rang_marche": 8
+        }
+      ]
+    },
+    "kaggle_ds_survey_2024": {
+      "source": "Kaggle State of Data Science & Machine Learning 2024",
+      "competences_les_plus_valorisees": [
+        {
+          "competence": "Python / programmation",
+          "pct_repondants": 0.87
+        },
+        {
+          "competence": "Machine Learning pratique",
+          "pct_repondants": 0.74
+        },
+        {
+          "competence": "Visualisation des données",
+          "pct_repondants": 0.68
+        },
+        {
+          "competence": "SQL / bases de données",
+          "pct_repondants": 0.63
+        },
+        {
+          "competence": "Communication / storytelling",
+          "pct_repondants": 0.59
+        },
+        {
+          "competence": "Compréhension métier (domain knowledge)",
+          "pct_repondants": 0.54
+        }
+      ]
+    }
+  },
+  "comparaison_promo_marche": [
+    {
+      "theme_promo": "comprehension_donnees",
+      "freq_promo": 10,
+      "pct_promo": 0.333,
+      "competences_marche_equivalentes": [
+        "Maîtrise des données (data literacy)",
+        "Compréhension métier (domain knowledge)"
+      ],
+      "aligne_marche": true
+    },
+    {
+      "theme_promo": "analyse_interpretation",
+      "freq_promo": 8,
+      "pct_promo": 0.267,
+      "competences_marche_equivalentes": [
+        "Pensée analytique",
+        "Résolution de problèmes complexes"
+      ],
+      "aligne_marche": true
+    },
+    {
+      "theme_promo": "adaptabilite_ia",
+      "freq_promo": 4,
+      "pct_promo": 0.133,
+      "competences_marche_equivalentes": [
+        "Apprentissage automatique / IA",
+        "Adaptabilité technologique"
+      ],
+      "aligne_marche": true
+    },
+    {
+      "theme_promo": "intuition_imagination",
+      "freq_promo": 2,
+      "pct_promo": 0.067,
+      "competences_marche_equivalentes": [
+        "Pensée analytique"
+      ],
+      "aligne_marche": true
+    },
+    {
+      "theme_promo": "communication_vulgarisation",
+      "freq_promo": 3,
+      "pct_promo": 0.1,
+      "competences_marche_equivalentes": [
+        "Communication des résultats",
+        "Communication / storytelling"
+      ],
+      "aligne_marche": true
+    },
+    {
+      "theme_promo": "rigueur",
+      "freq_promo": 3,
+      "pct_promo": 0.1,
+      "competences_marche_equivalentes": [
+        "Rigueur et souci du détail"
+      ],
+      "aligne_marche": true
+    },
+    {
+      "theme_promo": "vision_probleme",
+      "freq_promo": 5,
+      "pct_promo": 0.167,
+      "competences_marche_equivalentes": [
+        "Résolution de problèmes complexes",
+        "Compréhension métier (domain knowledge)"
+      ],
+      "aligne_marche": true
+    }
+  ],
+  "themes_marche_non_mentionnes": [
+    "Collaboration interdisciplinaire"
+  ],
+  "synthese": {
+    "points_forts_promo": [
+      "comprehension_donnees",
+      "analyse_interpretation",
+      "adaptabilite_ia",
+      "communication_vulgarisation",
+      "rigueur",
+      "vision_probleme"
+    ],
+    "angles_morts": [
+      "Collaboration interdisciplinaire"
+    ],
+    "message_club": "La promo identifie bien la compréhension des données et l'adaptabilité à l'IA. La communication des résultats et la collaboration interdisciplinaire sont sous-représentées dans leur vision de l'excellence — deux compétences pourtant cruciales sur le marché."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "run_at": "2026-03-19T00:06:52.046988",
+  "n_files": 12,
+  "total_size_kb": 1096.5,
+  "steps": [
+    {
+      "file": "p0_portrait.json",
+      "status": "ok",
+      "size_kb": 6.5
+    },
+    {
+      "file": "p0_ocean_matrix.json",
+      "status": "ok",
+      "size_kb": 13.9
+    },
+    {
+      "file": "p1_questions.json",
+      "status": "ok",
+      "size_kb": 97.4
+    },
+    {
+      "file": "p1_narratives.json",
+      "status": "ok",
+      "size_kb": 8.9
+    },
+    {
+      "file": "p2_topics.json",
+      "status": "ok",
+      "size_kb": 91.3
+    },
+    {
+      "file": "p2_network.json",
+      "status": "ok",
+      "size_kb": 687
+    },
+    {
+      "file": "p3_profiles.json",
+      "status": "ok",
+      "size_kb": 79.2
+    },
+    {
+      "file": "p4_crossings.json",
+      "status": "ok",
+      "size_kb": 50.9
+    },
+    {
+      "file": "p4_correlation.json",
+      "status": "ok",
+      "size_kb": 5.5
+    },
+    {
+      "file": "p5_verbatims.json",
+      "status": "ok",
+      "size_kb": 42.9
+    },
+    {
+      "file": "p6_datatech.json",
+      "status": "ok",
+      "size_kb": 8
+    },
+    {
+      "file": "p6_excellence.json",
+      "status": "ok",
+      "size_kb": 5
+    }
+  ],
+  "notes": [
+    "BERTopic remplacé par TF-IDF + KMeans (pas d'accès réseau pour télécharger les embeddings)",
+    "Narratives LLM générées en mode template analytique (pas d'accès API)",
+    "Scores OCEAN calculés par heuristique NLP (méthode Prompt 1)",
+    "Pour activer BERTopic et les narratives LLM: relancer avec accès internet + clé ANTHROPIC_API_KEY"
+  ]
+}

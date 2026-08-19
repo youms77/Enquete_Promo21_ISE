@@ -1,0 +1,300 @@
+{
+  "meta": {
+    "generated_at": "2026-03-19T00:03:35.656620",
+    "n_repondants": 36,
+    "source": "BaseISE2.xlsx · ISE M1 2026 · Club DataScience ISSEA"
+  },
+  "kpis": {
+    "total_repondants": 36,
+    "taux_reponse_global": 0.932,
+    "taux_reponse_par_question": {
+      "S1Q01": 0.944,
+      "S2Q01": 1,
+      "S2Q02": 1,
+      "S2Q03": 1,
+      "S3Q01": 1,
+      "S3Q02": 1,
+      "S3Q03": 1,
+      "S3Q04": 1,
+      "S4Q01": 0.611,
+      "S4Q02": 0.917,
+      "S4Q03": 0.917,
+      "S4Q04": 0.833,
+      "S5Q01": 0.972,
+      "S5Q02": 0.972,
+      "S5Q03a": 0.917,
+      "S5Q03b": 0.833
+    },
+    "engagement_moyen": 0.601,
+    "engagement_std": 0.042,
+    "engagement_distribution": {
+      "faible (0-0.33)": 0,
+      "moyen (0.33-0.66)": 35,
+      "élevé (0.66-1)": 1
+    },
+    "qualite_distribution_globale": {
+      "V_courte": 157,
+      "NR2_hors_sujet": 3,
+      "V_standard": 271,
+      "V_riche": 100,
+      "NR3_sarcasme": 9,
+      "NR1_evitement": 36
+    }
+  },
+  "ocean_agrege": {
+    "Ouverture": {
+      "moyenne": 0.851,
+      "std": 0.228,
+      "n_valide": 36
+    },
+    "Conscienciosité": {
+      "moyenne": 0.798,
+      "std": 0.278,
+      "n_valide": 36
+    },
+    "Extraversion": {
+      "moyenne": 0.631,
+      "std": 0.293,
+      "n_valide": 36
+    },
+    "Agréabilité": {
+      "moyenne": 0.639,
+      "std": 0.227,
+      "n_valide": 36
+    },
+    "Névrosisme": {
+      "moyenne": 0.422,
+      "std": 0.256,
+      "n_valide": 36
+    }
+  },
+  "profils_groupe": {
+    "mediateur": 15,
+    "leader": 10,
+    "evitant": 7,
+    "analyste": 4
+  },
+  "rapport_autorite": {
+    "autonome": 22,
+    "autoritaire": 10,
+    "pragmatique": 4
+  },
+  "timeline_reponses": [
+    {
+      "id_technique": "ID_001",
+      "id_original": "AJS",
+      "horodateur": "2026-02-03 23:39:13",
+      "rang": 1
+    },
+    {
+      "id_technique": "ID_002",
+      "id_original": "Ab050804",
+      "horodateur": "2026-02-03 23:40:49",
+      "rang": 2
+    },
+    {
+      "id_technique": "ID_003",
+      "id_original": "12345",
+      "horodateur": "2026-02-03 23:48:51",
+      "rang": 3
+    },
+    {
+      "id_technique": "ID_004",
+      "id_original": "ISSEAISE2027",
+      "horodateur": "2026-03-03 00:19:54",
+      "rang": 4
+    },
+    {
+      "id_technique": "ID_005",
+      "id_original": "Yely",
+      "horodateur": "2026-03-03 00:30:17",
+      "rang": 5
+    },
+    {
+      "id_technique": "ID_006",
+      "id_original": "DS475",
+      "horodateur": "2026-03-03 01:09:37",
+      "rang": 6
+    },
+    {
+      "id_technique": "ID_007",
+      "id_original": "[ABEILLE]",
+      "horodateur": "2026-03-03 07:06:30",
+      "rang": 7
+    },
+    {
+      "id_technique": "ID_008",
+      "id_original": "Sabine",
+      "horodateur": "2026-03-03 07:48:43",
+      "rang": 8
+    },
+    {
+      "id_technique": "ID_009",
+      "id_original": "24082",
+      "horodateur": "2026-03-03 08:01:44",
+      "rang": 9
+    },
+    {
+      "id_technique": "ID_010",
+      "id_original": "Najb",
+      "horodateur": "2026-03-03 08:03:08",
+      "rang": 10
+    },
+    {
+      "id_technique": "ID_011",
+      "id_original": "2026",
+      "horodateur": "2026-03-03 08:08:53",
+      "rang": 11
+    },
+    {
+      "id_technique": "ID_012",
+      "id_original": "123",
+      "horodateur": "2026-03-03 08:12:54",
+      "rang": 12
+    },
+    {
+      "id_technique": "ID_013",
+      "id_original": "Monster Kaido",
+      "horodateur": "2026-03-03 08:15:36",
+      "rang": 13
+    },
+    {
+      "id_technique": "ID_014",
+      "id_original": "MICHEL",
+      "horodateur": "2026-03-03 08:16:52",
+      "rang": 14
+    },
+    {
+      "id_technique": "ID_015",
+      "id_original": "M001_a",
+      "horodateur": "2026-03-03 08:26:57",
+      "rang": 15
+    },
+    {
+      "id_technique": "ID_016",
+      "id_original": "23036",
+      "horodateur": "2026-03-03 08:33:04",
+      "rang": 16
+    },
+    {
+      "id_technique": "ID_017",
+      "id_original": "Rytgggy",
+      "horodateur": "2026-03-03 08:34:20",
+      "rang": 17
+    },
+    {
+      "id_technique": "ID_018",
+      "id_original": "DWFM",
+      "horodateur": "2026-03-03 08:35:54",
+      "rang": 18
+    },
+    {
+      "id_technique": "ID_019",
+      "id_original": "AJ_98",
+      "horodateur": "2026-03-03 08:44:18",
+      "rang": 19
+    },
+    {
+      "id_technique": "ID_020",
+      "id_original": "7_a",
+      "horodateur": "2026-03-03 08:44:31",
+      "rang": 20
+    },
+    {
+      "id_technique": "ID_021",
+      "id_original": "Ghost",
+      "horodateur": "2026-03-03 09:39:41",
+      "rang": 21
+    },
+    {
+      "id_technique": "ID_022",
+      "id_original": "18093",
+      "horodateur": "2026-03-03 09:40:14",
+      "rang": 22
+    },
+    {
+      "id_technique": "ID_023",
+      "id_original": "Q",
+      "horodateur": "2026-03-03 10:35:46",
+      "rang": 23
+    },
+    {
+      "id_technique": "ID_024",
+      "id_original": "MGM2K",
+      "horodateur": "2026-03-03 11:54:19",
+      "rang": 24
+    },
+    {
+      "id_technique": "ID_025",
+      "id_original": "16F2638",
+      "horodateur": "2026-03-03 13:02:54",
+      "rang": 25
+    },
+    {
+      "id_technique": "ID_026",
+      "id_original": "#Nor",
+      "horodateur": "2026-03-03 13:32:33",
+      "rang": 26
+    },
+    {
+      "id_technique": "ID_027",
+      "id_original": "111",
+      "horodateur": "2026-03-03 15:04:25",
+      "rang": 27
+    },
+    {
+      "id_technique": "ID_028",
+      "id_original": "Comment nous on choisit un identifiant ? Cest seriueux ca ?",
+      "horodateur": "2026-03-03 15:10:34",
+      "rang": 28
+    },
+    {
+      "id_technique": "ID_029",
+      "id_original": "7_b",
+      "horodateur": "2026-03-03 15:41:34",
+      "rang": 29
+    },
+    {
+      "id_technique": "ID_030",
+      "id_original": "A12B34",
+      "horodateur": "2026-03-03 15:49:16",
+      "rang": 30
+    },
+    {
+      "id_technique": "ID_031",
+      "id_original": "BZ11",
+      "horodateur": "2026-03-03 15:51:39",
+      "rang": 31
+    },
+    {
+      "id_technique": "ID_032",
+      "id_original": "Identifiant personnel",
+      "horodateur": "2026-03-03 16:38:34",
+      "rang": 32
+    },
+    {
+      "id_technique": "ID_033",
+      "id_original": "Ax",
+      "horodateur": "2026-03-03 19:50:28",
+      "rang": 33
+    },
+    {
+      "id_technique": "ID_034",
+      "id_original": "271997",
+      "horodateur": "2026-03-03 21:51:54",
+      "rang": 34
+    },
+    {
+      "id_technique": "ID_035",
+      "id_original": "M001_b",
+      "horodateur": "2026-03-03 22:18:26",
+      "rang": 35
+    },
+    {
+      "id_technique": "ID_036",
+      "id_original": "A",
+      "horodateur": "2026-03-03 22:18:47",
+      "rang": 36
+    }
+  ]
+}

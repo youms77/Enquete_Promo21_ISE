@@ -1,0 +1,240 @@
+{
+  "projets_par_categorie": {
+    "plateforme_ressources_academiques": {
+      "count": 8,
+      "verbatims": [
+        {
+          "id_original": "12345",
+          "S4Q01_texte_brut": "Developer une plate forme dans laquelle à partir de son matricule on pourrait consulter les notes disponibles",
+          "S4Q01_technologies": "r"
+        },
+        {
+          "id_original": "DS475",
+          "S4Q01_texte_brut": "Une application qui permet de mettre à disposition de toute l'école les anciens mémoires et rapport de stage des ainés. Ou encore, une application qui permet de mettre à la disposition de tous les étudiants les anciennes épreuves classées selon la classe la matière et l'année.",
+          "S4Q01_technologies": "r, ia, application"
+        },
+        {
+          "id_original": "DWFM",
+          "S4Q01_texte_brut": "Projet portant sur la conception d'une application interactive sur un sujet précis (exemple : gestion des activités d'une entreprise ) et sur comment utiliser des outils innovants comme Github (plateforme utilisée par des développeurs pour collaborer sur des projets informatiques ) \nFormation sur de nouveaux logiciels d'analyse et de visualisation des données ,de Big Data et de cloud computing : exemple : power BI ,Eviews,Nvivo ,Spark ,Adobe Spark",
+          "S4Q01_technologies": "r, application, plateforme"
+        },
+        {
+          "id_original": "7_a",
+          "S4Q01_texte_brut": "Une application web permettant de répertorier harmonieusement toutes les anciens sujets (fax) et mêmes les notes de cours de chaque classe et qui est accessible en ligne exclusivement pour les étudiants de l'ISSEA en demandant leur identité et leurs ID étudiant. L'accès en ligne permet",
+          "S4Q01_technologies": "r, web, ia, application"
+        },
+        {
+          "id_original": "Ghost",
+          "S4Q01_texte_brut": "Un petit projet : Créer une plateforme bien qui pourrait recenser des documents (faxes) de tous les parcours, une sorte de bibliothèque de faxes. Et plus tard, pourquoi pas une IA qui pourrait automatiser la gestion de cette \"bibliothèque\".",
+          "S4Q01_technologies": "r, ia, plateforme"
+        },
+        {
+          "id_original": "7_b",
+          "S4Q01_texte_brut": "Une application qui pourrait montrer la progression de chaque cours dans chaque classe et afficher aussi la date éventuelle de l'interrogation de la matière en fonction des années précédentes. Celà permettra un suivi global des matières par les étudiants, car parfois on n'oublie et on est surpris par le volume du cours.",
+          "S4Q01_technologies": "r, ia, application"
+        },
+        {
+          "id_original": "Ax",
+          "S4Q01_texte_brut": "La création d’une bibliothèque numérique en ligne ou l’on reporté les sujets ,les fiches, les tutoriels, les cours et les logiciels.",
+          "S4Q01_technologies": "r"
+        },
+        {
+          "id_original": "M001_b",
+          "S4Q01_texte_brut": "Une application de bibliothèque de fax",
+          "S4Q01_technologies": "application"
+        }
+      ],
+      "technologies_mentionnees": [
+        "plateforme",
+        "application",
+        "web",
+        "ia",
+        "r"
+      ]
+    },
+    "infrastructure_services": {
+      "count": 1,
+      "verbatims": [
+        {
+          "id_original": "123",
+          "S4Q01_texte_brut": "La création d'un projet de gestion automatique du personnel d'une entreprise",
+          "S4Q01_technologies": "r"
+        }
+      ],
+      "technologies_mentionnees": [
+        "r"
+      ]
+    },
+    "analyse_donnees_issea": {
+      "count": 4,
+      "verbatims": [
+        {
+          "id_original": "[ABEILLE]",
+          "S4Q01_texte_brut": "Un projet sur la reconnaissance faciale des étudiants de l'ISSEA. Ou un projet sur la modélisation des amitiés à l'ISSEA.",
+          "S4Q01_technologies": "r, ia"
+        },
+        {
+          "id_original": "AJ_98",
+          "S4Q01_texte_brut": "L'étude des techniques d'apprentissage des étudiants de l'issea.",
+          "S4Q01_technologies": "r, ia"
+        },
+        {
+          "id_original": "111",
+          "S4Q01_texte_brut": "Scrapper le site de l’ISSEA et dresser les profils de tous les étudiants",
+          "S4Q01_technologies": "r, ia"
+        },
+        {
+          "id_original": "Identifiant personnel",
+          "S4Q01_texte_brut": "Créer un tableau de bord (Dashboard) interactif de suivi des dépenses étudiantes",
+          "S4Q01_technologies": "r, ia, dashboard"
+        }
+      ],
+      "technologies_mentionnees": [
+        "dashboard",
+        "r",
+        "ia"
+      ]
+    },
+    "ia_education": {
+      "count": 6,
+      "verbatims": [
+        {
+          "id_original": "ISSEAISE2027",
+          "S4Q01_texte_brut": "Pour moi c'est créer une application permettant de gerer la pression, entre les matières, les TD,.... On doit pouvoir être guidé pour les moins discipliné comme nous.",
+          "S4Q01_technologies": "r, application"
+        },
+        {
+          "id_original": "2026",
+          "S4Q01_texte_brut": "Mettre sur pied une base de données qui permettra de savoir l’évolution professionnelle des statisticiens économistes après leur sortie.",
+          "S4Q01_technologies": "r"
+        },
+        {
+          "id_original": "23036",
+          "S4Q01_texte_brut": "L'impact des IA sur l'éducation actuelle : doit-on repenser l'éducation ?",
+          "S4Q01_technologies": "r, ia"
+        },
+        {
+          "id_original": "18093",
+          "S4Q01_texte_brut": "Creation des systèmes automatisés d’informations dans les petites et grandes sociétés",
+          "S4Q01_technologies": "r"
+        },
+        {
+          "id_original": "MGM2K",
+          "S4Q01_texte_brut": "Là sur le coup je ne sais pas hein",
+          "S4Q01_technologies": "r"
+        },
+        {
+          "id_original": "A12B34",
+          "S4Q01_texte_brut": "Utilisation de l'IA dans les études. Comment bien utiliser l'intelligence artificielle",
+          "S4Q01_technologies": "r, ia"
+        }
+      ],
+      "technologies_mentionnees": [
+        "application",
+        "r",
+        "ia"
+      ]
+    },
+    "competences_tech": {
+      "count": 3,
+      "verbatims": [
+        {
+          "id_original": "Rytgggy",
+          "S4Q01_texte_brut": "Webcraping",
+          "S4Q01_technologies": "r, web, api"
+        },
+        {
+          "id_original": "#Nor",
+          "S4Q01_texte_brut": "Compétition python",
+          "S4Q01_technologies": "python"
+        },
+        {
+          "id_original": "A",
+          "S4Q01_texte_brut": "Un hackaton au sein de l'école. Sur une problématique assez pertinente bien évidemment",
+          "S4Q01_technologies": "r"
+        }
+      ],
+      "technologies_mentionnees": [
+        "api",
+        "r",
+        "web",
+        "python"
+      ]
+    }
+  },
+  "technologies_freq": [
+    {
+      "tech": "r",
+      "freq": 20
+    },
+    {
+      "tech": "ia",
+      "freq": 10
+    },
+    {
+      "tech": "application",
+      "freq": 6
+    },
+    {
+      "tech": "web",
+      "freq": 2
+    },
+    {
+      "tech": "plateforme",
+      "freq": 2
+    },
+    {
+      "tech": "api",
+      "freq": 1
+    },
+    {
+      "tech": "python",
+      "freq": 1
+    },
+    {
+      "tech": "dashboard",
+      "freq": 1
+    }
+  ],
+  "competences_promo": [
+    {
+      "domaine": "informatique_programmation",
+      "freq": 28
+    },
+    {
+      "domaine": "economie",
+      "freq": 11
+    },
+    {
+      "domaine": "statistiques",
+      "freq": 10
+    },
+    {
+      "domaine": "mathematiques",
+      "freq": 6
+    },
+    {
+      "domaine": "machine_learning",
+      "freq": 4
+    },
+    {
+      "domaine": "econometrie",
+      "freq": 2
+    },
+    {
+      "domaine": "actuariat_finance",
+      "freq": 1
+    },
+    {
+      "domaine": "non_specifie",
+      "freq": 1
+    }
+  ],
+  "label_categories": {
+    "plateforme_ressources_academiques": "Plateformes de ressources académiques",
+    "infrastructure_services": "Infrastructures & services",
+    "analyse_donnees_issea": "Analyse de données ISSEA",
+    "ia_education": "IA & éducation",
+    "competences_tech": "Compétitions & outils tech"
+  }
+}

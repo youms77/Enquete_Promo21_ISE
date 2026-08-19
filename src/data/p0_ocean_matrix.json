@@ -1,0 +1,558 @@
+{
+  "individus": [
+    {
+      "id_technique": "ID_001",
+      "id_original": "AJS",
+      "scores": {
+        "Ouverture": 1,
+        "Conscienciosité": 0.55,
+        "Extraversion": 0.5,
+        "Agréabilité": 1,
+        "Névrosisme": 0
+      },
+      "profil_dominant": "mediateur",
+      "score_engagement": 0.613,
+      "confiance": 1,
+      "ocean_dominant": "Ouverture"
+    },
+    {
+      "id_technique": "ID_002",
+      "id_original": "Ab050804",
+      "scores": {
+        "Ouverture": 1,
+        "Conscienciosité": 1,
+        "Extraversion": 0.6,
+        "Agréabilité": 0.5,
+        "Névrosisme": 0.5
+      },
+      "profil_dominant": "leader",
+      "score_engagement": 0.555,
+      "confiance": 0.95,
+      "ocean_dominant": "Ouverture"
+    },
+    {
+      "id_technique": "ID_003",
+      "id_original": "12345",
+      "scores": {
+        "Ouverture": 1,
+        "Conscienciosité": 0.55,
+        "Extraversion": 1,
+        "Agréabilité": 0.5,
+        "Névrosisme": 1
+      },
+      "profil_dominant": "evitant",
+      "score_engagement": 0.623,
+      "confiance": 1,
+      "ocean_dominant": "Ouverture"
+    },
+    {
+      "id_technique": "ID_004",
+      "id_original": "ISSEAISE2027",
+      "scores": {
+        "Ouverture": 1,
+        "Conscienciosité": 0.717,
+        "Extraversion": 0.6,
+        "Agréabilité": 0.5,
+        "Névrosisme": 0.5
+      },
+      "profil_dominant": "leader",
+      "score_engagement": 0.661,
+      "confiance": 1,
+      "ocean_dominant": "Ouverture"
+    },
+    {
+      "id_technique": "ID_005",
+      "id_original": "Yely",
+      "scores": {
+        "Ouverture": 1,
+        "Conscienciosité": 0.5,
+        "Extraversion": 1,
+        "Agréabilité": 0.5,
+        "Névrosisme": 0.5
+      },
+      "profil_dominant": "mediateur",
+      "score_engagement": 0.454,
+      "confiance": 0.7,
+      "ocean_dominant": "Ouverture"
+    },
+    {
+      "id_technique": "ID_006",
+      "id_original": "DS475",
+      "scores": {
+        "Ouverture": 1,
+        "Conscienciosité": 1,
+        "Extraversion": 1,
+        "Agréabilité": 0.5,
+        "Névrosisme": 0.6
+      },
+      "profil_dominant": "evitant",
+      "score_engagement": 0.658,
+      "confiance": 1,
+      "ocean_dominant": "Ouverture"
+    },
+    {
+      "id_technique": "ID_007",
+      "id_original": "[ABEILLE]",
+      "scores": {
+        "Ouverture": 1,
+        "Conscienciosité": 0.55,
+        "Extraversion": 0.5,
+        "Agréabilité": 1,
+        "Névrosisme": 0
+      },
+      "profil_dominant": "mediateur",
+      "score_engagement": 0.63,
+      "confiance": 1,
+      "ocean_dominant": "Ouverture"
+    },
+    {
+      "id_technique": "ID_008",
+      "id_original": "Sabine",
+      "scores": {
+        "Ouverture": 0.5,
+        "Conscienciosité": 1,
+        "Extraversion": 0.6,
+        "Agréabilité": 0.5,
+        "Névrosisme": 0.5
+      },
+      "profil_dominant": "leader",
+      "score_engagement": 0.579,
+      "confiance": 1,
+      "ocean_dominant": "Conscienciosité"
+    },
+    {
+      "id_technique": "ID_009",
+      "id_original": "24082",
+      "scores": {
+        "Ouverture": 0.5,
+        "Conscienciosité": 1,
+        "Extraversion": 1,
+        "Agréabilité": 0.5,
+        "Névrosisme": 0.5
+      },
+      "profil_dominant": "mediateur",
+      "score_engagement": 0.596,
+      "confiance": 1,
+      "ocean_dominant": "Conscienciosité"
+    },
+    {
+      "id_technique": "ID_010",
+      "id_original": "Najb",
+      "scores": {
+        "Ouverture": 0.5,
+        "Conscienciosité": 1,
+        "Extraversion": 0,
+        "Agréabilité": 0.5,
+        "Névrosisme": 0.6
+      },
+      "profil_dominant": "evitant",
+      "score_engagement": 0.616,
+      "confiance": 1,
+      "ocean_dominant": "Conscienciosité"
+    },
+    {
+      "id_technique": "ID_011",
+      "id_original": "2026",
+      "scores": {
+        "Ouverture": 1,
+        "Conscienciosité": 1,
+        "Extraversion": 1,
+        "Agréabilité": 0.5,
+        "Névrosisme": 0.5
+      },
+      "profil_dominant": "analyste",
+      "score_engagement": 0.621,
+      "confiance": 1,
+      "ocean_dominant": "Ouverture"
+    },
+    {
+      "id_technique": "ID_012",
+      "id_original": "123",
+      "scores": {
+        "Ouverture": 1,
+        "Conscienciosité": 1,
+        "Extraversion": 1,
+        "Agréabilité": 1,
+        "Névrosisme": 1
+      },
+      "profil_dominant": "mediateur",
+      "score_engagement": 0.558,
+      "confiance": 0.95,
+      "ocean_dominant": "Ouverture"
+    },
+    {
+      "id_technique": "ID_013",
+      "id_original": "Monster Kaido",
+      "scores": {
+        "Ouverture": 1,
+        "Conscienciosité": 1,
+        "Extraversion": 0.5,
+        "Agréabilité": 1,
+        "Névrosisme": 0
+      },
+      "profil_dominant": "mediateur",
+      "score_engagement": 0.602,
+      "confiance": 1,
+      "ocean_dominant": "Ouverture"
+    },
+    {
+      "id_technique": "ID_014",
+      "id_original": "MICHEL",
+      "scores": {
+        "Ouverture": 1,
+        "Conscienciosité": 1,
+        "Extraversion": 0.6,
+        "Agréabilité": 0.5,
+        "Névrosisme": 0.5
+      },
+      "profil_dominant": "leader",
+      "score_engagement": 0.617,
+      "confiance": 1,
+      "ocean_dominant": "Ouverture"
+    },
+    {
+      "id_technique": "ID_015",
+      "id_original": "M001_a",
+      "scores": {
+        "Ouverture": 0.6,
+        "Conscienciosité": 0.55,
+        "Extraversion": 0.333,
+        "Agréabilité": 0.5,
+        "Névrosisme": 0.6
+      },
+      "profil_dominant": "evitant",
+      "score_engagement": 0.605,
+      "confiance": 1,
+      "ocean_dominant": "Ouverture"
+    },
+    {
+      "id_technique": "ID_016",
+      "id_original": "23036",
+      "scores": {
+        "Ouverture": 0.5,
+        "Conscienciosité": 1,
+        "Extraversion": 0.5,
+        "Agréabilité": 0.5,
+        "Névrosisme": 0.5
+      },
+      "profil_dominant": "mediateur",
+      "score_engagement": 0.61,
+      "confiance": 1,
+      "ocean_dominant": "Conscienciosité"
+    },
+    {
+      "id_technique": "ID_017",
+      "id_original": "Rytgggy",
+      "scores": {
+        "Ouverture": 0.55,
+        "Conscienciosité": 1,
+        "Extraversion": 0.5,
+        "Agréabilité": 0.5,
+        "Névrosisme": 0.1
+      },
+      "profil_dominant": "evitant",
+      "score_engagement": 0.531,
+      "confiance": 0.95,
+      "ocean_dominant": "Conscienciosité"
+    },
+    {
+      "id_technique": "ID_018",
+      "id_original": "DWFM",
+      "scores": {
+        "Ouverture": 0.5,
+        "Conscienciosité": 0.8,
+        "Extraversion": 0.5,
+        "Agréabilité": 1,
+        "Névrosisme": 0.5
+      },
+      "profil_dominant": "mediateur",
+      "score_engagement": 0.654,
+      "confiance": 1,
+      "ocean_dominant": "Agréabilité"
+    },
+    {
+      "id_technique": "ID_019",
+      "id_original": "AJ_98",
+      "scores": {
+        "Ouverture": 1,
+        "Conscienciosité": 1,
+        "Extraversion": 0,
+        "Agréabilité": 0.5,
+        "Névrosisme": 0.6
+      },
+      "profil_dominant": "evitant",
+      "score_engagement": 0.621,
+      "confiance": 1,
+      "ocean_dominant": "Ouverture"
+    },
+    {
+      "id_technique": "ID_020",
+      "id_original": "7_a",
+      "scores": {
+        "Ouverture": 1,
+        "Conscienciosité": 0.55,
+        "Extraversion": 0.333,
+        "Agréabilité": 1,
+        "Névrosisme": 0.5
+      },
+      "profil_dominant": "mediateur",
+      "score_engagement": 0.608,
+      "confiance": 1,
+      "ocean_dominant": "Ouverture"
+    },
+    {
+      "id_technique": "ID_021",
+      "id_original": "Ghost",
+      "scores": {
+        "Ouverture": 1,
+        "Conscienciosité": 1,
+        "Extraversion": 0.85,
+        "Agréabilité": 0.5,
+        "Névrosisme": 0.5
+      },
+      "profil_dominant": "leader",
+      "score_engagement": 0.62,
+      "confiance": 0.95,
+      "ocean_dominant": "Ouverture"
+    },
+    {
+      "id_technique": "ID_022",
+      "id_original": "18093",
+      "scores": {
+        "Ouverture": 0.5,
+        "Conscienciosité": 1,
+        "Extraversion": 1,
+        "Agréabilité": 1,
+        "Névrosisme": 0.5
+      },
+      "profil_dominant": "mediateur",
+      "score_engagement": 0.623,
+      "confiance": 1,
+      "ocean_dominant": "Conscienciosité"
+    },
+    {
+      "id_technique": "ID_023",
+      "id_original": "Q",
+      "scores": {
+        "Ouverture": 1,
+        "Conscienciosité": 1,
+        "Extraversion": 0.5,
+        "Agréabilité": 0.5,
+        "Névrosisme": 0.5
+      },
+      "profil_dominant": "analyste",
+      "score_engagement": 0.582,
+      "confiance": 0.95,
+      "ocean_dominant": "Ouverture"
+    },
+    {
+      "id_technique": "ID_024",
+      "id_original": "MGM2K",
+      "scores": {
+        "Ouverture": 1,
+        "Conscienciosité": 1,
+        "Extraversion": 0.767,
+        "Agréabilité": 0.5,
+        "Névrosisme": 0.5
+      },
+      "profil_dominant": "leader",
+      "score_engagement": 0.614,
+      "confiance": 1,
+      "ocean_dominant": "Ouverture"
+    },
+    {
+      "id_technique": "ID_025",
+      "id_original": "16F2638",
+      "scores": {
+        "Ouverture": 0.5,
+        "Conscienciosité": 0.55,
+        "Extraversion": 1,
+        "Agréabilité": 0.5,
+        "Névrosisme": 0.5
+      },
+      "profil_dominant": "mediateur",
+      "score_engagement": 0.607,
+      "confiance": 1,
+      "ocean_dominant": "Extraversion"
+    },
+    {
+      "id_technique": "ID_026",
+      "id_original": "#Nor",
+      "scores": {
+        "Ouverture": 1,
+        "Conscienciosité": 1,
+        "Extraversion": 0.767,
+        "Agréabilité": 0.5,
+        "Névrosisme": 0
+      },
+      "profil_dominant": "leader",
+      "score_engagement": 0.637,
+      "confiance": 1,
+      "ocean_dominant": "Ouverture"
+    },
+    {
+      "id_technique": "ID_027",
+      "id_original": "111",
+      "scores": {
+        "Ouverture": 1,
+        "Conscienciosité": 1,
+        "Extraversion": 1,
+        "Agréabilité": 0.5,
+        "Névrosisme": 0
+      },
+      "profil_dominant": "leader",
+      "score_engagement": 0.604,
+      "confiance": 1,
+      "ocean_dominant": "Ouverture"
+    },
+    {
+      "id_technique": "ID_028",
+      "id_original": "Comment nous on choisit un identifiant ? Cest seriueux ca ?",
+      "scores": {
+        "Ouverture": 1,
+        "Conscienciosité": 1,
+        "Extraversion": 0.1,
+        "Agréabilité": 0.5,
+        "Névrosisme": 0.5
+      },
+      "profil_dominant": "leader",
+      "score_engagement": 0.544,
+      "confiance": 1,
+      "ocean_dominant": "Ouverture"
+    },
+    {
+      "id_technique": "ID_029",
+      "id_original": "7_b",
+      "scores": {
+        "Ouverture": 0.5,
+        "Conscienciosité": 0.05,
+        "Extraversion": 0.5,
+        "Agréabilité": 1,
+        "Névrosisme": 0.5
+      },
+      "profil_dominant": "mediateur",
+      "score_engagement": 0.628,
+      "confiance": 1,
+      "ocean_dominant": "Agréabilité"
+    },
+    {
+      "id_technique": "ID_030",
+      "id_original": "A12B34",
+      "scores": {
+        "Ouverture": 1,
+        "Conscienciosité": 1,
+        "Extraversion": 0.75,
+        "Agréabilité": 1,
+        "Névrosisme": 0.5
+      },
+      "profil_dominant": "mediateur",
+      "score_engagement": 0.633,
+      "confiance": 1,
+      "ocean_dominant": "Ouverture"
+    },
+    {
+      "id_technique": "ID_031",
+      "id_original": "BZ11",
+      "scores": {
+        "Ouverture": 1,
+        "Conscienciosité": 0,
+        "Extraversion": 0.5,
+        "Agréabilité": 1,
+        "Névrosisme": 0
+      },
+      "profil_dominant": "mediateur",
+      "score_engagement": 0.534,
+      "confiance": 0.95,
+      "ocean_dominant": "Ouverture"
+    },
+    {
+      "id_technique": "ID_032",
+      "id_original": "Identifiant personnel",
+      "scores": {
+        "Ouverture": 0.5,
+        "Conscienciosité": 0.6,
+        "Extraversion": 1,
+        "Agréabilité": 0.5,
+        "Névrosisme": 0.1
+      },
+      "profil_dominant": "evitant",
+      "score_engagement": 0.563,
+      "confiance": 0.95,
+      "ocean_dominant": "Extraversion"
+    },
+    {
+      "id_technique": "ID_033",
+      "id_original": "Ax",
+      "scores": {
+        "Ouverture": 1,
+        "Conscienciosité": 0.55,
+        "Extraversion": 0.333,
+        "Agréabilité": 0.5,
+        "Névrosisme": 0.5
+      },
+      "profil_dominant": "analyste",
+      "score_engagement": 0.609,
+      "confiance": 1,
+      "ocean_dominant": "Ouverture"
+    },
+    {
+      "id_technique": "ID_034",
+      "id_original": "271997",
+      "scores": {
+        "Ouverture": 1,
+        "Conscienciosité": 0.5,
+        "Extraversion": 0.6,
+        "Agréabilité": 0.5,
+        "Névrosisme": 0.5
+      },
+      "profil_dominant": "leader",
+      "score_engagement": 0.547,
+      "confiance": 1,
+      "ocean_dominant": "Ouverture"
+    },
+    {
+      "id_technique": "ID_035",
+      "id_original": "M001_b",
+      "scores": {
+        "Ouverture": 1,
+        "Conscienciosité": 1,
+        "Extraversion": 0.5,
+        "Agréabilité": 0.5,
+        "Névrosisme": 0.5
+      },
+      "profil_dominant": "analyste",
+      "score_engagement": 0.643,
+      "confiance": 1,
+      "ocean_dominant": "Ouverture"
+    },
+    {
+      "id_technique": "ID_036",
+      "id_original": "A",
+      "scores": {
+        "Ouverture": 1,
+        "Conscienciosité": 0.717,
+        "Extraversion": 0.5,
+        "Agréabilité": 0.5,
+        "Névrosisme": 0.1
+      },
+      "profil_dominant": "mediateur",
+      "score_engagement": 0.62,
+      "confiance": 1,
+      "ocean_dominant": "Ouverture"
+    }
+  ],
+  "dimensions": [
+    "Ouverture",
+    "Conscienciosité",
+    "Extraversion",
+    "Agréabilité",
+    "Névrosisme"
+  ],
+  "legende": {
+    "Ouverture": "Curiosité, créativité, goût pour la nouveauté",
+    "Conscienciosité": "Organisation, persévérance, sens des responsabilités",
+    "Extraversion": "Sociabilité, énergie, assurance dans les interactions",
+    "Agréabilité": "Coopération, bienveillance, altruisme",
+    "Névrosisme": "Sensibilité au stress, émotions négatives"
+  }
+}

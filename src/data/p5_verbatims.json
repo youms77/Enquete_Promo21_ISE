@@ -1,0 +1,1025 @@
+{
+  "citations_marquantes": [
+    {
+      "question": "S5Q02",
+      "question_label": "Compréhension réelle ?",
+      "id_original": "AJS",
+      "texte": "Déjà je ne m'attarde pas sur les notes comme indicateur de performance, si oui comme un indicateur de niveau de récitation des corrections c'est le meilleur indicateur. Pour être certain de comprendre ce que tu fais il faut faire les gombos voilà où tu te confrontes un peu à la vie réelle tu apprends tout en te faisant de l'argent et tu t'en sors un peu avec le eru à l'hôpital central.",
+      "nb_mots": 77,
+      "sentiment": "positif"
+    },
+    {
+      "question": "S5Q03a",
+      "question_label": "Domaines d'aisance",
+      "id_original": "[ABEILLE]",
+      "texte": "Statistique et outils numériques. Pour la statistique je comprends sa magie: faire parler des données et en tirer des conclusions fiables. Ce que j'ai beaucoup apprécié cette année c'est l'estimation et les tests: les soupçons créés par la statistique descriptive peuvent maintenant être confirmés ou infirmés avec une rigueur scientifique. Pour ce qui est des outils numériques, je pense qu'avec l'intelligence artificielle et de la détermination, je peux TOUT faire [RIRE] !",
+      "nb_mots": 76,
+      "sentiment": "positif"
+    },
+    {
+      "question": "S5Q02",
+      "question_label": "Compréhension réelle ?",
+      "id_original": "MICHEL",
+      "texte": "Oui, je pense comprendre réellement ce que j'étudie au-delà des notes. À l'ISSEA, les disciplines comme les statistiques, l'actuariat, la finance et l'économie sont enseignées de manière à toujours relier la théorie à des cas pratiques et à des mises en situation concrètes, ce qui me permet de saisir la logique et la finalité des concepts plutôt que de les apprendre simplement pour les restituer lors des évaluations.",
+      "nb_mots": 73,
+      "sentiment": "positif"
+    },
+    {
+      "question": "S4Q04",
+      "question_label": "Priorité président COMET",
+      "id_original": "7_b",
+      "texte": "Je pense que le problème principal de la plupart des camarades est de pouvoir valider sans trop de stress, pour ce faire, je mettrai en place des groupes d'aînés qui s'en sortent afin de périodiquement travailler avec des cadets, pour que de 1, on évite l'accumulation des cours et de 2, on évite le travail inutile grâce à l'expérience des aînés. Les aînés auront bien sûr une motivation",
+      "nb_mots": 72,
+      "sentiment": "neutre"
+    },
+    {
+      "question": "S4Q01",
+      "question_label": "Idée projet DataTech",
+      "id_original": "DWFM",
+      "texte": "Projet portant sur la conception d'une application interactive sur un sujet précis (exemple : gestion des activités d'une entreprise ) et sur comment utiliser des outils innovants comme Github (plateforme utilisée par des développeurs pour collaborer sur des projets informatiques ) \nFormation sur de nouveaux logiciels d'analyse et de visualisation des données ,de Big Data et de cloud computing : exemple : power BI ,Eviews,Nvivo ,Spark ,Adobe Spark",
+      "nb_mots": 67,
+      "sentiment": "négatif"
+    },
+    {
+      "question": "S2Q03",
+      "question_label": "Intérêt vs crédits",
+      "id_original": "MICHEL",
+      "texte": "Je prioriserais le projet très intéressant mais faiblement crédité, car je considère que la motivation personnelle et le plaisir que l'on retire d'un travail sont des moteurs essentiels pour s'investir pleinement et produire un résultat de qualité. Un projet passionnant est également plus formateur sur le long terme qu'un projet suivi uniquement pour sa valeur académique.",
+      "nb_mots": 60,
+      "sentiment": "neutre"
+    },
+    {
+      "question": "S3Q01",
+      "question_label": "Réaction aux conflits",
+      "id_original": "ISSEAISE2027",
+      "texte": "Drole mais vrai je suis comme l'arbitre dans les groupe. L'idée ici est de ne pas perdre en temps mais aussi ne pas perdre en information lors d'un confit. J'observe et j'essaie de comprendre ce que chacun veut dire et je réexplique et je donne mon point de vu en cas de conflit on vote.",
+      "nb_mots": 60,
+      "sentiment": "positif"
+    },
+    {
+      "question": "S2Q02",
+      "question_label": "Seul ou en équipe ?",
+      "id_original": "Ghost",
+      "texte": "Je préfère travailler seul, je trouve que je suis plus performant dans ces conditions et plus motivé. Toutefois, l'idée de travailler dans une équipe est bonne dans la mesure où le travail va vite et demande moins d'efforts (dans une équipe sérieuse bien sûr). Je dirais donc que ça dépend dee mes objectifs.",
+      "nb_mots": 55,
+      "sentiment": "positif"
+    },
+    {
+      "question": "S4Q01",
+      "question_label": "Idée projet DataTech",
+      "id_original": "7_b",
+      "texte": "Une application qui pourrait montrer la progression de chaque cours dans chaque classe et afficher aussi la date éventuelle de l'interrogation de la matière en fonction des années précédentes. Celà permettra un suivi global des matières par les étudiants, car parfois on n'oublie et on est surpris par le volume du cours.",
+      "nb_mots": 54,
+      "sentiment": "neutre"
+    },
+    {
+      "question": "S3Q01",
+      "question_label": "Réaction aux conflits",
+      "id_original": "MICHEL",
+      "texte": "Lorsqu'un conflit apparaît dans un travail de groupe, je réagis en privilégiant d'abord l'écoute active pour comprendre le point de vue de chacun, puis je propose de recentrer la discussion sur l'objectif commun du projet afin de trouver une solution qui satisfait l'ensemble de l'équipe.",
+      "nb_mots": 51,
+      "sentiment": "positif"
+    },
+    {
+      "question": "S2Q03",
+      "question_label": "Intérêt vs crédits",
+      "id_original": "ISSEAISE2027",
+      "texte": "Pour moi les projets c'est notre travail je fais des efforts pour toujours très bien le faire. Passer le plus de temps que possible, comprendre, .... Je me donne à fond. Cela c'est souvent remarqué du fait que mes projets ont toujours figuré parmi les 3 meilleurs cette année.",
+      "nb_mots": 50,
+      "sentiment": "positif"
+    },
+    {
+      "question": "S3Q01",
+      "question_label": "Réaction aux conflits",
+      "id_original": "Q",
+      "texte": "J’essaie de comprendre la raison du conflit. Si une des personnes du conflit a clairement raison j’essayerais de le faire comprendre à l’autre. Et si je le fais en vain je leur ferais comprendre qu’on peut pas tous être d'accord et qu’il faut avancer.",
+      "nb_mots": 50,
+      "sentiment": "positif"
+    },
+    {
+      "question": "S5Q02",
+      "question_label": "Compréhension réelle ?",
+      "id_original": "ISSEAISE2027",
+      "texte": "Je dirai que tout ce qui est technique en déhors des Matrh abstrait je suis très fort avec un accent en informatique. Vraiment les maths compliqué comme les théorie de proba, processus stoch je suis perdu. Mais les trucs pratiques avec ma participations dans certaines activité je suis très bien.",
+      "nb_mots": 50,
+      "sentiment": "positif"
+    },
+    {
+      "question": "S5Q03b",
+      "question_label": "Excellent data scientist",
+      "id_original": "12345",
+      "texte": "La compréhension du sujet.\nUn data scientist classique va faire des graphiques, des statistiques pour faire sans réelle pertinence alors qu’un excellent data scientist va mettre l’accent non seulement sur la beauté et la clarté des rendus mais aussi sur la pertinence et la cohérence de ces derniers",
+      "nb_mots": 50,
+      "sentiment": "négatif"
+    },
+    {
+      "question": "S5Q03b",
+      "question_label": "Excellent data scientist",
+      "id_original": "7_a",
+      "texte": "La culture de l'excellence et l'integration des nouvelles technologies dans leurs professions pour booster la productivité et être en phase avec l'évolution technologique tels que L'I.A, R, Python, Docker, Git, Julia, Apache Spark, Mongodb, etc, au lieu des technologies archaïques tels que SPSS, CSPro, etc",
+      "nb_mots": 50,
+      "sentiment": "neutre"
+    },
+    {
+      "question": "S4Q01",
+      "question_label": "Idée projet DataTech",
+      "id_original": "DS475",
+      "texte": "Une application qui permet de mettre à disposition de toute l'école les anciens mémoires et rapport de stage des ainés. Ou encore, une application qui permet de mettre à la disposition de tous les étudiants les anciennes épreuves classées selon la classe la matière et l'année.",
+      "nb_mots": 48,
+      "sentiment": "neutre"
+    },
+    {
+      "question": "S5Q03b",
+      "question_label": "Excellent data scientist",
+      "id_original": "DWFM",
+      "texte": "La capacité d'une part à savoir identifier pour un problème donné la démarche statistique à adopter (choix des variables d'intérêt ,apurement des données , identification du modèle approprié ) et d'autre part sa capacité à communiquer et à présenter de manière simple ses résultats au grand public",
+      "nb_mots": 48,
+      "sentiment": "négatif"
+    },
+    {
+      "question": "S3Q01",
+      "question_label": "Réaction aux conflits",
+      "id_original": "Ghost",
+      "texte": "Je m'éloigne du groupe et évite les problèmes, j'apporte ma contribution au travail et je m'arrête là. Mais bon si c'est moi le chef du groupe et que dois prendre une décision radicale pour la bonne avancée du travail, je n'hésiterais pas.",
+      "nb_mots": 47,
+      "sentiment": "neutre"
+    },
+    {
+      "question": "S4Q01",
+      "question_label": "Idée projet DataTech",
+      "id_original": "7_a",
+      "texte": "Une application web permettant de répertorier harmonieusement toutes les anciens sujets (fax) et mêmes les notes de cours de chaque classe et qui est accessible en ligne exclusivement pour les étudiants de l'ISSEA en demandant leur identité et leurs ID étudiant. L'accès en ligne permet",
+      "nb_mots": 47,
+      "sentiment": "neutre"
+    },
+    {
+      "question": "S5Q03b",
+      "question_label": "Excellent data scientist",
+      "id_original": "ISSEAISE2027",
+      "texte": "Un statisticien ne se limite pas à entrainer un modèle. Il comprends ses données et se rassure qu'il a la bonne donnée avant de lancer un modèle. Il a assez de connaissance pour reconnaitre la bonne donnée. Il a très souvent des conclusion très pertinente.",
+      "nb_mots": 46,
+      "sentiment": "positif"
+    }
+  ],
+  "quotes_sarcastiques": [
+    {
+      "question": "S2Q03",
+      "question_label": "Intérêt vs crédits",
+      "id_original": "AJS",
+      "texte_brut": "Je veux valider donc la réponse est évidente mon type",
+      "interpretation_reelle": "Choisit le projet mieux crédité. Raisonnement utilitaire masqué par le ton désinvolte"
+    },
+    {
+      "question": "S4Q02",
+      "question_label": "Sortie de fin de semestre",
+      "id_original": "AJS",
+      "texte_brut": "Une sortie avec le baka de monsieur Parfait là ? Soyez sérieux",
+      "interpretation_reelle": "Scepticisme envers l'organisation des sorties scolaires passées avec le chauffeur du bus Monsieur Parfait"
+    },
+    {
+      "question": "S4Q04",
+      "question_label": "Priorité président COMET",
+      "id_original": "AJS",
+      "texte_brut": "Supprimer la CPI",
+      "interpretation_reelle": "Réaction forte contre les conseils de classe institutionnels perçus comme humiliants"
+    },
+    {
+      "question": "S4Q04",
+      "question_label": "Priorité président COMET",
+      "id_original": "M001_a",
+      "texte_brut": "EPSI, EPSI et encore EPSI",
+      "interpretation_reelle": "Priorité absolue: faire en sorte que la bourse EPSI arrive plus tôt"
+    },
+    {
+      "question": "S5Q01",
+      "question_label": "Conseil au filleul",
+      "id_original": "AJS",
+      "texte_brut": "Gars mon petit il faut être humble devant le bon fax , un fax sans correction n'est pas un fax laisse le génie ça fini au concours",
+      "interpretation_reelle": "Conseille de faxer intensivement et de ne pas chercher à comprendre comme au concours"
+    },
+    {
+      "question": "S5Q01",
+      "question_label": "Conseil au filleul",
+      "id_original": "Ab050804",
+      "texte_brut": "Mettre l'école au dos",
+      "interpretation_reelle": "Paradoxal: étudiant reconnu pour faxer intensivement. Façade de désinvolture"
+    },
+    {
+      "question": "S5Q02",
+      "question_label": "Compréhension réelle ?",
+      "id_original": "M001_a",
+      "texte_brut": "Noho je veux juste valider",
+      "interpretation_reelle": "Sarcasme/ironie détecté - annotation manuelle requise"
+    },
+    {
+      "question": "S5Q03a",
+      "question_label": "Domaines d'aisance",
+      "id_original": "Ab050804",
+      "texte_brut": "RAS, zéro la vie",
+      "interpretation_reelle": "Absence de domaine + résignation légère. 'Zéro la vie' = vanité perçue des efforts"
+    },
+    {
+      "question": "S5Q03b",
+      "question_label": "Excellent data scientist",
+      "id_original": "AJS",
+      "texte_brut": "L'adaptabilité sinon avec l'IA qui évolue à grandes vitesses les termes bons et moyens sont révolus [RIRE][RIRE][RIRE]",
+      "interpretation_reelle": "Sarcasme/ironie détecté - annotation manuelle requise"
+    }
+  ],
+  "doleances_ecole": [
+    {
+      "question": "S4Q03",
+      "question_label": "Améliorer l'école",
+      "id_original": "AJS",
+      "texte": "Finir de construire l'ISSEA avec de vraies sales de classe de vrais toilettes et augmenter le nombre de Bus arrêter avec le faux prouving de l'école pourtant il n'y a rien contrairement à Abidjan qui pige partout",
+      "themes": "infrastructure_physique"
+    },
+    {
+      "question": "S4Q03",
+      "question_label": "Améliorer l'école",
+      "id_original": "Ab050804",
+      "texte": "Terminer la construction des bâtiments en cours",
+      "themes": "infrastructure_physique, programme_academique"
+    },
+    {
+      "question": "S4Q03",
+      "question_label": "Améliorer l'école",
+      "id_original": "12345",
+      "texte": "J’annulerai les cours de dimanche",
+      "themes": "programme_academique"
+    },
+    {
+      "question": "S4Q03",
+      "question_label": "Améliorer l'école",
+      "id_original": "ISSEAISE2027",
+      "texte": "Le batiment de l'école c'est trop désagréable et changer d'emplacement ou acheter une autre partie en integrant un terrain de sport. Un environnement aussi ou meilleur que Abidjan.",
+      "themes": "autre"
+    },
+    {
+      "question": "S4Q03",
+      "question_label": "Améliorer l'école",
+      "id_original": "DS475",
+      "texte": "Je commencerais par améliorer les infrastructures (bâtiments, bus, terrain de sport, etc) et à arranger le côté réseaux sociaux afin d'améliorer la visibilité de l'école au niveau national et international.",
+      "themes": "infrastructure_physique"
+    },
+    {
+      "question": "S4Q03",
+      "question_label": "Améliorer l'école",
+      "id_original": "[ABEILLE]",
+      "texte": "Le confort des bancs et des tables. C'est juste inacceptable !",
+      "themes": "infrastructure_physique"
+    },
+    {
+      "question": "S4Q03",
+      "question_label": "Améliorer l'école",
+      "id_original": "Sabine",
+      "texte": "L'arrangement des salles",
+      "themes": "infrastructure_physique"
+    },
+    {
+      "question": "S4Q03",
+      "question_label": "Améliorer l'école",
+      "id_original": "24082",
+      "texte": "La flexibilité trop de pression unitile, \nEssayez de copier ce que fais l'ENSEA d'Abidjan en terme d'ouverture pour les etudiant et d'activités extra académique",
+      "themes": "vie_etudiante_clubs"
+    },
+    {
+      "question": "S4Q03",
+      "question_label": "Améliorer l'école",
+      "id_original": "Najb",
+      "texte": "Aménagement du restaurant",
+      "themes": "autre"
+    },
+    {
+      "question": "S4Q03",
+      "question_label": "Améliorer l'école",
+      "id_original": "2026",
+      "texte": "Si j’ai le pouvoir j’installerai un wifi et je chercherai des accords avec les entreprises pour faciliter le stage des étudiants",
+      "themes": "infrastructure_numerique, insertion_professionnelle"
+    },
+    {
+      "question": "S4Q03",
+      "question_label": "Améliorer l'école",
+      "id_original": "Monster Kaido",
+      "texte": "Mettre a disponibilités les infrastructures pour le confort et la bonne disposition des élèves (disponibilité de craie, bonne qualité de projecteurs, mise en place de WiFi et d'un réfectoire)",
+      "themes": "infrastructure_physique, infrastructure_numerique"
+    },
+    {
+      "question": "S4Q03",
+      "question_label": "Améliorer l'école",
+      "id_original": "MICHEL",
+      "texte": "De bon vidéos projecteur",
+      "themes": "infrastructure_numerique"
+    },
+    {
+      "question": "S4Q03",
+      "question_label": "Améliorer l'école",
+      "id_original": "M001_a",
+      "texte": "Mettre le Wi-Fi pour les étudiants",
+      "themes": "infrastructure_numerique"
+    },
+    {
+      "question": "S4Q03",
+      "question_label": "Améliorer l'école",
+      "id_original": "23036",
+      "texte": "Revoir la formation des apprenants et l'adaptater au concept actuel",
+      "themes": "programme_academique"
+    },
+    {
+      "question": "S4Q03",
+      "question_label": "Améliorer l'école",
+      "id_original": "DWFM",
+      "texte": "Développer des partenariats avec d'autres institutions (organismes internationaux , entreprises , Start Ups) pour faciliter l'insertion professionnelle des étudiants après leur formation ,l'obtention des stages académiques et l'élaboration de projets professionnels",
+      "themes": "programme_academique, insertion_professionnelle"
+    },
+    {
+      "question": "S4Q03",
+      "question_label": "Améliorer l'école",
+      "id_original": "AJ_98",
+      "texte": "Disposer le réseau internet aux étudiants à l'intérieur du campus.",
+      "themes": "infrastructure_numerique"
+    },
+    {
+      "question": "S4Q03",
+      "question_label": "Améliorer l'école",
+      "id_original": "7_a",
+      "texte": "Ne pas faire de cours durant samedi après-midi et les dimanches",
+      "themes": "programme_academique"
+    },
+    {
+      "question": "S4Q03",
+      "question_label": "Améliorer l'école",
+      "id_original": "Ghost",
+      "texte": "Terminer les travaux de construction, peut-être.",
+      "themes": "infrastructure_physique"
+    },
+    {
+      "question": "S4Q03",
+      "question_label": "Améliorer l'école",
+      "id_original": "18093",
+      "texte": "Changer le Système d’évaluation des enseignants, privilégier les TDs ainsi que les cours lors de la proposition d’un examen",
+      "themes": "programme_academique"
+    },
+    {
+      "question": "S4Q03",
+      "question_label": "Améliorer l'école",
+      "id_original": "Q",
+      "texte": "La façade \nLes bancs dans les casses comme ise math c’est nul \nTerminer les constructions ça fait une éternité",
+      "themes": "infrastructure_physique"
+    },
+    {
+      "question": "S4Q03",
+      "question_label": "Améliorer l'école",
+      "id_original": "MGM2K",
+      "texte": "Je trouve que les étudiants ne sont pas confortables... Donc faut changer la structure des tables bancs",
+      "themes": "infrastructure_physique"
+    },
+    {
+      "question": "S4Q03",
+      "question_label": "Améliorer l'école",
+      "id_original": "16F2638",
+      "texte": "Le volume de travail , c'est trop",
+      "themes": "autre"
+    },
+    {
+      "question": "S4Q03",
+      "question_label": "Améliorer l'école",
+      "id_original": "#Nor",
+      "texte": "Acheter les vidéos projecteur",
+      "themes": "infrastructure_numerique"
+    },
+    {
+      "question": "S4Q03",
+      "question_label": "Améliorer l'école",
+      "id_original": "111",
+      "texte": "J’arrangerai l’amplacement des bancs de l’amphi",
+      "themes": "infrastructure_physique"
+    },
+    {
+      "question": "S4Q03",
+      "question_label": "Améliorer l'école",
+      "id_original": "Comment nous on choisit un identifiant ? Cest seriueux ca ?",
+      "texte": "Recinstruire l'école entierement",
+      "themes": "autre"
+    },
+    {
+      "question": "S4Q03",
+      "question_label": "Améliorer l'école",
+      "id_original": "7_b",
+      "texte": "Je mettra sur place un lieu où on peut apprendre n'importe quand et à n'importe quel moment, avec wifi et des livres. Une sorte de bibliothèque...",
+      "themes": "infrastructure_numerique, vie_etudiante_clubs"
+    },
+    {
+      "question": "S4Q03",
+      "question_label": "Améliorer l'école",
+      "id_original": "A12B34",
+      "texte": "En priorité, j'allègerais un peu les programmes. J'ai l'impression qu'on touche à beaucoup de choses sans vraiment approfondir certaines que je trouve pourtant importantes",
+      "themes": "programme_academique"
+    },
+    {
+      "question": "S4Q03",
+      "question_label": "Améliorer l'école",
+      "id_original": "BZ11",
+      "texte": "L'équipement des classes avec des tables et chaises confortables",
+      "themes": "infrastructure_physique"
+    },
+    {
+      "question": "S4Q03",
+      "question_label": "Améliorer l'école",
+      "id_original": "Identifiant personnel",
+      "texte": "Organiser regulièrement des conférences pour mettre les étudiant dans un bain constant de la statistique et de l'économie.",
+      "themes": "autre"
+    },
+    {
+      "question": "S4Q03",
+      "question_label": "Améliorer l'école",
+      "id_original": "Ax",
+      "texte": "Je proposerai l’installation du Wi-Fi",
+      "themes": "infrastructure_numerique"
+    },
+    {
+      "question": "S4Q03",
+      "question_label": "Améliorer l'école",
+      "id_original": "271997",
+      "texte": "Les toilettes",
+      "themes": "infrastructure_physique"
+    },
+    {
+      "question": "S4Q03",
+      "question_label": "Améliorer l'école",
+      "id_original": "M001_b",
+      "texte": "Alléger le programme annnuel",
+      "themes": "programme_academique"
+    },
+    {
+      "question": "S4Q03",
+      "question_label": "Améliorer l'école",
+      "id_original": "A",
+      "texte": "Mettre les rideaux dans l'amphi et assurer d'avoir de l'eau potable",
+      "themes": "infrastructure_physique"
+    },
+    {
+      "question": "S4Q04",
+      "question_label": "Priorité président COMET",
+      "id_original": "AJS",
+      "texte": "Supprimer la CPI",
+      "themes": "autre"
+    },
+    {
+      "question": "S4Q04",
+      "question_label": "Priorité président COMET",
+      "id_original": "12345",
+      "texte": "Annulation des cours du dimanche et créer cette plate forme de consultation des notes",
+      "themes": "infrastructure_numerique, programme_academique"
+    },
+    {
+      "question": "S4Q04",
+      "question_label": "Priorité président COMET",
+      "id_original": "ISSEAISE2027",
+      "texte": "Aider les étudiants à renforcer leurs compétences pratiques tout en se distrayant.",
+      "themes": "autre"
+    },
+    {
+      "question": "S4Q04",
+      "question_label": "Priorité président COMET",
+      "id_original": "DS475",
+      "texte": "Ma priorité serait d'encourager la vie associative et les activités extrascolaires",
+      "themes": "vie_etudiante_clubs"
+    },
+    {
+      "question": "S4Q04",
+      "question_label": "Priorité président COMET",
+      "id_original": "[ABEILLE]",
+      "texte": "Améliorer les conditions d'apprentissage ( projecteur, rallonges, rideaux, tables bancs et SURTOUT climatisation). Les étudiants n'ont pas vraiment le temps de faire de vraies activités. Le confort est la priorité.",
+      "themes": "infrastructure_physique, infrastructure_numerique, vie_etudiante_clubs"
+    },
+    {
+      "question": "S4Q04",
+      "question_label": "Priorité président COMET",
+      "id_original": "24082",
+      "texte": "Faire un deployer pour qu'on ne fasse pas cours samedis",
+      "themes": "programme_academique"
+    },
+    {
+      "question": "S4Q04",
+      "question_label": "Priorité président COMET",
+      "id_original": "Najb",
+      "texte": "Activités extra scolaires",
+      "themes": "vie_etudiante_clubs"
+    },
+    {
+      "question": "S4Q04",
+      "question_label": "Priorité président COMET",
+      "id_original": "2026",
+      "texte": "Convaincre les responsables de l’école d’installer le wifi",
+      "themes": "infrastructure_numerique"
+    },
+    {
+      "question": "S4Q04",
+      "question_label": "Priorité président COMET",
+      "id_original": "123",
+      "texte": "Le bien être des étudiants",
+      "themes": "autre"
+    },
+    {
+      "question": "S4Q04",
+      "question_label": "Priorité président COMET",
+      "id_original": "Monster Kaido",
+      "texte": "Défendre les étudiants auprès de l'administration pour que l'amélioration de leurs conditions et leur facilité leur formation",
+      "themes": "programme_academique"
+    },
+    {
+      "question": "S4Q04",
+      "question_label": "Priorité président COMET",
+      "id_original": "MICHEL",
+      "texte": "Les vidéos projecteur, la coupe de L'ISSEA",
+      "themes": "infrastructure_numerique"
+    },
+    {
+      "question": "S4Q04",
+      "question_label": "Priorité président COMET",
+      "id_original": "M001_a",
+      "texte": "EPSI, EPSI et encore EPSI",
+      "themes": "insertion_professionnelle"
+    },
+    {
+      "question": "S4Q04",
+      "question_label": "Priorité président COMET",
+      "id_original": "23036",
+      "texte": "Je solliciterai des don, pour ouvrir une reprographie dans l'école, je mettrai une cagnotte pour l'aide santé, et je mettrai en place un comité de droits et des devoirs de l'étudiant.",
+      "themes": "autre"
+    },
+    {
+      "question": "S4Q04",
+      "question_label": "Priorité président COMET",
+      "id_original": "DWFM",
+      "texte": "Faciliter au maximum l'insertion professionnelle des étudiants à travers la diversification des partenariats ,des rencontres aînés -cadets pour la présentation des opportunités après la formation",
+      "themes": "programme_academique, insertion_professionnelle"
+    },
+    {
+      "question": "S4Q04",
+      "question_label": "Priorité président COMET",
+      "id_original": "AJ_98",
+      "texte": "La satisfaction des étudiants.",
+      "themes": "autre"
+    },
+    {
+      "question": "S4Q04",
+      "question_label": "Priorité président COMET",
+      "id_original": "7_a",
+      "texte": "Le bien-être et la professionalisation de la vie estudiantine",
+      "themes": "vie_etudiante_clubs"
+    },
+    {
+      "question": "S4Q04",
+      "question_label": "Priorité président COMET",
+      "id_original": "Ghost",
+      "texte": "La propriété serait de mettre en œuvre les stratégies nécessaires dans la préparation des étudiants aux examens pour qu'il n'y ait plus d'échoués.",
+      "themes": "autre"
+    },
+    {
+      "question": "S4Q04",
+      "question_label": "Priorité président COMET",
+      "id_original": "18093",
+      "texte": "La réussite des étudiants",
+      "themes": "autre"
+    },
+    {
+      "question": "S4Q04",
+      "question_label": "Priorité président COMET",
+      "id_original": "Q",
+      "texte": "Plus de partenariat avé les grandes écoles de l’extérieur [SUPPLICATION][SUPPLICATION][SUPPLICATION][SUPPLICATION]",
+      "themes": "insertion_professionnelle"
+    },
+    {
+      "question": "S4Q04",
+      "question_label": "Priorité président COMET",
+      "id_original": "MGM2K",
+      "texte": "Organiser des compétitions au maximum pour le développement des compétences et l'amélioration des conditions par l'automatisation",
+      "themes": "autre"
+    },
+    {
+      "question": "S4Q04",
+      "question_label": "Priorité président COMET",
+      "id_original": "16F2638",
+      "texte": "Réactiviter tous les clubs qui sont quasiment dormants",
+      "themes": "vie_etudiante_clubs"
+    },
+    {
+      "question": "S4Q04",
+      "question_label": "Priorité président COMET",
+      "id_original": "#Nor",
+      "texte": "Amener les étudiants fort tirer les plus faibles",
+      "themes": "autre"
+    },
+    {
+      "question": "S4Q04",
+      "question_label": "Priorité président COMET",
+      "id_original": "111",
+      "texte": "Redynamiser les clubs",
+      "themes": "vie_etudiante_clubs"
+    },
+    {
+      "question": "S4Q04",
+      "question_label": "Priorité président COMET",
+      "id_original": "Comment nous on choisit un identifiant ? Cest seriueux ca ?",
+      "texte": "Lutter pour que la voix des étudiants compte au niveau de ladministration. Les droits des étudiants ne sont pas respectes",
+      "themes": "autre"
+    },
+    {
+      "question": "S4Q04",
+      "question_label": "Priorité président COMET",
+      "id_original": "7_b",
+      "texte": "Je pense que le problème principal de la plupart des camarades est de pouvoir valider sans trop de stress, pour ce faire, je mettrai en place des groupes d'aînés qui s'en sortent afin de périodiquement travailler avec des cadets, pour que de 1, on évite l'accumulation des cours et de 2, on évite le travail inutile grâce à l'expérience des aînés. Les aînés auront bien sûr une motivation",
+      "themes": "programme_academique"
+    },
+    {
+      "question": "S4Q04",
+      "question_label": "Priorité président COMET",
+      "id_original": "A12B34",
+      "texte": "Travailler pour que les étudiants se sentent à l'aise d'appartenir à l'ISSEA en les aidant par exemple à participer à la vie de la communauté estudiantine. Travailler à une bonne communication étudiants - administration",
+      "themes": "autre"
+    },
+    {
+      "question": "S4Q04",
+      "question_label": "Priorité président COMET",
+      "id_original": "Identifiant personnel",
+      "texte": "Prioritairement organiser constament des activités éducatives",
+      "themes": "vie_etudiante_clubs"
+    },
+    {
+      "question": "S4Q04",
+      "question_label": "Priorité président COMET",
+      "id_original": "Ax",
+      "texte": "Je prioriserait la réouverture de la bibliothèque",
+      "themes": "vie_etudiante_clubs"
+    },
+    {
+      "question": "S4Q04",
+      "question_label": "Priorité président COMET",
+      "id_original": "M001_b",
+      "texte": "Uunee boîte à idées",
+      "themes": "autre"
+    },
+    {
+      "question": "S4Q04",
+      "question_label": "Priorité président COMET",
+      "id_original": "A",
+      "texte": "Le bien être des étudiants. Faire en sorte que les bons boursiers aient une bourse.",
+      "themes": "insertion_professionnelle"
+    }
+  ],
+  "conseils_filleuls": [
+    {
+      "id_original": "AJS",
+      "texte": "Gars mon petit il faut être humble devant le bon fax , un fax sans correction n'est pas un fax laisse le génie ça fini au concours",
+      "profil": "pragmatique_fax",
+      "sentiment": "neutre"
+    },
+    {
+      "id_original": "Ab050804",
+      "texte": "Mettre l'école au dos",
+      "profil": "regulier_progressif",
+      "sentiment": "neutre"
+    },
+    {
+      "id_original": "12345",
+      "texte": "Une seule façon \nBien suivre les cours, traiter toutes les fiches de td, faire tous les anciens sujets, bien comprendre les explications du prof .",
+      "profil": "pragmatique_fax",
+      "sentiment": "positif"
+    },
+    {
+      "id_original": "ISSEAISE2027",
+      "texte": "Faire tous ces TD, lire le cours après et faire les anciens épreuves. Tout faaire et chercher les corrections.",
+      "profil": "pragmatique_fax",
+      "sentiment": "neutre"
+    },
+    {
+      "id_original": "DS475",
+      "texte": "Suivre tous les cours et les lire au fur et à mesure.",
+      "profil": "regulier_progressif",
+      "sentiment": "neutre"
+    },
+    {
+      "id_original": "[ABEILLE]",
+      "texte": "Il va devoir serrer les dents[RIRE_FORT]. Et trouver un emplois de temps ou une méthode qui marche pour LUI et s'y tenir !",
+      "profil": "regulier_progressif",
+      "sentiment": "positif"
+    },
+    {
+      "id_original": "Sabine",
+      "texte": "Qu'il se fixe des objectifs clairs",
+      "profil": "autodetermination",
+      "sentiment": "neutre"
+    },
+    {
+      "id_original": "24082",
+      "texte": "Être attentif en salle et travailler les anciens sujer",
+      "profil": "regulier_progressif",
+      "sentiment": "neutre"
+    },
+    {
+      "id_original": "2026",
+      "texte": "En ayant un rythme de travail constant il y'a toujours un bon résultat",
+      "profil": "regulier_progressif",
+      "sentiment": "positif"
+    },
+    {
+      "id_original": "123",
+      "texte": "Être constant dans son travail",
+      "profil": "regulier_progressif",
+      "sentiment": "neutre"
+    },
+    {
+      "id_original": "Monster Kaido",
+      "texte": "Ne négliger aucun projet et essayer de travailler de façon quotidienne",
+      "profil": "regulier_progressif",
+      "sentiment": "négatif"
+    },
+    {
+      "id_original": "MICHEL",
+      "texte": "La gestion de la base des faxs",
+      "profil": "pragmatique_fax",
+      "sentiment": "neutre"
+    },
+    {
+      "id_original": "M001_a",
+      "texte": "Chacun gère comme il l'a toujours fait",
+      "profil": "regulier_progressif",
+      "sentiment": "neutre"
+    },
+    {
+      "id_original": "23036",
+      "texte": "Travailler chaque jour",
+      "profil": "regulier_progressif",
+      "sentiment": "neutre"
+    },
+    {
+      "id_original": "Rytgggy",
+      "texte": "Travailler chaque jour",
+      "profil": "regulier_progressif",
+      "sentiment": "neutre"
+    },
+    {
+      "id_original": "DWFM",
+      "texte": "Travailler au jour le jour ,éviter d'accumuler des cours ,projets ,exposés",
+      "profil": "regulier_progressif",
+      "sentiment": "neutre"
+    },
+    {
+      "id_original": "AJ_98",
+      "texte": "Adapter son emploi à son rythme pour réduire les éventuelles risques de surmenage.",
+      "profil": "equilibriste_bien_etre",
+      "sentiment": "neutre"
+    },
+    {
+      "id_original": "7_a",
+      "texte": "Garder toujours l'équilibre personnel en faisant du sport et se divertir de temps en temps, ainsi que discuter avec les autres",
+      "profil": "equilibriste_bien_etre",
+      "sentiment": "neutre"
+    },
+    {
+      "id_original": "Ghost",
+      "texte": "De bien répartir son temps de travail, de le respecter sérieusement et de toujours trouver un peu de temps pour s'amuser.",
+      "profil": "equilibriste_bien_etre",
+      "sentiment": "positif"
+    },
+    {
+      "id_original": "18093",
+      "texte": "Travailler minimum 6heures par jours en mettant l’accent principalement sur les anciens sujets",
+      "profil": "pragmatique_fax",
+      "sentiment": "neutre"
+    },
+    {
+      "id_original": "Q",
+      "texte": "Travailler au fur et à mesure",
+      "profil": "regulier_progressif",
+      "sentiment": "neutre"
+    },
+    {
+      "id_original": "MGM2K",
+      "texte": "Dans le meilleur des cas, un travail tous les jours et un programme stricte incluant des Moments de détente. \nDans le pire des cas, faxer, lire le cours et comprendre les fax",
+      "profil": "pragmatique_fax",
+      "sentiment": "positif"
+    },
+    {
+      "id_original": "16F2638",
+      "texte": "De s'habituer seulement",
+      "profil": "regulier_progressif",
+      "sentiment": "neutre"
+    },
+    {
+      "id_original": "#Nor",
+      "texte": "Connais ton corps, travail à ton rythme, évite les distractions inutiles et toujours bien dormir",
+      "profil": "equilibriste_bien_etre",
+      "sentiment": "positif"
+    },
+    {
+      "id_original": "111",
+      "texte": "Travailler régulièrement",
+      "profil": "regulier_progressif",
+      "sentiment": "neutre"
+    },
+    {
+      "id_original": "Comment nous on choisit un identifiant ? Cest seriueux ca ?",
+      "texte": "Se fixer des objectifs realistes et se concentrer sur lui. Éviter de regarder les autres",
+      "profil": "autodetermination",
+      "sentiment": "neutre"
+    },
+    {
+      "id_original": "7_b",
+      "texte": "Ne pas laisser dormir ses cours.",
+      "profil": "equilibriste_bien_etre",
+      "sentiment": "négatif"
+    },
+    {
+      "id_original": "A12B34",
+      "texte": "Bien s'organiser , bien gérer le temps\nÉquilibrer entre travail et repos car un cerveau reposé peut mieux restituer les connaissances",
+      "profil": "equilibriste_bien_etre",
+      "sentiment": "positif"
+    },
+    {
+      "id_original": "BZ11",
+      "texte": "Comprendre le cours et faxer",
+      "profil": "pragmatique_fax",
+      "sentiment": "positif"
+    },
+    {
+      "id_original": "Identifiant personnel",
+      "texte": "Travailler chaque jour pour ne pas accumuler des charges",
+      "profil": "regulier_progressif",
+      "sentiment": "négatif"
+    },
+    {
+      "id_original": "Ax",
+      "texte": "Il faudrait essayer d’organiser dès le premier jour ses heures d’apprentissage de loisirs et privilégier la révision au jour le jour",
+      "profil": "regulier_progressif",
+      "sentiment": "neutre"
+    },
+    {
+      "id_original": "271997",
+      "texte": "Ne pas cumuler les tâches",
+      "profil": "regulier_progressif",
+      "sentiment": "négatif"
+    },
+    {
+      "id_original": "M001_b",
+      "texte": "Bien gérer son Temps même à l'aide de l'IA",
+      "profil": "regulier_progressif",
+      "sentiment": "positif"
+    },
+    {
+      "id_original": "A",
+      "texte": "Ne pas accumuler les cours et travailler tous les jours",
+      "profil": "regulier_progressif",
+      "sentiment": "négatif"
+    }
+  ],
+  "vision_excellence": [
+    {
+      "id_original": "AJS",
+      "texte": "L'adaptabilité sinon avec l'IA qui évolue à grandes vitesses les termes bons et moyens sont révolus [RIRE][RIRE][RIRE]",
+      "themes": "adaptabilite_ia"
+    },
+    {
+      "id_original": "12345",
+      "texte": "La compréhension du sujet.\nUn data scientist classique va faire des graphiques, des statistiques pour faire sans réelle pertinence alors qu’un excellent data scientist va mettre l’accent non seulement sur la beauté et la clarté des rendus mais aussi sur la pertinence et la cohérence de ces derniers",
+      "themes": "analyse_interpretation, communication_vulgarisation, vision_probleme"
+    },
+    {
+      "id_original": "ISSEAISE2027",
+      "texte": "Un statisticien ne se limite pas à entrainer un modèle. Il comprends ses données et se rassure qu'il a la bonne donnée avant de lancer un modèle. Il a assez de connaissance pour reconnaitre la bonne donnée. Il a très souvent des conclusion très pertinente.",
+      "themes": "comprehension_donnees, analyse_interpretation, rigueur, vision_probleme"
+    },
+    {
+      "id_original": "DS475",
+      "texte": "Sa capacité à déceler, construire ou élaborer une problématique nouvelle dans un domaine nouveau pour lui et la rigueur qu'il met dans le traitement des données collectées.",
+      "themes": "comprehension_donnees, intuition_imagination, rigueur"
+    },
+    {
+      "id_original": "[ABEILLE]",
+      "texte": "C'est l'intuition et l'imagination.",
+      "themes": "intuition_imagination"
+    },
+    {
+      "id_original": "Sabine",
+      "texte": "Le Statisticien est généraliste",
+      "themes": "non_classifie"
+    },
+    {
+      "id_original": "24082",
+      "texte": "L'excellent au delà de connaître juste les codes maîtrise les interprétation et peux formuler des bons conseils",
+      "themes": "comprehension_donnees, analyse_interpretation"
+    },
+    {
+      "id_original": "Najb",
+      "texte": "Faculté d'analyse",
+      "themes": "analyse_interpretation"
+    },
+    {
+      "id_original": "2026",
+      "texte": "La distinction se voit par la capacité de réfléchir pour aboutir aux résultats percutant",
+      "themes": "non_classifie"
+    },
+    {
+      "id_original": "Monster Kaido",
+      "texte": "La capacité de pouvoir tirer des informations pertinentes des données",
+      "themes": "comprehension_donnees, vision_probleme"
+    },
+    {
+      "id_original": "MICHEL",
+      "texte": "L'analyse statistique",
+      "themes": "analyse_interpretation"
+    },
+    {
+      "id_original": "23036",
+      "texte": "La formation reçue !",
+      "themes": "non_classifie"
+    },
+    {
+      "id_original": "DWFM",
+      "texte": "La capacité d'une part à savoir identifier pour un problème donné la démarche statistique à adopter (choix des variables d'intérêt ,apurement des données , identification du modèle approprié ) et d'autre part sa capacité à communiquer et à présenter de manière simple ses résultats au grand public",
+      "themes": "comprehension_donnees, adaptabilite_ia, communication_vulgarisation, vision_probleme"
+    },
+    {
+      "id_original": "AJ_98",
+      "texte": "La compréhension et l'analyse des données.",
+      "themes": "comprehension_donnees, analyse_interpretation"
+    },
+    {
+      "id_original": "7_a",
+      "texte": "La culture de l'excellence et l'integration des nouvelles technologies dans leurs professions pour booster la productivité et être en phase avec l'évolution technologique tels que L'I.A, R, Python, Docker, Git, Julia, Apache Spark, Mongodb, etc, au lieu des technologies archaïques tels que SPSS, CSPro, etc",
+      "themes": "adaptabilite_ia"
+    },
+    {
+      "id_original": "Ghost",
+      "texte": "Une question à laquelle je ne préfère pas répondre à mon niveau.",
+      "themes": "non_classifie"
+    },
+    {
+      "id_original": "18093",
+      "texte": "La distinction principale est donnée par la volonté de tout un chacun",
+      "themes": "non_classifie"
+    },
+    {
+      "id_original": "MGM2K",
+      "texte": "La capacité à comprendre ses données, c'est le plus important",
+      "themes": "comprehension_donnees"
+    },
+    {
+      "id_original": "16F2638",
+      "texte": "Les données qu'ils fournissent à la machine",
+      "themes": "comprehension_donnees"
+    },
+    {
+      "id_original": "#Nor",
+      "texte": "Capacité à extraire des informations pertinentes dans une base de données extrêmement volumineux",
+      "themes": "comprehension_donnees, vision_probleme"
+    },
+    {
+      "id_original": "111",
+      "texte": "Les projets réguliers",
+      "themes": "non_classifie"
+    },
+    {
+      "id_original": "Comment nous on choisit un identifiant ? Cest seriueux ca ?",
+      "texte": "Je n'ai aucune idée",
+      "themes": "non_classifie"
+    },
+    {
+      "id_original": "7_b",
+      "texte": "La rigueur dans le travail.",
+      "themes": "rigueur"
+    },
+    {
+      "id_original": "A12B34",
+      "texte": "Avec l'émergence de l'IA, je crois que la distinction sera au niveau de la capacité à intégrer l'IA dans la resolution des problèmes",
+      "themes": "adaptabilite_ia"
+    },
+    {
+      "id_original": "Identifiant personnel",
+      "texte": "Un excellent statisticien n'a pas peur de la difficulté et trouve toujours des moyens pour s'en sortir dans les problèmes qui lui sont soumis.",
+      "themes": "non_classifie"
+    },
+    {
+      "id_original": "Ax",
+      "texte": "Ce qui distingue les deux qu’un excellent data scientist maîtrise la théorie et est capable de comprendre et interpréter très bien les données et les résultats",
+      "themes": "comprehension_donnees, analyse_interpretation"
+    },
+    {
+      "id_original": "271997",
+      "texte": "L'analyse et la capacité à se faire comprendre par n'importe qui",
+      "themes": "analyse_interpretation, communication_vulgarisation"
+    },
+    {
+      "id_original": "M001_b",
+      "texte": "Le statisticien a plus de connaissances économiques",
+      "themes": "non_classifie"
+    },
+    {
+      "id_original": "A",
+      "texte": "La compétition pointu dans l'utilisation de certains modèles",
+      "themes": "non_classifie"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+graph TD
+    subgraph Landing["Page d accueil /"]
+        Hero["Hero - L Algorithme te connait<br/>KPIs: 36 repondants, 93%, 15 questions"]
+        Campus["Photo campus ISSEA"]
+        Pages["7 facettes de la promo - liens"]
+        Club["Club DataTech ISSEA - missions et membres"]
+        Footer["Footer - mentions legales"]
+        Hero --> Campus --> Pages --> Club --> Footer
+    end
+
+    subgraph Dashboard["Dashboard analytique - DashboardLayout"]
+        Sidebar["Sidebar - navigation + theme toggle"]
+
+        subgraph P0["P0 Portrait /portrait"]
+            P0A["4 KPIs animes"]
+            P0B["Radar OCEAN agrege"]
+            P0C["Heatmap 36 personnalites"]
+            P0D["Graphiques: profils, engagement, timeline"]
+            P0E["Explication Big Five"]
+        end
+
+        subgraph P1["P1 Questions /questions"]
+            P1A["Selecteur de question"]
+            P1B["Nuage de mots"]
+            P1C["Distribution qualite et sentiment"]
+            P1D["Metriques: validite, longueur, sarcasme"]
+            P1E["Verbatims par categorie"]
+            P1F["NarrativeBox - synthese auto"]
+        end
+
+        subgraph P2["P2 Themes /themes"]
+            P2A["Selecteur de bloc thematique"]
+            P2B["Bulles topics - taille proportionnelle"]
+            P2C["Fiches topics avec mots-cles"]
+            P2D["Reseau semantique - co-occurrences"]
+            P2E["Analyses detaillees par bloc"]
+            P2F["Explication confiance BART"]
+        end
+
+        subgraph P3["P3 Profils /profiles"]
+            P3A["Filtres: recherche + profil groupe"]
+            P3B["Grille 36 cartes avec mini barres OCEAN"]
+            P3C["Tiroir detail: radar, scores, verbatims"]
+        end
+
+        subgraph P4["P4 Croisements /crossings"]
+            P4A["5 onglets de croisement"]
+            P4B["Scatter plots avec couleurs par profil"]
+            P4C["Tableaux de contingence"]
+            P4D["Matrice de correlation Spearman"]
+        end
+
+        subgraph P5["P5 Verbatims /verbatims"]
+            P5A["Citations marquantes"]
+            P5B["Sarcasme annote avec interpretation"]
+            P5C["Doleances ecole"]
+            P5D["Conseils aux filleuls"]
+            P5E["Vision de l excellence"]
+        end
+
+        subgraph P6["P6 ADN /dna"]
+            P6A["Projets DataTech proposes"]
+            P6B["Technologies citees"]
+            P6C["Radar competences promo"]
+            P6D["Vision vs marche - LinkedIn et Kaggle"]
+            P6E["Points forts et angles morts"]
+        end
+    end
+
+    subgraph Data["Couche donnees"]
+        Hook["useDashboardData - hook central"]
+        CSV["ocean_bigfive.csv"]
+        JSON["12 fichiers JSON"]
+        Hook --> CSV
+        Hook --> JSON
+    end
+
+    subgraph Components["Composants partages"]
+        KPI["KPICard - compteur anime"]
+        Radar["OceanRadar - graphique radar"]
+        Narr["NarrativeBox - machine a ecrire"]
+        Verb["VerbatimCard - citation stylisee"]
+        Badge["OceanSourceBadge"]
+        Toggle["ThemeToggle - clair et sombre"]
+        Chart["useChartTheme - couleurs adaptatives"]
+    end
+
+    Landing -->|Explorer le dashboard| Dashboard
+    Dashboard --> Data
+    Components --> Dashboard

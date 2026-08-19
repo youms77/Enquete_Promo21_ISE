@@ -1,0 +1,1648 @@
+{
+  "c1_travail_vs_groupe": {
+    "titre": "Préférence de travail × Profil comportemental en groupe",
+    "hypothese": "Les étudiants préférant travailler seuls adoptent-ils un profil d'évitant ou d'indépendant dans les situations de groupe ?",
+    "type_viz": "sankey",
+    "sankey": {
+      "nodes": [
+        {
+          "name": "les_deux",
+          "groupe": "travail"
+        },
+        {
+          "name": "seul",
+          "groupe": "travail"
+        },
+        {
+          "name": "equipe",
+          "groupe": "travail"
+        },
+        {
+          "name": "contextuel",
+          "groupe": "travail"
+        },
+        {
+          "name": "mediateur",
+          "groupe": "profil"
+        },
+        {
+          "name": "leader",
+          "groupe": "profil"
+        },
+        {
+          "name": "evitant",
+          "groupe": "profil"
+        },
+        {
+          "name": "analyste",
+          "groupe": "profil"
+        }
+      ],
+      "links": [
+        {
+          "source": 3,
+          "target": 5,
+          "value": 3,
+          "ids": [
+            "ID_004",
+            "ID_021",
+            "ID_024"
+          ]
+        },
+        {
+          "source": 3,
+          "target": 4,
+          "value": 1,
+          "ids": [
+            "ID_018"
+          ]
+        },
+        {
+          "source": 2,
+          "target": 7,
+          "value": 1,
+          "ids": [
+            "ID_011"
+          ]
+        },
+        {
+          "source": 2,
+          "target": 6,
+          "value": 3,
+          "ids": [
+            "ID_003",
+            "ID_006",
+            "ID_032"
+          ]
+        },
+        {
+          "source": 2,
+          "target": 5,
+          "value": 2,
+          "ids": [
+            "ID_014",
+            "ID_027"
+          ]
+        },
+        {
+          "source": 2,
+          "target": 4,
+          "value": 3,
+          "ids": [
+            "ID_009",
+            "ID_012",
+            "ID_036"
+          ]
+        },
+        {
+          "source": 0,
+          "target": 7,
+          "value": 2,
+          "ids": [
+            "ID_023",
+            "ID_035"
+          ]
+        },
+        {
+          "source": 0,
+          "target": 6,
+          "value": 1,
+          "ids": [
+            "ID_017"
+          ]
+        },
+        {
+          "source": 0,
+          "target": 5,
+          "value": 1,
+          "ids": [
+            "ID_026"
+          ]
+        },
+        {
+          "source": 0,
+          "target": 4,
+          "value": 6,
+          "ids": [
+            "ID_001",
+            "ID_005",
+            "ID_016",
+            "ID_022",
+            "ID_025",
+            "ID_030"
+          ]
+        },
+        {
+          "source": 1,
+          "target": 7,
+          "value": 1,
+          "ids": [
+            "ID_033"
+          ]
+        },
+        {
+          "source": 1,
+          "target": 6,
+          "value": 3,
+          "ids": [
+            "ID_010",
+            "ID_015",
+            "ID_019"
+          ]
+        },
+        {
+          "source": 1,
+          "target": 5,
+          "value": 4,
+          "ids": [
+            "ID_002",
+            "ID_008",
+            "ID_028",
+            "ID_034"
+          ]
+        },
+        {
+          "source": 1,
+          "target": 4,
+          "value": 5,
+          "ids": [
+            "ID_007",
+            "ID_013",
+            "ID_020",
+            "ID_029",
+            "ID_031"
+          ]
+        }
+      ]
+    },
+    "contingence": [
+      {
+        "S2Q02_categorie": "contextuel",
+        "profil_groupe_dominant": "leader",
+        "count": 3
+      },
+      {
+        "S2Q02_categorie": "contextuel",
+        "profil_groupe_dominant": "mediateur",
+        "count": 1
+      },
+      {
+        "S2Q02_categorie": "equipe",
+        "profil_groupe_dominant": "analyste",
+        "count": 1
+      },
+      {
+        "S2Q02_categorie": "equipe",
+        "profil_groupe_dominant": "evitant",
+        "count": 3
+      },
+      {
+        "S2Q02_categorie": "equipe",
+        "profil_groupe_dominant": "leader",
+        "count": 2
+      },
+      {
+        "S2Q02_categorie": "equipe",
+        "profil_groupe_dominant": "mediateur",
+        "count": 3
+      },
+      {
+        "S2Q02_categorie": "les_deux",
+        "profil_groupe_dominant": "analyste",
+        "count": 2
+      },
+      {
+        "S2Q02_categorie": "les_deux",
+        "profil_groupe_dominant": "evitant",
+        "count": 1
+      },
+      {
+        "S2Q02_categorie": "les_deux",
+        "profil_groupe_dominant": "leader",
+        "count": 1
+      },
+      {
+        "S2Q02_categorie": "les_deux",
+        "profil_groupe_dominant": "mediateur",
+        "count": 6
+      },
+      {
+        "S2Q02_categorie": "seul",
+        "profil_groupe_dominant": "analyste",
+        "count": 1
+      },
+      {
+        "S2Q02_categorie": "seul",
+        "profil_groupe_dominant": "evitant",
+        "count": 3
+      },
+      {
+        "S2Q02_categorie": "seul",
+        "profil_groupe_dominant": "leader",
+        "count": 4
+      },
+      {
+        "S2Q02_categorie": "seul",
+        "profil_groupe_dominant": "mediateur",
+        "count": 5
+      }
+    ],
+    "scores_moyens_par_preference": [
+      {
+        "S2Q02_categorie": "contextuel",
+        "profil_groupe_mediateur": 0.25,
+        "profil_groupe_analyste": 0,
+        "profil_groupe_leader": 1,
+        "profil_groupe_evitant": 0,
+        "profil_groupe_confrontatif": 0
+      },
+      {
+        "S2Q02_categorie": "equipe",
+        "profil_groupe_mediateur": 0.222,
+        "profil_groupe_analyste": 0.111,
+        "profil_groupe_leader": 0.333,
+        "profil_groupe_evitant": 0.556,
+        "profil_groupe_confrontatif": 0.222
+      },
+      {
+        "S2Q02_categorie": "les_deux",
+        "profil_groupe_mediateur": 0.5,
+        "profil_groupe_analyste": 0.2,
+        "profil_groupe_leader": 0.4,
+        "profil_groupe_evitant": 0.2,
+        "profil_groupe_confrontatif": 0.1
+      },
+      {
+        "S2Q02_categorie": "seul",
+        "profil_groupe_mediateur": 0.385,
+        "profil_groupe_analyste": 0.154,
+        "profil_groupe_leader": 0.846,
+        "profil_groupe_evitant": 1,
+        "profil_groupe_confrontatif": 0
+      }
+    ]
+  },
+  "c2_extraversion_vs_leader": {
+    "titre": "Score Extraversion (OCEAN) × Profil Leader en groupe",
+    "hypothese": "Les étudiants à fort score d'Extraversion prennent-ils davantage l'initiative en groupe ?",
+    "type_viz": "scatter_boxplot",
+    "scatter": [
+      {
+        "id_technique": "ID_001",
+        "id_original": "AJS",
+        "ocean_E": 0.5,
+        "ocean_confiance": 1,
+        "profil_groupe_dominant": "mediateur",
+        "profil_groupe_leader": 1,
+        "S3Q02_texte_brut": "Je commence le travail je menace de dénoncer pour les stimuler."
+      },
+      {
+        "id_technique": "ID_002",
+        "id_original": "Ab050804",
+        "ocean_E": 0.6,
+        "ocean_confiance": 0.95,
+        "profil_groupe_dominant": "leader",
+        "profil_groupe_leader": 1,
+        "S3Q02_texte_brut": "Tu essaies de prendre les initiatives essayant toutefois d'avoir l'avis des autres"
+      },
+      {
+        "id_technique": "ID_003",
+        "id_original": "12345",
+        "ocean_E": 1,
+        "ocean_confiance": 1,
+        "profil_groupe_dominant": "evitant",
+        "profil_groupe_leader": 0,
+        "S3Q02_texte_brut": "J’amène cette personne à parler"
+      },
+      {
+        "id_technique": "ID_004",
+        "id_original": "ISSEAISE2027",
+        "ocean_E": 0.6,
+        "ocean_confiance": 1,
+        "profil_groupe_dominant": "leader",
+        "profil_groupe_leader": 1,
+        "S3Q02_texte_brut": "Je fais tout et je lui donne un travail minimum. Que je peut encore revoir si j'ai le temps"
+      },
+      {
+        "id_technique": "ID_005",
+        "id_original": "Yely",
+        "ocean_E": 1,
+        "ocean_confiance": 0.7,
+        "profil_groupe_dominant": "mediateur",
+        "profil_groupe_leader": 1,
+        "S3Q02_texte_brut": "Je prends par habitant l'initiative"
+      },
+      {
+        "id_technique": "ID_006",
+        "id_original": "DS475",
+        "ocean_E": 1,
+        "ocean_confiance": 1,
+        "profil_groupe_dominant": "evitant",
+        "profil_groupe_leader": 0,
+        "S3Q02_texte_brut": "Je prends le temps de faire des recherches, je prends de l'avance. Si après avoir bien pris connaissance de la tâche à faire personne n'a toujours rien proposé, je prends les choses en main."
+      },
+      {
+        "id_technique": "ID_007",
+        "id_original": "[ABEILLE]",
+        "ocean_E": 0.5,
+        "ocean_confiance": 1,
+        "profil_groupe_dominant": "mediateur",
+        "profil_groupe_leader": 1,
+        "S3Q02_texte_brut": "Je prends l'initiative"
+      },
+      {
+        "id_technique": "ID_008",
+        "id_original": "Sabine",
+        "ocean_E": 0.6,
+        "ocean_confiance": 1,
+        "profil_groupe_dominant": "leader",
+        "profil_groupe_leader": 2,
+        "S3Q02_texte_brut": "Je prends l'initiative"
+      },
+      {
+        "id_technique": "ID_009",
+        "id_original": "24082",
+        "ocean_E": 1,
+        "ocean_confiance": 1,
+        "profil_groupe_dominant": "mediateur",
+        "profil_groupe_leader": 0,
+        "S3Q02_texte_brut": "J'essaie du mieux que je peux de décider"
+      },
+      {
+        "id_technique": "ID_010",
+        "id_original": "Najb",
+        "ocean_E": 0,
+        "ocean_confiance": 1,
+        "profil_groupe_dominant": "evitant",
+        "profil_groupe_leader": 0,
+        "S3Q02_texte_brut": "Silence"
+      },
+      {
+        "id_technique": "ID_011",
+        "id_original": "2026",
+        "ocean_E": 1,
+        "ocean_confiance": 1,
+        "profil_groupe_dominant": "analyste",
+        "profil_groupe_leader": 0,
+        "S3Q02_texte_brut": "Je n’ai pas encore rencontré ce cas"
+      },
+      {
+        "id_technique": "ID_012",
+        "id_original": "123",
+        "ocean_E": 1,
+        "ocean_confiance": 0.95,
+        "profil_groupe_dominant": "mediateur",
+        "profil_groupe_leader": 0,
+        "S3Q02_texte_brut": "J'essaye de motiver les participants en leur montrant l'intérêt de participer"
+      },
+      {
+        "id_technique": "ID_013",
+        "id_original": "Monster Kaido",
+        "ocean_E": 0.5,
+        "ocean_confiance": 1,
+        "profil_groupe_dominant": "mediateur",
+        "profil_groupe_leader": 1,
+        "S3Q02_texte_brut": "J'essaie de pousser quelq'un pour prendre l'initiative"
+      },
+      {
+        "id_technique": "ID_014",
+        "id_original": "MICHEL",
+        "ocean_E": 0.6,
+        "ocean_confiance": 1,
+        "profil_groupe_dominant": "leader",
+        "profil_groupe_leader": 1,
+        "S3Q02_texte_brut": "Je fais le travail seul. Je fais ce que je peux"
+      },
+      {
+        "id_technique": "ID_015",
+        "id_original": "M001_a",
+        "ocean_E": 0.333,
+        "ocean_confiance": 1,
+        "profil_groupe_dominant": "evitant",
+        "profil_groupe_leader": 0,
+        "S3Q02_texte_brut": "Je prends les choses en main"
+      },
+      {
+        "id_technique": "ID_016",
+        "id_original": "23036",
+        "ocean_E": 0.5,
+        "ocean_confiance": 1,
+        "profil_groupe_dominant": "mediateur",
+        "profil_groupe_leader": 0,
+        "S3Q02_texte_brut": "Je désigne et j'attribue des tâches"
+      },
+      {
+        "id_technique": "ID_017",
+        "id_original": "Rytgggy",
+        "ocean_E": 0.5,
+        "ocean_confiance": 0.95,
+        "profil_groupe_dominant": "evitant",
+        "profil_groupe_leader": 0,
+        "S3Q02_texte_brut": "J'assure la responsabilité"
+      },
+      {
+        "id_technique": "ID_018",
+        "id_original": "DWFM",
+        "ocean_E": 0.5,
+        "ocean_confiance": 1,
+        "profil_groupe_dominant": "mediateur",
+        "profil_groupe_leader": 0,
+        "S3Q02_texte_brut": "Ça dépend , si ça devient urgent je peux réagir"
+      },
+      {
+        "id_technique": "ID_019",
+        "id_original": "AJ_98",
+        "ocean_E": 0,
+        "ocean_confiance": 1,
+        "profil_groupe_dominant": "evitant",
+        "profil_groupe_leader": 0,
+        "S3Q02_texte_brut": "Je prends les devants pour mieux évoluer."
+      },
+      {
+        "id_technique": "ID_020",
+        "id_original": "7_a",
+        "ocean_E": 0.333,
+        "ocean_confiance": 1,
+        "profil_groupe_dominant": "mediateur",
+        "profil_groupe_leader": 1,
+        "S3Q02_texte_brut": "Je prends l'initiative"
+      },
+      {
+        "id_technique": "ID_021",
+        "id_original": "Ghost",
+        "ocean_E": 0.85,
+        "ocean_confiance": 0.95,
+        "profil_groupe_dominant": "leader",
+        "profil_groupe_leader": 2,
+        "S3Q02_texte_brut": "Su j'y suis obligé je ne fais, je prends l'initiative et j'essaie de motiver les autres"
+      },
+      {
+        "id_technique": "ID_022",
+        "id_original": "18093",
+        "ocean_E": 1,
+        "ocean_confiance": 1,
+        "profil_groupe_dominant": "mediateur",
+        "profil_groupe_leader": 0,
+        "S3Q02_texte_brut": "Prendre les en main"
+      },
+      {
+        "id_technique": "ID_023",
+        "id_original": "Q",
+        "ocean_E": 0.5,
+        "ocean_confiance": 0.95,
+        "profil_groupe_dominant": "analyste",
+        "profil_groupe_leader": 0,
+        "S3Q02_texte_brut": "Je peux lui demander : « tu proposes quoi ? » et je me limite là"
+      },
+      {
+        "id_technique": "ID_024",
+        "id_original": "MGM2K",
+        "ocean_E": 0.767,
+        "ocean_confiance": 1,
+        "profil_groupe_dominant": "leader",
+        "profil_groupe_leader": 1,
+        "S3Q02_texte_brut": "Je prends l'initiative et je force tout le reste à travailler"
+      },
+      {
+        "id_technique": "ID_025",
+        "id_original": "16F2638",
+        "ocean_E": 1,
+        "ocean_confiance": 1,
+        "profil_groupe_dominant": "mediateur",
+        "profil_groupe_leader": 0,
+        "S3Q02_texte_brut": "Je peux décider de motiver les membres en distribuant les taches"
+      },
+      {
+        "id_technique": "ID_026",
+        "id_original": "#Nor",
+        "ocean_E": 0.767,
+        "ocean_confiance": 1,
+        "profil_groupe_dominant": "leader",
+        "profil_groupe_leader": 1,
+        "S3Q02_texte_brut": "Je me sens obligé de prendre l’initiative"
+      },
+      {
+        "id_technique": "ID_027",
+        "id_original": "111",
+        "ocean_E": 1,
+        "ocean_confiance": 1,
+        "profil_groupe_dominant": "leader",
+        "profil_groupe_leader": 1,
+        "S3Q02_texte_brut": "Je prends l’initiative"
+      },
+      {
+        "id_technique": "ID_028",
+        "id_original": "Comment nous on choisit un identifiant ? Cest seriueux ca ?",
+        "ocean_E": 0.1,
+        "ocean_confiance": 1,
+        "profil_groupe_dominant": "leader",
+        "profil_groupe_leader": 1,
+        "S3Q02_texte_brut": "Je les laisse et je travaille ma chose"
+      },
+      {
+        "id_technique": "ID_029",
+        "id_original": "7_b",
+        "ocean_E": 0.5,
+        "ocean_confiance": 1,
+        "profil_groupe_dominant": "mediateur",
+        "profil_groupe_leader": 1,
+        "S3Q02_texte_brut": "Je prends l'initiative."
+      },
+      {
+        "id_technique": "ID_030",
+        "id_original": "A12B34",
+        "ocean_E": 0.75,
+        "ocean_confiance": 1,
+        "profil_groupe_dominant": "mediateur",
+        "profil_groupe_leader": 1,
+        "S3Q02_texte_brut": "Je prends des initiatives et j'essaie autant que possible d'impliquer les autres."
+      },
+      {
+        "id_technique": "ID_031",
+        "id_original": "BZ11",
+        "ocean_E": 0.5,
+        "ocean_confiance": 0.95,
+        "profil_groupe_dominant": "mediateur",
+        "profil_groupe_leader": 1,
+        "S3Q02_texte_brut": "Je prend l'initiative"
+      },
+      {
+        "id_technique": "ID_032",
+        "id_original": "Identifiant personnel",
+        "ocean_E": 1,
+        "ocean_confiance": 0.95,
+        "profil_groupe_dominant": "evitant",
+        "profil_groupe_leader": 0,
+        "S3Q02_texte_brut": "Je cherche à stimuler les uns et les autres"
+      },
+      {
+        "id_technique": "ID_033",
+        "id_original": "Ax",
+        "ocean_E": 0.333,
+        "ocean_confiance": 1,
+        "profil_groupe_dominant": "analyste",
+        "profil_groupe_leader": 1,
+        "S3Q02_texte_brut": "Généralement je fais le projet moi seul et j’essaye de faire participer les autre"
+      },
+      {
+        "id_technique": "ID_034",
+        "id_original": "271997",
+        "ocean_E": 0.6,
+        "ocean_confiance": 1,
+        "profil_groupe_dominant": "leader",
+        "profil_groupe_leader": 1,
+        "S3Q02_texte_brut": "Je prends l'initiative et je partage les tâches"
+      },
+      {
+        "id_technique": "ID_035",
+        "id_original": "M001_b",
+        "ocean_E": 0.5,
+        "ocean_confiance": 1,
+        "profil_groupe_dominant": "analyste",
+        "profil_groupe_leader": 0,
+        "S3Q02_texte_brut": "Je Commence seule"
+      },
+      {
+        "id_technique": "ID_036",
+        "id_original": "A",
+        "ocean_E": 0.5,
+        "ocean_confiance": 1,
+        "profil_groupe_dominant": "mediateur",
+        "profil_groupe_leader": 1,
+        "S3Q02_texte_brut": "Je fais le travail toute seule car chacun est maître de son destin"
+      }
+    ],
+    "boxplot_par_profil": [
+      {
+        "profil": "analyste",
+        "mean": 0.583,
+        "std": 0.289,
+        "n": 4,
+        "min": 0.333,
+        "max": 1
+      },
+      {
+        "profil": "evitant",
+        "mean": 0.548,
+        "std": 0.459,
+        "n": 7,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "profil": "leader",
+        "mean": 0.648,
+        "std": 0.237,
+        "n": 10,
+        "min": 0.1,
+        "max": 1
+      },
+      {
+        "profil": "mediateur",
+        "mean": 0.672,
+        "std": 0.253,
+        "n": 15,
+        "min": 0.333,
+        "max": 1
+      }
+    ],
+    "correlation": {
+      "methode": "Spearman",
+      "rho": -0.0948,
+      "pvalue": 0.5825,
+      "significatif": false,
+      "n": 36
+    }
+  },
+  "c3_frustration_vs_nevrosisme": {
+    "titre": "Frustration institutionnelle × Score Névrosisme (OCEAN)",
+    "hypothese": "Les étudiants les plus frustrés par les conditions de l'école ont-ils un score de Névrosisme plus élevé ?",
+    "type_viz": "scatter_quadrants",
+    "scatter": [
+      {
+        "id_technique": "ID_001",
+        "id_original": "AJS",
+        "frustration_score": 2,
+        "ocean_N": 0,
+        "quadrant": "frustré_stable",
+        "rapport_autorite": "autonome",
+        "S4Q03_texte_brut": "Finir de construire l'ISSEA avec de vraies sales de classe de vrais toilettes et augmenter le nombre de Bus arrêter avec le faux prouving de l'école pourtant il n'y a rien contrairement à Abidjan qui pige partout"
+      },
+      {
+        "id_technique": "ID_002",
+        "id_original": "Ab050804",
+        "frustration_score": 1,
+        "ocean_N": 0.5,
+        "quadrant": "calme_stable",
+        "rapport_autorite": "autonome",
+        "S4Q03_texte_brut": "Terminer la construction des bâtiments en cours"
+      },
+      {
+        "id_technique": "ID_003",
+        "id_original": "12345",
+        "frustration_score": 1,
+        "ocean_N": 1,
+        "quadrant": "calme_névrotique",
+        "rapport_autorite": "autonome",
+        "S4Q03_texte_brut": "J’annulerai les cours de dimanche"
+      },
+      {
+        "id_technique": "ID_004",
+        "id_original": "ISSEAISE2027",
+        "frustration_score": 1,
+        "ocean_N": 0.5,
+        "quadrant": "calme_stable",
+        "rapport_autorite": "autonome",
+        "S4Q03_texte_brut": "Le batiment de l'école c'est trop désagréable et changer d'emplacement ou acheter une autre partie en integrant un terrain de sport. Un environnement aussi ou meilleur que Abidjan."
+      },
+      {
+        "id_technique": "ID_005",
+        "id_original": "Yely",
+        "frustration_score": 0,
+        "ocean_N": 0.5,
+        "quadrant": "calme_stable",
+        "rapport_autorite": "autoritaire",
+        "S4Q03_texte_brut": null
+      },
+      {
+        "id_technique": "ID_006",
+        "id_original": "DS475",
+        "frustration_score": 2,
+        "ocean_N": 0.6,
+        "quadrant": "frustré_névrotique",
+        "rapport_autorite": "autonome",
+        "S4Q03_texte_brut": "Je commencerais par améliorer les infrastructures (bâtiments, bus, terrain de sport, etc) et à arranger le côté réseaux sociaux afin d'améliorer la visibilité de l'école au niveau national et international."
+      },
+      {
+        "id_technique": "ID_007",
+        "id_original": "[ABEILLE]",
+        "frustration_score": 2,
+        "ocean_N": 0,
+        "quadrant": "frustré_stable",
+        "rapport_autorite": "autonome",
+        "S4Q03_texte_brut": "Le confort des bancs et des tables. C'est juste inacceptable !"
+      },
+      {
+        "id_technique": "ID_008",
+        "id_original": "Sabine",
+        "frustration_score": 1,
+        "ocean_N": 0.5,
+        "quadrant": "calme_stable",
+        "rapport_autorite": "autonome",
+        "S4Q03_texte_brut": "L'arrangement des salles"
+      },
+      {
+        "id_technique": "ID_009",
+        "id_original": "24082",
+        "frustration_score": 2,
+        "ocean_N": 0.5,
+        "quadrant": "frustré_stable",
+        "rapport_autorite": "pragmatique",
+        "S4Q03_texte_brut": "La flexibilité trop de pression unitile, \nEssayez de copier ce que fais l'ENSEA d'Abidjan en terme d'ouverture pour les etudiant et d'activités extra académique"
+      },
+      {
+        "id_technique": "ID_010",
+        "id_original": "Najb",
+        "frustration_score": 1,
+        "ocean_N": 0.6,
+        "quadrant": "calme_névrotique",
+        "rapport_autorite": "autoritaire",
+        "S4Q03_texte_brut": "Aménagement du restaurant"
+      },
+      {
+        "id_technique": "ID_011",
+        "id_original": "2026",
+        "frustration_score": 0,
+        "ocean_N": 0.5,
+        "quadrant": "calme_stable",
+        "rapport_autorite": "autonome",
+        "S4Q03_texte_brut": "Si j’ai le pouvoir j’installerai un wifi et je chercherai des accords avec les entreprises pour faciliter le stage des étudiants"
+      },
+      {
+        "id_technique": "ID_012",
+        "id_original": "123",
+        "frustration_score": 0,
+        "ocean_N": 1,
+        "quadrant": "calme_névrotique",
+        "rapport_autorite": "autonome",
+        "S4Q03_texte_brut": "Aucune"
+      },
+      {
+        "id_technique": "ID_013",
+        "id_original": "Monster Kaido",
+        "frustration_score": 1,
+        "ocean_N": 0,
+        "quadrant": "calme_stable",
+        "rapport_autorite": "pragmatique",
+        "S4Q03_texte_brut": "Mettre a disponibilités les infrastructures pour le confort et la bonne disposition des élèves (disponibilité de craie, bonne qualité de projecteurs, mise en place de WiFi et d'un réfectoire)"
+      },
+      {
+        "id_technique": "ID_014",
+        "id_original": "MICHEL",
+        "frustration_score": 0,
+        "ocean_N": 0.5,
+        "quadrant": "calme_stable",
+        "rapport_autorite": "autoritaire",
+        "S4Q03_texte_brut": "De bon vidéos projecteur"
+      },
+      {
+        "id_technique": "ID_015",
+        "id_original": "M001_a",
+        "frustration_score": 1,
+        "ocean_N": 0.6,
+        "quadrant": "calme_névrotique",
+        "rapport_autorite": "autonome",
+        "S4Q03_texte_brut": "Mettre le Wi-Fi pour les étudiants"
+      },
+      {
+        "id_technique": "ID_016",
+        "id_original": "23036",
+        "frustration_score": 0,
+        "ocean_N": 0.5,
+        "quadrant": "calme_stable",
+        "rapport_autorite": "autonome",
+        "S4Q03_texte_brut": "Revoir la formation des apprenants et l'adaptater au concept actuel"
+      },
+      {
+        "id_technique": "ID_017",
+        "id_original": "Rytgggy",
+        "frustration_score": 0,
+        "ocean_N": 0.1,
+        "quadrant": "calme_stable",
+        "rapport_autorite": "pragmatique",
+        "S4Q03_texte_brut": "Ok"
+      },
+      {
+        "id_technique": "ID_018",
+        "id_original": "DWFM",
+        "frustration_score": 1,
+        "ocean_N": 0.5,
+        "quadrant": "calme_stable",
+        "rapport_autorite": "pragmatique",
+        "S4Q03_texte_brut": "Développer des partenariats avec d'autres institutions (organismes internationaux , entreprises , Start Ups) pour faciliter l'insertion professionnelle des étudiants après leur formation ,l'obtention des stages académiques et l'élaboration de projets professionnels"
+      },
+      {
+        "id_technique": "ID_019",
+        "id_original": "AJ_98",
+        "frustration_score": 0,
+        "ocean_N": 0.6,
+        "quadrant": "calme_névrotique",
+        "rapport_autorite": "autoritaire",
+        "S4Q03_texte_brut": "Disposer le réseau internet aux étudiants à l'intérieur du campus."
+      },
+      {
+        "id_technique": "ID_020",
+        "id_original": "7_a",
+        "frustration_score": 2,
+        "ocean_N": 0.5,
+        "quadrant": "frustré_stable",
+        "rapport_autorite": "autonome",
+        "S4Q03_texte_brut": "Ne pas faire de cours durant samedi après-midi et les dimanches"
+      },
+      {
+        "id_technique": "ID_021",
+        "id_original": "Ghost",
+        "frustration_score": 0,
+        "ocean_N": 0.5,
+        "quadrant": "calme_stable",
+        "rapport_autorite": "autoritaire",
+        "S4Q03_texte_brut": "Terminer les travaux de construction, peut-être."
+      },
+      {
+        "id_technique": "ID_022",
+        "id_original": "18093",
+        "frustration_score": 0,
+        "ocean_N": 0.5,
+        "quadrant": "calme_stable",
+        "rapport_autorite": "autonome",
+        "S4Q03_texte_brut": "Changer le Système d’évaluation des enseignants, privilégier les TDs ainsi que les cours lors de la proposition d’un examen"
+      },
+      {
+        "id_technique": "ID_023",
+        "id_original": "Q",
+        "frustration_score": 1,
+        "ocean_N": 0.5,
+        "quadrant": "calme_stable",
+        "rapport_autorite": "autonome",
+        "S4Q03_texte_brut": "La façade \nLes bancs dans les casses comme ise math c’est nul \nTerminer les constructions ça fait une éternité"
+      },
+      {
+        "id_technique": "ID_024",
+        "id_original": "MGM2K",
+        "frustration_score": 2,
+        "ocean_N": 0.5,
+        "quadrant": "frustré_stable",
+        "rapport_autorite": "autonome",
+        "S4Q03_texte_brut": "Je trouve que les étudiants ne sont pas confortables... Donc faut changer la structure des tables bancs"
+      },
+      {
+        "id_technique": "ID_025",
+        "id_original": "16F2638",
+        "frustration_score": 2,
+        "ocean_N": 0.5,
+        "quadrant": "frustré_stable",
+        "rapport_autorite": "autoritaire",
+        "S4Q03_texte_brut": "Le volume de travail , c'est trop"
+      },
+      {
+        "id_technique": "ID_026",
+        "id_original": "#Nor",
+        "frustration_score": 0,
+        "ocean_N": 0,
+        "quadrant": "calme_stable",
+        "rapport_autorite": "autonome",
+        "S4Q03_texte_brut": "Acheter les vidéos projecteur"
+      },
+      {
+        "id_technique": "ID_027",
+        "id_original": "111",
+        "frustration_score": 2,
+        "ocean_N": 0,
+        "quadrant": "frustré_stable",
+        "rapport_autorite": "autonome",
+        "S4Q03_texte_brut": "J’arrangerai l’amplacement des bancs de l’amphi"
+      },
+      {
+        "id_technique": "ID_028",
+        "id_original": "Comment nous on choisit un identifiant ? Cest seriueux ca ?",
+        "frustration_score": 0,
+        "ocean_N": 0.5,
+        "quadrant": "calme_stable",
+        "rapport_autorite": "autoritaire",
+        "S4Q03_texte_brut": "Recinstruire l'école entierement"
+      },
+      {
+        "id_technique": "ID_029",
+        "id_original": "7_b",
+        "frustration_score": 1,
+        "ocean_N": 0.5,
+        "quadrant": "calme_stable",
+        "rapport_autorite": "autoritaire",
+        "S4Q03_texte_brut": "Je mettra sur place un lieu où on peut apprendre n'importe quand et à n'importe quel moment, avec wifi et des livres. Une sorte de bibliothèque..."
+      },
+      {
+        "id_technique": "ID_030",
+        "id_original": "A12B34",
+        "frustration_score": 2,
+        "ocean_N": 0.5,
+        "quadrant": "frustré_stable",
+        "rapport_autorite": "autonome",
+        "S4Q03_texte_brut": "En priorité, j'allègerais un peu les programmes. J'ai l'impression qu'on touche à beaucoup de choses sans vraiment approfondir certaines que je trouve pourtant importantes"
+      },
+      {
+        "id_technique": "ID_031",
+        "id_original": "BZ11",
+        "frustration_score": 2,
+        "ocean_N": 0,
+        "quadrant": "frustré_stable",
+        "rapport_autorite": "autonome",
+        "S4Q03_texte_brut": "L'équipement des classes avec des tables et chaises confortables"
+      },
+      {
+        "id_technique": "ID_032",
+        "id_original": "Identifiant personnel",
+        "frustration_score": 1,
+        "ocean_N": 0.1,
+        "quadrant": "calme_stable",
+        "rapport_autorite": "autonome",
+        "S4Q03_texte_brut": "Organiser regulièrement des conférences pour mettre les étudiant dans un bain constant de la statistique et de l'économie."
+      },
+      {
+        "id_technique": "ID_033",
+        "id_original": "Ax",
+        "frustration_score": 0,
+        "ocean_N": 0.5,
+        "quadrant": "calme_stable",
+        "rapport_autorite": "autoritaire",
+        "S4Q03_texte_brut": "Je proposerai l’installation du Wi-Fi"
+      },
+      {
+        "id_technique": "ID_034",
+        "id_original": "271997",
+        "frustration_score": 1,
+        "ocean_N": 0.5,
+        "quadrant": "calme_stable",
+        "rapport_autorite": "autonome",
+        "S4Q03_texte_brut": "Les toilettes"
+      },
+      {
+        "id_technique": "ID_035",
+        "id_original": "M001_b",
+        "frustration_score": 2,
+        "ocean_N": 0.5,
+        "quadrant": "frustré_stable",
+        "rapport_autorite": "autonome",
+        "S4Q03_texte_brut": "Alléger le programme annnuel"
+      },
+      {
+        "id_technique": "ID_036",
+        "id_original": "A",
+        "frustration_score": 3,
+        "ocean_N": 0.1,
+        "quadrant": "frustré_stable",
+        "rapport_autorite": "autoritaire",
+        "S4Q03_texte_brut": "Mettre les rideaux dans l'amphi et assurer d'avoir de l'eau potable"
+      }
+    ],
+    "quadrant_distribution": {
+      "calme_stable": 19,
+      "frustré_stable": 11,
+      "calme_névrotique": 5,
+      "frustré_névrotique": 1
+    },
+    "medians": {
+      "frustration": 1,
+      "nevrosisme": 0.5
+    },
+    "correlation": {
+      "methode": "Spearman",
+      "rho": -0.2495,
+      "pvalue": 0.1422,
+      "significatif": false,
+      "n": 36
+    }
+  },
+  "c4_methode_vs_conscienciosite": {
+    "titre": "Méthode de travail déclarée × Score Conscienciosité (OCEAN)",
+    "hypothese": "Les étudiants \"réguliers_progressifs\" ont-ils un score de Conscienciosité plus élevé que les \"pragmatiques_fax\" ?",
+    "type_viz": "boxplot",
+    "boxplot_par_methode": [
+      {
+        "methode": "autodetermination",
+        "mean": 1,
+        "std": 0,
+        "n": 2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "methode": "equilibriste_bien_etre",
+        "mean": 0.767,
+        "std": 0.395,
+        "n": 6,
+        "min": 0.05,
+        "max": 1
+      },
+      {
+        "methode": "pragmatique_fax",
+        "mean": 0.688,
+        "std": 0.366,
+        "n": 7,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "methode": "regulier_progressif",
+        "mean": 0.841,
+        "std": 0.209,
+        "n": 20,
+        "min": 0.5,
+        "max": 1
+      }
+    ],
+    "scatter": [
+      {
+        "id_technique": "ID_001",
+        "id_original": "AJS",
+        "S5Q01_profil": "pragmatique_fax",
+        "ocean_C": 0.55,
+        "S5Q01_texte_brut": "Gars mon petit il faut être humble devant le bon fax , un fax sans correction n'est pas un fax laisse le génie ça fini au concours"
+      },
+      {
+        "id_technique": "ID_002",
+        "id_original": "Ab050804",
+        "S5Q01_profil": "regulier_progressif",
+        "ocean_C": 1,
+        "S5Q01_texte_brut": "Mettre l'école au dos"
+      },
+      {
+        "id_technique": "ID_003",
+        "id_original": "12345",
+        "S5Q01_profil": "pragmatique_fax",
+        "ocean_C": 0.55,
+        "S5Q01_texte_brut": "Une seule façon \nBien suivre les cours, traiter toutes les fiches de td, faire tous les anciens sujets, bien comprendre les explications du prof ."
+      },
+      {
+        "id_technique": "ID_004",
+        "id_original": "ISSEAISE2027",
+        "S5Q01_profil": "pragmatique_fax",
+        "ocean_C": 0.7170000000000001,
+        "S5Q01_texte_brut": "Faire tous ces TD, lire le cours après et faire les anciens épreuves. Tout faaire et chercher les corrections."
+      },
+      {
+        "id_technique": "ID_006",
+        "id_original": "DS475",
+        "S5Q01_profil": "regulier_progressif",
+        "ocean_C": 1,
+        "S5Q01_texte_brut": "Suivre tous les cours et les lire au fur et à mesure."
+      },
+      {
+        "id_technique": "ID_007",
+        "id_original": "[ABEILLE]",
+        "S5Q01_profil": "regulier_progressif",
+        "ocean_C": 0.55,
+        "S5Q01_texte_brut": "Il va devoir serrer les dents[RIRE_FORT]. Et trouver un emplois de temps ou une méthode qui marche pour LUI et s'y tenir !"
+      },
+      {
+        "id_technique": "ID_008",
+        "id_original": "Sabine",
+        "S5Q01_profil": "autodetermination",
+        "ocean_C": 1,
+        "S5Q01_texte_brut": "Qu'il se fixe des objectifs clairs"
+      },
+      {
+        "id_technique": "ID_009",
+        "id_original": "24082",
+        "S5Q01_profil": "regulier_progressif",
+        "ocean_C": 1,
+        "S5Q01_texte_brut": "Être attentif en salle et travailler les anciens sujer"
+      },
+      {
+        "id_technique": "ID_010",
+        "id_original": "Najb",
+        "S5Q01_profil": "regulier_progressif",
+        "ocean_C": 1,
+        "S5Q01_texte_brut": "Travail"
+      },
+      {
+        "id_technique": "ID_011",
+        "id_original": "2026",
+        "S5Q01_profil": "regulier_progressif",
+        "ocean_C": 1,
+        "S5Q01_texte_brut": "En ayant un rythme de travail constant il y'a toujours un bon résultat"
+      },
+      {
+        "id_technique": "ID_012",
+        "id_original": "123",
+        "S5Q01_profil": "regulier_progressif",
+        "ocean_C": 1,
+        "S5Q01_texte_brut": "Être constant dans son travail"
+      },
+      {
+        "id_technique": "ID_013",
+        "id_original": "Monster Kaido",
+        "S5Q01_profil": "regulier_progressif",
+        "ocean_C": 1,
+        "S5Q01_texte_brut": "Ne négliger aucun projet et essayer de travailler de façon quotidienne"
+      },
+      {
+        "id_technique": "ID_014",
+        "id_original": "MICHEL",
+        "S5Q01_profil": "pragmatique_fax",
+        "ocean_C": 1,
+        "S5Q01_texte_brut": "La gestion de la base des faxs"
+      },
+      {
+        "id_technique": "ID_015",
+        "id_original": "M001_a",
+        "S5Q01_profil": "regulier_progressif",
+        "ocean_C": 0.55,
+        "S5Q01_texte_brut": "Chacun gère comme il l'a toujours fait"
+      },
+      {
+        "id_technique": "ID_016",
+        "id_original": "23036",
+        "S5Q01_profil": "regulier_progressif",
+        "ocean_C": 1,
+        "S5Q01_texte_brut": "Travailler chaque jour"
+      },
+      {
+        "id_technique": "ID_017",
+        "id_original": "Rytgggy",
+        "S5Q01_profil": "regulier_progressif",
+        "ocean_C": 1,
+        "S5Q01_texte_brut": "Travailler chaque jour"
+      },
+      {
+        "id_technique": "ID_018",
+        "id_original": "DWFM",
+        "S5Q01_profil": "regulier_progressif",
+        "ocean_C": 0.8,
+        "S5Q01_texte_brut": "Travailler au jour le jour ,éviter d'accumuler des cours ,projets ,exposés"
+      },
+      {
+        "id_technique": "ID_019",
+        "id_original": "AJ_98",
+        "S5Q01_profil": "equilibriste_bien_etre",
+        "ocean_C": 1,
+        "S5Q01_texte_brut": "Adapter son emploi à son rythme pour réduire les éventuelles risques de surmenage."
+      },
+      {
+        "id_technique": "ID_020",
+        "id_original": "7_a",
+        "S5Q01_profil": "equilibriste_bien_etre",
+        "ocean_C": 0.55,
+        "S5Q01_texte_brut": "Garder toujours l'équilibre personnel en faisant du sport et se divertir de temps en temps, ainsi que discuter avec les autres"
+      },
+      {
+        "id_technique": "ID_021",
+        "id_original": "Ghost",
+        "S5Q01_profil": "equilibriste_bien_etre",
+        "ocean_C": 1,
+        "S5Q01_texte_brut": "De bien répartir son temps de travail, de le respecter sérieusement et de toujours trouver un peu de temps pour s'amuser."
+      },
+      {
+        "id_technique": "ID_022",
+        "id_original": "18093",
+        "S5Q01_profil": "pragmatique_fax",
+        "ocean_C": 1,
+        "S5Q01_texte_brut": "Travailler minimum 6heures par jours en mettant l’accent principalement sur les anciens sujets"
+      },
+      {
+        "id_technique": "ID_023",
+        "id_original": "Q",
+        "S5Q01_profil": "regulier_progressif",
+        "ocean_C": 1,
+        "S5Q01_texte_brut": "Travailler au fur et à mesure"
+      },
+      {
+        "id_technique": "ID_024",
+        "id_original": "MGM2K",
+        "S5Q01_profil": "pragmatique_fax",
+        "ocean_C": 1,
+        "S5Q01_texte_brut": "Dans le meilleur des cas, un travail tous les jours et un programme stricte incluant des Moments de détente. \nDans le pire des cas, faxer, lire le cours et comprendre les fax"
+      },
+      {
+        "id_technique": "ID_025",
+        "id_original": "16F2638",
+        "S5Q01_profil": "regulier_progressif",
+        "ocean_C": 0.55,
+        "S5Q01_texte_brut": "De s'habituer seulement"
+      },
+      {
+        "id_technique": "ID_026",
+        "id_original": "#Nor",
+        "S5Q01_profil": "equilibriste_bien_etre",
+        "ocean_C": 1,
+        "S5Q01_texte_brut": "Connais ton corps, travail à ton rythme, évite les distractions inutiles et toujours bien dormir"
+      },
+      {
+        "id_technique": "ID_027",
+        "id_original": "111",
+        "S5Q01_profil": "regulier_progressif",
+        "ocean_C": 1,
+        "S5Q01_texte_brut": "Travailler régulièrement"
+      },
+      {
+        "id_technique": "ID_028",
+        "id_original": "Comment nous on choisit un identifiant ? Cest seriueux ca ?",
+        "S5Q01_profil": "autodetermination",
+        "ocean_C": 1,
+        "S5Q01_texte_brut": "Se fixer des objectifs realistes et se concentrer sur lui. Éviter de regarder les autres"
+      },
+      {
+        "id_technique": "ID_029",
+        "id_original": "7_b",
+        "S5Q01_profil": "equilibriste_bien_etre",
+        "ocean_C": 0.05,
+        "S5Q01_texte_brut": "Ne pas laisser dormir ses cours."
+      },
+      {
+        "id_technique": "ID_030",
+        "id_original": "A12B34",
+        "S5Q01_profil": "equilibriste_bien_etre",
+        "ocean_C": 1,
+        "S5Q01_texte_brut": "Bien s'organiser , bien gérer le temps\nÉquilibrer entre travail et repos car un cerveau reposé peut mieux restituer les connaissances"
+      },
+      {
+        "id_technique": "ID_031",
+        "id_original": "BZ11",
+        "S5Q01_profil": "pragmatique_fax",
+        "ocean_C": 0,
+        "S5Q01_texte_brut": "Comprendre le cours et faxer"
+      },
+      {
+        "id_technique": "ID_032",
+        "id_original": "Identifiant personnel",
+        "S5Q01_profil": "regulier_progressif",
+        "ocean_C": 0.6,
+        "S5Q01_texte_brut": "Travailler chaque jour pour ne pas accumuler des charges"
+      },
+      {
+        "id_technique": "ID_033",
+        "id_original": "Ax",
+        "S5Q01_profil": "regulier_progressif",
+        "ocean_C": 0.55,
+        "S5Q01_texte_brut": "Il faudrait essayer d’organiser dès le premier jour ses heures d’apprentissage de loisirs et privilégier la révision au jour le jour"
+      },
+      {
+        "id_technique": "ID_034",
+        "id_original": "271997",
+        "S5Q01_profil": "regulier_progressif",
+        "ocean_C": 0.5,
+        "S5Q01_texte_brut": "Ne pas cumuler les tâches"
+      },
+      {
+        "id_technique": "ID_035",
+        "id_original": "M001_b",
+        "S5Q01_profil": "regulier_progressif",
+        "ocean_C": 1,
+        "S5Q01_texte_brut": "Bien gérer son Temps même à l'aide de l'IA"
+      },
+      {
+        "id_technique": "ID_036",
+        "id_original": "A",
+        "S5Q01_profil": "regulier_progressif",
+        "ocean_C": 0.7170000000000001,
+        "S5Q01_texte_brut": "Ne pas accumuler les cours et travailler tous les jours"
+      }
+    ],
+    "test_statistique": {
+      "methode": "Kruskal-Wallis",
+      "h_stat": 2.2164,
+      "pvalue": 0.5287,
+      "significatif": false,
+      "n": 35
+    }
+  },
+  "c5_orientation_vs_interets": {
+    "titre": "Orientation pratique/théorique × Centres d'intérêt et domaines d'aisance",
+    "hypothese": "Les étudiants orientés pratique s'intéressent-ils davantage aux domaines informatiques et aux projets DataTech appliqués ?",
+    "type_viz": "bubble_heatmap",
+    "scatter": [
+      {
+        "id_technique": "ID_001",
+        "id_original": "AJS",
+        "orientation_score": 0,
+        "orientation_cat": "mixte",
+        "S5Q03a_domaines": "informatique_programmation",
+        "S4Q01_categorie": null
+      },
+      {
+        "id_technique": "ID_002",
+        "id_original": "Ab050804",
+        "orientation_score": -1,
+        "orientation_cat": "theorique",
+        "S5Q03a_domaines": "informatique_programmation",
+        "S4Q01_categorie": null
+      },
+      {
+        "id_technique": "ID_003",
+        "id_original": "12345",
+        "orientation_score": 0,
+        "orientation_cat": "mixte",
+        "S5Q03a_domaines": "informatique_programmation",
+        "S4Q01_categorie": "plateforme_ressources_academiques"
+      },
+      {
+        "id_technique": "ID_004",
+        "id_original": "ISSEAISE2027",
+        "orientation_score": -0.2,
+        "orientation_cat": "mixte",
+        "S5Q03a_domaines": "statistiques, economie, informatique_programmation, mathematiques",
+        "S4Q01_categorie": "ia_education"
+      },
+      {
+        "id_technique": "ID_005",
+        "id_original": "Yely",
+        "orientation_score": 0,
+        "orientation_cat": "mixte",
+        "S5Q03a_domaines": null,
+        "S4Q01_categorie": null
+      },
+      {
+        "id_technique": "ID_006",
+        "id_original": "DS475",
+        "orientation_score": 1,
+        "orientation_cat": "pratique",
+        "S5Q03a_domaines": "statistiques, economie, informatique_programmation, machine_learning",
+        "S4Q01_categorie": "plateforme_ressources_academiques"
+      },
+      {
+        "id_technique": "ID_007",
+        "id_original": "[ABEILLE]",
+        "orientation_score": 1,
+        "orientation_cat": "pratique",
+        "S5Q03a_domaines": "statistiques, informatique_programmation",
+        "S4Q01_categorie": "analyse_donnees_issea"
+      },
+      {
+        "id_technique": "ID_008",
+        "id_original": "Sabine",
+        "orientation_score": -1,
+        "orientation_cat": "theorique",
+        "S5Q03a_domaines": "informatique_programmation, mathematiques",
+        "S4Q01_categorie": null
+      },
+      {
+        "id_technique": "ID_009",
+        "id_original": "24082",
+        "orientation_score": 0,
+        "orientation_cat": "mixte",
+        "S5Q03a_domaines": "statistiques, informatique_programmation",
+        "S4Q01_categorie": null
+      },
+      {
+        "id_technique": "ID_010",
+        "id_original": "Najb",
+        "orientation_score": 0,
+        "orientation_cat": "mixte",
+        "S5Q03a_domaines": "economie, informatique_programmation",
+        "S4Q01_categorie": null
+      },
+      {
+        "id_technique": "ID_011",
+        "id_original": "2026",
+        "orientation_score": -1,
+        "orientation_cat": "theorique",
+        "S5Q03a_domaines": "economie, informatique_programmation",
+        "S4Q01_categorie": "ia_education"
+      },
+      {
+        "id_technique": "ID_012",
+        "id_original": "123",
+        "orientation_score": 0,
+        "orientation_cat": "mixte",
+        "S5Q03a_domaines": "machine_learning",
+        "S4Q01_categorie": "infrastructure_services"
+      },
+      {
+        "id_technique": "ID_013",
+        "id_original": "Monster Kaido",
+        "orientation_score": 0,
+        "orientation_cat": "mixte",
+        "S5Q03a_domaines": "economie, informatique_programmation",
+        "S4Q01_categorie": null
+      },
+      {
+        "id_technique": "ID_014",
+        "id_original": "MICHEL",
+        "orientation_score": 0,
+        "orientation_cat": "mixte",
+        "S5Q03a_domaines": "informatique_programmation, actuariat_finance",
+        "S4Q01_categorie": null
+      },
+      {
+        "id_technique": "ID_015",
+        "id_original": "M001_a",
+        "orientation_score": 1,
+        "orientation_cat": "pratique",
+        "S5Q03a_domaines": "informatique_programmation",
+        "S4Q01_categorie": null
+      },
+      {
+        "id_technique": "ID_016",
+        "id_original": "23036",
+        "orientation_score": 0,
+        "orientation_cat": "mixte",
+        "S5Q03a_domaines": "non_specifie",
+        "S4Q01_categorie": "ia_education"
+      },
+      {
+        "id_technique": "ID_017",
+        "id_original": "Rytgggy",
+        "orientation_score": 1,
+        "orientation_cat": "pratique",
+        "S5Q03a_domaines": "statistiques, economie, informatique_programmation",
+        "S4Q01_categorie": "competences_tech"
+      },
+      {
+        "id_technique": "ID_018",
+        "id_original": "DWFM",
+        "orientation_score": -1,
+        "orientation_cat": "theorique",
+        "S5Q03a_domaines": "statistiques, informatique_programmation",
+        "S4Q01_categorie": "plateforme_ressources_academiques"
+      },
+      {
+        "id_technique": "ID_019",
+        "id_original": "AJ_98",
+        "orientation_score": 0,
+        "orientation_cat": "mixte",
+        "S5Q03a_domaines": "economie, informatique_programmation, econometrie",
+        "S4Q01_categorie": "analyse_donnees_issea"
+      },
+      {
+        "id_technique": "ID_020",
+        "id_original": "7_a",
+        "orientation_score": 1,
+        "orientation_cat": "pratique",
+        "S5Q03a_domaines": "informatique_programmation",
+        "S4Q01_categorie": "plateforme_ressources_academiques"
+      },
+      {
+        "id_technique": "ID_021",
+        "id_original": "Ghost",
+        "orientation_score": 0,
+        "orientation_cat": "mixte",
+        "S5Q03a_domaines": null,
+        "S4Q01_categorie": "plateforme_ressources_academiques"
+      },
+      {
+        "id_technique": "ID_022",
+        "id_original": "18093",
+        "orientation_score": -1,
+        "orientation_cat": "theorique",
+        "S5Q03a_domaines": "statistiques, informatique_programmation",
+        "S4Q01_categorie": "ia_education"
+      },
+      {
+        "id_technique": "ID_023",
+        "id_original": "Q",
+        "orientation_score": 1,
+        "orientation_cat": "pratique",
+        "S5Q03a_domaines": "informatique_programmation",
+        "S4Q01_categorie": null
+      },
+      {
+        "id_technique": "ID_024",
+        "id_original": "MGM2K",
+        "orientation_score": 0.5,
+        "orientation_cat": "pratique",
+        "S5Q03a_domaines": "informatique_programmation",
+        "S4Q01_categorie": "ia_education"
+      },
+      {
+        "id_technique": "ID_025",
+        "id_original": "16F2638",
+        "orientation_score": 0,
+        "orientation_cat": "mixte",
+        "S5Q03a_domaines": "informatique_programmation",
+        "S4Q01_categorie": null
+      },
+      {
+        "id_technique": "ID_026",
+        "id_original": "#Nor",
+        "orientation_score": -1,
+        "orientation_cat": "theorique",
+        "S5Q03a_domaines": "economie, informatique_programmation, mathematiques, econometrie",
+        "S4Q01_categorie": "competences_tech"
+      },
+      {
+        "id_technique": "ID_027",
+        "id_original": "111",
+        "orientation_score": 1,
+        "orientation_cat": "pratique",
+        "S5Q03a_domaines": "statistiques, informatique_programmation, machine_learning",
+        "S4Q01_categorie": "analyse_donnees_issea"
+      },
+      {
+        "id_technique": "ID_028",
+        "id_original": "Comment nous on choisit un identifiant ? Cest seriueux ca ?",
+        "orientation_score": 0,
+        "orientation_cat": "mixte",
+        "S5Q03a_domaines": "economie",
+        "S4Q01_categorie": null
+      },
+      {
+        "id_technique": "ID_029",
+        "id_original": "7_b",
+        "orientation_score": -1,
+        "orientation_cat": "theorique",
+        "S5Q03a_domaines": "economie, mathematiques",
+        "S4Q01_categorie": "plateforme_ressources_academiques"
+      },
+      {
+        "id_technique": "ID_030",
+        "id_original": "A12B34",
+        "orientation_score": 0,
+        "orientation_cat": "mixte",
+        "S5Q03a_domaines": "informatique_programmation, mathematiques",
+        "S4Q01_categorie": "ia_education"
+      },
+      {
+        "id_technique": "ID_031",
+        "id_original": "BZ11",
+        "orientation_score": 0,
+        "orientation_cat": "mixte",
+        "S5Q03a_domaines": "informatique_programmation, machine_learning",
+        "S4Q01_categorie": null
+      },
+      {
+        "id_technique": "ID_032",
+        "id_original": "Identifiant personnel",
+        "orientation_score": 0,
+        "orientation_cat": "mixte",
+        "S5Q03a_domaines": null,
+        "S4Q01_categorie": "analyse_donnees_issea"
+      },
+      {
+        "id_technique": "ID_033",
+        "id_original": "Ax",
+        "orientation_score": 0.33,
+        "orientation_cat": "pratique",
+        "S5Q03a_domaines": "statistiques, informatique_programmation, mathematiques",
+        "S4Q01_categorie": "plateforme_ressources_academiques"
+      },
+      {
+        "id_technique": "ID_034",
+        "id_original": "271997",
+        "orientation_score": 0,
+        "orientation_cat": "mixte",
+        "S5Q03a_domaines": "statistiques, economie",
+        "S4Q01_categorie": null
+      },
+      {
+        "id_technique": "ID_035",
+        "id_original": "M001_b",
+        "orientation_score": 1,
+        "orientation_cat": "pratique",
+        "S5Q03a_domaines": "informatique_programmation",
+        "S4Q01_categorie": "plateforme_ressources_academiques"
+      },
+      {
+        "id_technique": "ID_036",
+        "id_original": "A",
+        "orientation_score": 0,
+        "orientation_cat": "mixte",
+        "S5Q03a_domaines": "informatique_programmation",
+        "S4Q01_categorie": "competences_tech"
+      }
+    ],
+    "heatmap": [
+      {
+        "domaine": "actuariat_finance",
+        "pratique": 0,
+        "mixte": 1,
+        "theorique": 0
+      },
+      {
+        "domaine": "econometrie",
+        "pratique": 0,
+        "mixte": 1,
+        "theorique": 1
+      },
+      {
+        "domaine": "economie",
+        "pratique": 2,
+        "mixte": 6,
+        "theorique": 3
+      },
+      {
+        "domaine": "informatique_programmation",
+        "pratique": 10,
+        "mixte": 12,
+        "theorique": 6
+      },
+      {
+        "domaine": "machine_learning",
+        "pratique": 2,
+        "mixte": 2,
+        "theorique": 0
+      },
+      {
+        "domaine": "mathematiques",
+        "pratique": 1,
+        "mixte": 2,
+        "theorique": 3
+      },
+      {
+        "domaine": "non_specifie",
+        "pratique": 0,
+        "mixte": 1,
+        "theorique": 0
+      },
+      {
+        "domaine": "statistiques",
+        "pratique": 5,
+        "mixte": 3,
+        "theorique": 2
+      }
+    ],
+    "distribution_orientation": {
+      "mixte": 19,
+      "pratique": 10,
+      "theorique": 7
+    }
+  }
+}

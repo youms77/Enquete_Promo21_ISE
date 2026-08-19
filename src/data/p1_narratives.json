@@ -1,0 +1,107 @@
+{
+  "S2Q01": {
+    "question_id": "S2Q01",
+    "question_label": "Centres d'intérêt",
+    "narrative": "Les centres d'intérêt révèlent une promotion équilibrée entre activités culturelles classiques (lecture, musique, films) et passions contemporaines numériques (jeux vidéo, IA, animés). Le sport occupe une place centrale sous des formes variées – du football collectif aux sports automobiles de niche comme la Formule 1 – suggérant un besoin de décompression physique face à l'intensité du rythme 7j/7 documenté ailleurs. L'évocation fréquente de « nouvelles technologies » et d'intelligence artificielle traduit une curiosité professionnelle qui dépasse le cadre académique strict, cohérente avec leur formation quantitative. La mention récurrente que certaines activités « prennent beaucoup de temps » (musique, films) indique une tension implicite entre ces espaces de respiration nécessaires et les contraintes du cursus, même si cette tension reste ici sous-jacente plutôt qu'explicitement formulée.",
+    "mode": "llm_claude-sonnet-4-20250514",
+    "generated_at": "2026-03-19T00:38:27.098Z"
+  },
+  "S2Q02": {
+    "question_id": "S2Q02",
+    "question_label": "Seul ou en équipe ?",
+    "narrative": "La promo se partage presque équitablement entre individualistes assumés (13), adeptes du travail collectif (9) et pragmatiques qui alternent selon le contexte (10), révélant une maturité stratégique face aux exigences du M1. Les arguments pour le travail solitaire privilégient l'autonomie décisionnelle et l'évitement des « humeurs » d'autrui – probablement écho des tensions liées au rythme 7j/7 et à la pression du CPI. À l'inverse, les défenseurs de l'équipe valorisent explicitement « l'allègement du travail » et le partage de perspectives, conscients que la densité des cours impose parfois la mutualisation. Un étudiant synthétise cette tension productive : *« Lorsque le temps est très serré je travaille seul d'abord et je demande les avis après »*, illustrant une approche hybride où l'efficacité immédiate ne sacrifie pas totalement la confrontation d'idées. L'absence totale de sarcasme sur cette question suggère qu'elle touche à des choix organisationnels concrets, loin des postures de façade observées ailleurs.",
+    "mode": "llm_claude-sonnet-4-20250514",
+    "generated_at": "2026-03-19T00:38:36.457Z"
+  },
+  "S2Q03": {
+    "question_id": "S2Q03",
+    "question_label": "Intérêt vs crédits",
+    "narrative": "La majorité écrasante (21/36) privilégie l'intérêt pédagogique sur les crédits, révélant une cohorte qui cherche activement à « comprendre » plutôt qu'à « valider », même dans un système où le CPI et les rattrapages pèsent lourd. Cette hiérarchisation des priorités – « l'acquisition de nouvelles compétences solides qui m'aideront dans le futur » – traduit une lucidité sur la fragilité du diplôme sans substance, particulièrement pour ceux qui visent les concours internationaux ou les gombos qualifiés. Les 11 réponses axées sur les crédits ne sont pas cyniques mais stratégiques : quand l'EPSI arrive en retard et que chaque point compte pour éviter le coma, maximiser ses chances de passage devient rationnel. Le sarcasme isolé (« je veux valider donc la réponse est évidente mon type ») fonctionne comme soupape : il dit tout haut ce que les 21 idéalistes pensent tout bas lors des semaines de rush, cette tension permanente entre aspiration intellectuelle et contraintes institutionnelles.",
+    "mode": "llm_claude-sonnet-4-20250514",
+    "generated_at": "2026-03-19T00:38:46.119Z"
+  },
+  "S3Q01": {
+    "question_id": "S3Q01",
+    "question_label": "Réaction aux conflits",
+    "narrative": "Face aux conflits de groupe, la promotion se positionne majoritairement dans une posture de médiation pragmatique et d'observation stratégique. Les réponses révèlent une culture de la négociation acquise dans un environnement académique intense où l'efficacité collective prime : beaucoup endossent spontanément un rôle d'arbitre ou privilégient l'écoute active pour \"ne pas perdre en temps mais aussi ne pas perdre en information\". Cette maturité relationnelle coexiste avec une philosophie du lâcher-prise (\"j'attends pour voir si le conflit n'est que passager\"), signe d'une génération qui a appris à gérer la pression par le recul émotionnel. Le ton majoritairement neutre et l'absence totale de sarcasme contrastent avec d'autres questions plus clivantes : sur la gestion des tensions, la promo affiche une solidarité opérationnelle remarquable, probablement forgée par les contraintes du rythme 7j/7 et les impératifs de survie académique collective.",
+    "mode": "llm_claude-sonnet-4-20250514",
+    "generated_at": "2026-03-19T00:38:55.863Z"
+  },
+  "S3Q02": {
+    "question_id": "S3Q02",
+    "question_label": "Absence d'initiative",
+    "narrative": "Face à l'inertie collective, cette promotion révèle un profil de \"leaders par défaut\" : des étudiants qui prennent l'initiative non par ambition, mais par pragmatisme ou résignation. La formule récurrente *\"si personne ne fait rien, je m'y mets\"* traduit une responsabilité assumée à contrecœur, avec une fatigue latente face aux passagers clandestin. Certains verbatims montrent une stratégie hybride : chercher d'abord le consensus, puis basculer en mode directif quand le temps presse (menaces de dénonciation, prises de décision unilatérales). Cette posture révèle moins une culture collaborative mature qu'un réflexe de survie académique, où l'initiative individuelle compense les défaillances structurelles du travail de groupe dans un environnement déjà saturé (cours 7j/7, pression du CPI). Le ton majoritairement neutre masque une forme d'épuisement invisible : prendre les devants devient une corvée normalisée, pas une compétence valorisée.",
+    "mode": "llm_claude-sonnet-4-20250514",
+    "generated_at": "2026-03-19T00:39:04.941Z"
+  },
+  "S3Q03": {
+    "question_id": "S3Q03",
+    "question_label": "Passager clandestin",
+    "narrative": "La promotion fait preuve d'un pragmatisme désabusé face aux passagers clandestins dans les travaux de groupe : 23 réponses sur 36 adoptent un ton neutre et factuel, révélant une normalisation du phénomène plutôt qu'une indignation morale. Les stratégies dominantes oscillent entre l'évitement conflictuel (\"j'ajoute juste son nom dans le travail et je ne gère pas la suite\") et la gestion comptable de l'effort individuel, où chacun protège son temps comme une ressource rare. Cette tolérance résignée s'explique par la charge académique écrasante du M1 : impossible de mobiliser de l'énergie émotionnelle pour \"gérer les humeurs des autres\" quand on jongle déjà entre cours quotidiens, gombos et pression du CPI. Seuls 5 étudiants expriment une posture constructive (négociation, répartition volontaire), signe que la fatigue systémique érode progressivement l'idéal collaboratif au profit d'une logique de survie académique individuelle.",
+    "mode": "llm_claude-sonnet-4-20250514",
+    "generated_at": "2026-03-19T00:39:13.366Z"
+  },
+  "S3Q04": {
+    "question_id": "S3Q04",
+    "question_label": "Responsable strict/flexible",
+    "narrative": "Les deux tiers de la promotion privilégient un encadrement flexible, révélant une génération habituée à jongler entre contraintes académiques rigides et débrouillardise autonome dans les \"gombos\". Cette préférence massive pour la liberté d'expression traduit moins un rejet de l'autorité qu'une frustration face à des structures où leurs compétences – forgées dans la survie entrepreneuriale – restent sous-utilisées. Le verbatim *\"j'ai de bonnes idées et je déteste ne pas être écouté. Au cas contraire, je reste sans mot\"* cristallise cette tension : des étudiants qui ont appris à créer leurs propres opportunités économiques supportent mal d'être réduits au silence dans les cadres institutionnels. Le quart optant pour la rigueur ou un mix des deux témoigne néanmoins d'un pragmatisme : ils savent que dans un contexte où le \"fax\" reste roi et le CPI redouté, une dose de structure reste nécessaire pour naviguer le système.",
+    "mode": "llm_claude-sonnet-4-20250514",
+    "generated_at": "2026-03-19T00:39:21.552Z"
+  },
+  "S4Q01": {
+    "question_id": "S4Q01",
+    "question_label": "Idée projet DataTech",
+    "narrative": "Les propositions révèlent une promo pragmatique qui pense solutions avant théorie : la moitié des idées concernent directement les problèmes quotidiens de survie académique (centralisation des fax, gestion des notes, coaching anti-procrastination). Fait notable, aucune startup fantaisiste ou projet hors-sol – même les projets IA restent ancrés dans l'écosystème ISSEA. Les 13 non-réponses traduisent moins un désintérêt qu'une prudence documentée : entre les cours 7j/7, les gombos et la pression des CPI, beaucoup n'ont matériellement pas le luxe mental de projeter. L'idée récurrente d'une plateforme mutualisée de ressources trahit un besoin criant de structure face au chaos pédagogique, comme l'exprime ce verbatim : *\"On doit pouvoir être guidé pour les moins disciplinés comme nous\"* – formulation qui mêle lucidité, humour et appel à l'aide déguisé.",
+    "mode": "llm_claude-sonnet-4-20250514",
+    "generated_at": "2026-03-19T00:39:30.607Z"
+  },
+  "S4Q02": {
+    "question_id": "S4Q02",
+    "question_label": "Sortie de fin de semestre",
+    "narrative": "Les étudiants expriment un besoin tangible de décompression collective après un semestre de cours 7j/7, avec une préférence marquée pour des espaces de détente urbaine (parc de la CEMAC, stades) ou d'évasion en bord de mer (Kribi revient comme un leitmotiv). La moitié des réponses restent néanmoins neutres voire évasives, traduisant soit une pudeur à formuler des attentes festives, soit une forme de désengagement acquis face aux promesses non tenues des années précédentes. L'unique remarque sarcastique sur *\"le baka de monsieur Parfait\"* révèle une méfiance localisée envers certaines initiatives perçues comme artificielles ou déconnectées du quotidien étudiant. Au-delà des destinations proposées, c'est la dimension collective et inclusive qui émerge comme critère central : plusieurs verbatims insistent sur des activités *\"demandant la participation active et simultanée\"*, signe que la cohésion de promotion reste un enjeu conscient malgré la fatigue.",
+    "mode": "llm_claude-sonnet-4-20250514",
+    "generated_at": "2026-03-19T00:39:39.458Z"
+  },
+  "S4Q03": {
+    "question_id": "S4Q03",
+    "question_label": "Améliorer l'école",
+    "narrative": "Les revendications matérielles dominent massivement les aspirations de changement : salles délabrées, bancs cassés, toilettes insalubres, wifi inexistant reviennent en boucle, révélant une infrastructure perçue comme indigne d'une \"grande école\". La comparaison amère avec l'ISSEA d'Abidjan (\"contrairement à Abidjan qui pige partout\") trahit un sentiment de relégation géographique, où le site de Yaoundé subirait un désinvestissement chronique malgré la rhétorique officielle de prestige. L'exaspération face aux cours dominicaux – mentionnés explicitement malgré leur normalisation – signale une fatigue accumulée que même la culture du fax ne compense plus. Au-delà du confort, ces demandes dessinent une quête de dignité estudiantine : pouvoir étudier dans des conditions minimales sans que l'environnement physique devienne un obstacle supplémentaire à la charge académique déjà écrasante.",
+    "mode": "llm_claude-sonnet-4-20250514",
+    "generated_at": "2026-03-19T00:39:48.039Z"
+  },
+  "S4Q04": {
+    "question_id": "S4Q04",
+    "question_label": "Priorité président COMET",
+    "narrative": "Les attentes envers le COMET révèlent une maturité pragmatique : au-delà des traditionnelles activités festives, les étudiants réclament massivement des infrastructures concrètes (reprographie interne, cagnotte santé) et surtout un accompagnement à l'insertion professionnelle via des « rencontres aînés-cadets » et la diversification des partenariats entreprises. Le cri répété *\"EPSI, EPSI et encore EPSI\"* traduit moins une obsession financière qu'une réalité matérielle : sans versement régulier de la bourse, difficile de suivre des cours 7j/7 et de refuser des gombos chronophages. La demande de « supprimer la CPI » cristallise une frustration profonde face à une instance perçue comme punitive plutôt que formative, symptôme d'un besoin de dialogue institutionnel. Les 6 non-réponses suggèrent soit un désengagement de la gouvernance étudiante, soit une lassitude face à des promesses électorales jamais tenues – contraste saisissant avec les propositions détaillées des répondants mobilisés.",
+    "mode": "llm_claude-sonnet-4-20250514",
+    "generated_at": "2026-03-19T00:39:56.525Z"
+  },
+  "S5Q01": {
+    "question_id": "S5Q01",
+    "question_label": "Conseil au filleul",
+    "narrative": "La moitié de la promotion adopte un discours de \"bon élève\" classique (assiduité, TD, révisions régulières), tandis qu'un quart assume une stratégie ouvertement pragmatique centrée sur les anciens sujets, reconnaissant le \"fax\" comme pilier de survie académique. Six étudiants insistent sur l'équilibre psychologique (sport, divertissement, repos), révélant une conscience aiguë des risques d'épuisement dans un système où les cours occupent sept jours sur sept. Les deux réponses sarcastiques (\"Mettre l'école au dos\", \"Un fax sans correction n'est pas un fax\") traduisent paradoxalement une lucidité désabusée : elles moquent les stratégies de contournement tout en les validant implicitement, signe d'une fatigue face aux injonctions contradictoires entre idéal académique et réalité évaluative. L'absence quasi totale d'évitement (1 seul cas) montre une promotion capable de formuler des conseils concrets, oscillant entre conformisme stratégique et recherche assumée d'efficacité maximale.",
+    "mode": "llm_claude-sonnet-4-20250514",
+    "generated_at": "2026-03-19T00:40:05.657Z"
+  },
+  "S5Q02": {
+    "question_id": "S5Q02",
+    "question_label": "Compréhension réelle ?",
+    "narrative": "La moitié de la promotion exprime une compréhension fragmentée des enseignements, avouant maîtriser \"certaines matières\" sans avoir le sentiment d'une vision d'ensemble cohérente. Un étudiant traduit ce malaise : *\"j'ai l'impression que je ne sais même pas ce que je fais, puis qu'il y a aucune matière clé que je maîtrise\"*. Face à ce doute, plusieurs développent des stratégies de validation alternative, comme les gombos qui permettent de tester leurs acquis hors du cadre académique, ou l'apprentissage pratique qui rassure davantage que les notes. Le verbatim *\"Noho je veux juste valider\"* résume paradoxalement cette tension : derrière la façade désinvolte se cache une promotion qui travaille intensément tout en doutant de la profondeur réelle de ses apprentissages, symptôme classique d'un système évaluatif perçu comme déconnecté de la maîtrise effective.",
+    "mode": "llm_claude-sonnet-4-20250514",
+    "generated_at": "2026-03-19T00:40:12.762Z"
+  },
+  "S5Q03a": {
+    "question_id": "S5Q03a",
+    "question_label": "Domaines d'aisance",
+    "narrative": "Les domaines d'aisance révèlent une promotion clairement structurée autour du triptyque statistique-informatique-économie, avec une forte appétence pour les outils numériques (machine learning, programmation, logiciels) qui témoigne d'une génération acculturée au data-driven. L'enthousiasme exprimé pour \"la magie\" des statistiques contraste avec une tonalité majoritairement neutre : beaucoup énoncent leurs compétences sans affect particulier, comme on dresserait un CV technique. Les 3 non-réponses et le \"zéro la vie\" sarcastique traduisent probablement moins un vide de compétences qu'une pudeur à s'auto-valoriser ou une lassitude face aux questionnaires introspectifs — réflexe défensif classique chez des étudiants habitués à être évalués plutôt qu'écoutés. Cette sobriété émotionnelle sur une question pourtant positive (leurs forces) suggère une promo pragmatique, qui préfère démontrer ses capacités dans les faits plutôt que les verbaliser.",
+    "mode": "llm_claude-sonnet-4-20250514",
+    "generated_at": "2026-03-19T00:40:21.664Z"
+  },
+  "S5Q03b": {
+    "question_id": "S5Q03b",
+    "question_label": "Excellent data scientist",
+    "narrative": "Les étudiants montrent une conscience professionnelle mature en plaçant massivement la compréhension des données (12 occurrences) et l'analyse-interprétation (14) au cœur du métier, loin du fantasme techniciste du \"data scientist qui code\". Cette insistance sur la rigueur méthodologique (\"Un statisticien ne se limite pas à entraîner un modèle\") révèle une formation ancrée dans l'école française de la statistique publique, où le raisonnement précède l'outil. L'émergence timide mais notable de l'adaptabilité face à l'IA (8 mentions) trahit une anxiété générationnelle légitime : ces M1 savent que leurs compétences techniques classiques risquent l'obsolescence rapide. Les 6 non-réponses ne signalent pas un désengagement mais probablement une fatigue cognitive devant une question qui exige une projection professionnelle claire dans un marché camerounais où le titre \"data scientist\" reste flou et surinvesti symboliquement.",
+    "mode": "llm_claude-sonnet-4-20250514",
+    "generated_at": "2026-03-19T00:40:30.098Z"
+  }
+}

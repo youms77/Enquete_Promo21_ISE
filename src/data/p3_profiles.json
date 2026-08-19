@@ -1,0 +1,2230 @@
+{
+  "profiles": [
+    {
+      "id_technique": "ID_001",
+      "id_original": "AJS",
+      "horodateur": "2026-02-03 23:39:13",
+      "scores_engagement": {
+        "global": 0.613,
+        "coherence": "coherent",
+        "orientation": 0
+      },
+      "ocean": {
+        "O": 1,
+        "C": 0.55,
+        "E": 0.5,
+        "A": 1,
+        "N": 0,
+        "confiance": 1,
+        "dominant": "Ouverture"
+      },
+      "profil_groupe": {
+        "dominant": "mediateur",
+        "mediateur": 1,
+        "analyste": 0,
+        "leader": 1,
+        "evitant": 1,
+        "confrontatif": 1
+      },
+      "classifications": {
+        "travail_style": "les_deux",
+        "travail_motivation": null,
+        "projet_choix": "credite_15credits",
+        "projet_raisonnement": "pragmatisme_academique",
+        "methode_travail": "pragmatique_fax",
+        "comprehension_niveau": "oui_pratique",
+        "rapport_autorite": "autonome",
+        "frustration_score": 2
+      },
+      "competences": {
+        "domaines_aisance": "informatique_programmation",
+        "vision_excellence": "adaptabilite_ia",
+        "projet_datatech": null,
+        "technologies_mentionnees": null
+      },
+      "verbatims_cles": {
+        "S2Q03": {
+          "texte": "Je veux valider donc la réponse est évidente mon type",
+          "qualite": "NR3_sarcasme",
+          "interpretation": "Choisit le projet mieux crédité. Raisonnement utilitaire masqué par le ton désinvolte"
+        },
+        "S4Q02": {
+          "texte": "Une sortie avec le baka de monsieur Parfait là ? Soyez sérieux",
+          "qualite": "NR3_sarcasme",
+          "interpretation": "Scepticisme envers l'organisation des sorties scolaires passées avec le chauffeur du bus Monsieur Parfait"
+        },
+        "S4Q03": {
+          "texte": "Finir de construire l'ISSEA avec de vraies sales de classe de vrais toilettes et augmenter le nombre de Bus arrêter avec le faux prouving de l'école pourtant il n'y a rien contrairement à Abidjan qui pige partout",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S4Q04": {
+          "texte": "Supprimer la CPI",
+          "qualite": "NR3_sarcasme",
+          "interpretation": "Réaction forte contre les conseils de classe institutionnels perçus comme humiliants"
+        },
+        "S5Q01": {
+          "texte": "Gars mon petit il faut être humble devant le bon fax , un fax sans correction n'est pas un fax laisse le génie ça fini au concours",
+          "qualite": "NR3_sarcasme",
+          "interpretation": "Conseille de faxer intensivement et de ne pas chercher à comprendre comme au concours"
+        },
+        "S5Q02": {
+          "texte": "Déjà je ne m'attarde pas sur les notes comme indicateur de performance, si oui comme un indicateur de niveau de récitation des corrections c'est le meilleur indicateur. Pour être certain de comprendre ce que tu fais il faut faire les gombos voilà où tu te confrontes un peu à la vie réelle tu apprends tout en te faisant de l'argent et tu t'en sors un peu avec le eru à l'hôpital central.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S5Q03a": {
+          "texte": "Tout ce qui peut me donner de l'argent à court terme et à long terme je mets le cœur les autres où il y'a trop la théorie là easy [EXASPERATION]",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S5Q03b": {
+          "texte": "L'adaptabilité sinon avec l'IA qui évolue à grandes vitesses les termes bons et moyens sont révolus [RIRE][RIRE][RIRE]",
+          "qualite": "NR3_sarcasme",
+          "interpretation": "Sarcasme/ironie détecté - annotation manuelle requise"
+        }
+      },
+      "n_reponses_valides": 15,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_002",
+      "id_original": "Ab050804",
+      "horodateur": "2026-02-03 23:40:49",
+      "scores_engagement": {
+        "global": 0.555,
+        "coherence": "coherent",
+        "orientation": -1
+      },
+      "ocean": {
+        "O": 1,
+        "C": 1,
+        "E": 0.6,
+        "A": 0.5,
+        "N": 0.5,
+        "confiance": 0.95,
+        "dominant": "Ouverture"
+      },
+      "profil_groupe": {
+        "dominant": "leader",
+        "mediateur": 0,
+        "analyste": 0,
+        "leader": 1,
+        "evitant": 1,
+        "confrontatif": 0
+      },
+      "classifications": {
+        "travail_style": "seul",
+        "travail_motivation": "protection_sociale",
+        "projet_choix": "interesant_1credit",
+        "projet_raisonnement": "passion_passionnes",
+        "methode_travail": "regulier_progressif",
+        "comprehension_niveau": "oui_partiel",
+        "rapport_autorite": "autonome",
+        "frustration_score": 1
+      },
+      "competences": {
+        "domaines_aisance": "informatique_programmation",
+        "vision_excellence": null,
+        "projet_datatech": null,
+        "technologies_mentionnees": null
+      },
+      "verbatims_cles": {
+        "S2Q03": {
+          "texte": "Projet très intéressant mais faiblement crédité parce qu'il y aura plus de plaisir à le faire et le travail sera donc bien fait",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S5Q01": {
+          "texte": "Mettre l'école au dos",
+          "qualite": "NR3_sarcasme",
+          "interpretation": "Paradoxal: étudiant reconnu pour faxer intensivement. Façade de désinvolture"
+        },
+        "S5Q03a": {
+          "texte": "RAS, zéro la vie",
+          "qualite": "NR3_sarcasme",
+          "interpretation": "Absence de domaine + résignation légère. 'Zéro la vie' = vanité perçue des efforts"
+        }
+      },
+      "n_reponses_valides": 13,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_003",
+      "id_original": "12345",
+      "horodateur": "2026-02-03 23:48:51",
+      "scores_engagement": {
+        "global": 0.623,
+        "coherence": "legèrement_contradictoire",
+        "orientation": 0
+      },
+      "ocean": {
+        "O": 1,
+        "C": 0.55,
+        "E": 1,
+        "A": 0.5,
+        "N": 1,
+        "confiance": 1,
+        "dominant": "Ouverture"
+      },
+      "profil_groupe": {
+        "dominant": "evitant",
+        "mediateur": 0,
+        "analyste": 0,
+        "leader": 0,
+        "evitant": 1,
+        "confrontatif": 0
+      },
+      "classifications": {
+        "travail_style": "equipe",
+        "travail_motivation": null,
+        "projet_choix": "interesant_1credit",
+        "projet_raisonnement": "vision_long_terme",
+        "methode_travail": "pragmatique_fax",
+        "comprehension_niveau": "non_valider",
+        "rapport_autorite": "autonome",
+        "frustration_score": 1
+      },
+      "competences": {
+        "domaines_aisance": "informatique_programmation",
+        "vision_excellence": "analyse_interpretation, communication_vulgarisation, vision_probleme",
+        "projet_datatech": "plateforme_ressources_academiques",
+        "technologies_mentionnees": "r"
+      },
+      "verbatims_cles": {
+        "S5Q01": {
+          "texte": "Une seule façon \nBien suivre les cours, traiter toutes les fiches de td, faire tous les anciens sujets, bien comprendre les explications du prof .",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S5Q02": {
+          "texte": "Pas vraiment, j’ai l’impression que je ne sais mm pas ce que je fais, puis qu’il y a aucune matière clé que je maitrise",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S5Q03b": {
+          "texte": "La compréhension du sujet.\nUn data scientist classique va faire des graphiques, des statistiques pour faire sans réelle pertinence alors qu’un excellent data scientist va mettre l’accent non seulement sur la beauté et la clarté des rendus mais aussi sur la pertinence et la cohérence de ces derniers",
+          "qualite": "V_riche",
+          "interpretation": null
+        }
+      },
+      "n_reponses_valides": 16,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_004",
+      "id_original": "ISSEAISE2027",
+      "horodateur": "2026-03-03 00:19:54",
+      "scores_engagement": {
+        "global": 0.661,
+        "coherence": "coherent",
+        "orientation": -0.2
+      },
+      "ocean": {
+        "O": 1,
+        "C": 0.717,
+        "E": 0.6,
+        "A": 0.5,
+        "N": 0.5,
+        "confiance": 1,
+        "dominant": "Ouverture"
+      },
+      "profil_groupe": {
+        "dominant": "leader",
+        "mediateur": 0,
+        "analyste": 0,
+        "leader": 1,
+        "evitant": 0,
+        "confrontatif": 0
+      },
+      "classifications": {
+        "travail_style": "contextuel",
+        "travail_motivation": null,
+        "projet_choix": "credite_15credits",
+        "projet_raisonnement": "pragmatisme_academique",
+        "methode_travail": "pragmatique_fax",
+        "comprehension_niveau": "oui_pratique",
+        "rapport_autorite": "autonome",
+        "frustration_score": 1
+      },
+      "competences": {
+        "domaines_aisance": "statistiques, economie, informatique_programmation, mathematiques",
+        "vision_excellence": "comprehension_donnees, analyse_interpretation, rigueur, vision_probleme",
+        "projet_datatech": "ia_education",
+        "technologies_mentionnees": "r, application"
+      },
+      "verbatims_cles": {
+        "S2Q02": {
+          "texte": "Généralement lorsque le temps est très serré je travaille seul d'abord et je demande les avis après. Mais l'équipe permet d'avoir une meilleure vision et souvent multiple.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S2Q03": {
+          "texte": "Pour moi les projets c'est notre travail je fais des efforts pour toujours très bien le faire. Passer le plus de temps que possible, comprendre, .... Je me donne à fond. Cela c'est souvent remarqué du fait que mes projets ont toujours figuré parmi les 3 meilleurs cette année.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S3Q01": {
+          "texte": "Drole mais vrai je suis comme l'arbitre dans les groupe. L'idée ici est de ne pas perdre en temps mais aussi ne pas perdre en information lors d'un confit. J'observe et j'essaie de comprendre ce que chacun veut dire et je réexplique et je donne mon point de vu en cas de conflit on vote.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S3Q03": {
+          "texte": "J'avertis. Au pire des cas j'ajoute juste son nom dans le travail et je ne gère pas la suite",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S3Q04": {
+          "texte": "Flexible car j'ai de bonnes idées et je deteste ne pas être écouté au cas contraire, je reste sans mot.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S4Q01": {
+          "texte": "Pour moi c'est créer une application permettant de gerer la pression, entre les matières, les TD,.... On doit pouvoir être guidé pour les moins discipliné comme nous.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S4Q03": {
+          "texte": "Le batiment de l'école c'est trop désagréable et changer d'emplacement ou acheter une autre partie en integrant un terrain de sport. Un environnement aussi ou meilleur que Abidjan.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S5Q02": {
+          "texte": "Je dirai que tout ce qui est technique en déhors des Matrh abstrait je suis très fort avec un accent en informatique. Vraiment les maths compliqué comme les théorie de proba, processus stoch je suis perdu. Mais les trucs pratiques avec ma participations dans certaines activité je suis très bien.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S5Q03b": {
+          "texte": "Un statisticien ne se limite pas à entrainer un modèle. Il comprends ses données et se rassure qu'il a la bonne donnée avant de lancer un modèle. Il a assez de connaissance pour reconnaitre la bonne donnée. Il a très souvent des conclusion très pertinente.",
+          "qualite": "V_riche",
+          "interpretation": null
+        }
+      },
+      "n_reponses_valides": 16,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_005",
+      "id_original": "Yely",
+      "horodateur": "2026-03-03 00:30:17",
+      "scores_engagement": {
+        "global": 0.454,
+        "coherence": "coherent",
+        "orientation": 0
+      },
+      "ocean": {
+        "O": 1,
+        "C": 0.5,
+        "E": 1,
+        "A": 0.5,
+        "N": 0.5,
+        "confiance": 0.7,
+        "dominant": "Ouverture"
+      },
+      "profil_groupe": {
+        "dominant": "mediateur",
+        "mediateur": 1,
+        "analyste": 0,
+        "leader": 1,
+        "evitant": 0,
+        "confrontatif": 0
+      },
+      "classifications": {
+        "travail_style": "les_deux",
+        "travail_motivation": null,
+        "projet_choix": "interesant_1credit",
+        "projet_raisonnement": "vision_long_terme",
+        "methode_travail": null,
+        "comprehension_niveau": null,
+        "rapport_autorite": "autoritaire",
+        "frustration_score": 0
+      },
+      "competences": {
+        "domaines_aisance": null,
+        "vision_excellence": null,
+        "projet_datatech": null,
+        "technologies_mentionnees": null
+      },
+      "verbatims_cles": {},
+      "n_reponses_valides": 8,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_006",
+      "id_original": "DS475",
+      "horodateur": "2026-03-03 01:09:37",
+      "scores_engagement": {
+        "global": 0.658,
+        "coherence": "coherent",
+        "orientation": 1
+      },
+      "ocean": {
+        "O": 1,
+        "C": 1,
+        "E": 1,
+        "A": 0.5,
+        "N": 0.6,
+        "confiance": 1,
+        "dominant": "Ouverture"
+      },
+      "profil_groupe": {
+        "dominant": "evitant",
+        "mediateur": 0,
+        "analyste": 0,
+        "leader": 0,
+        "evitant": 1,
+        "confrontatif": 0
+      },
+      "classifications": {
+        "travail_style": "equipe",
+        "travail_motivation": null,
+        "projet_choix": "interesant_1credit",
+        "projet_raisonnement": "passion_passionnes",
+        "methode_travail": "regulier_progressif",
+        "comprehension_niveau": "oui_pratique",
+        "rapport_autorite": "autonome",
+        "frustration_score": 2
+      },
+      "competences": {
+        "domaines_aisance": "statistiques, economie, informatique_programmation, machine_learning",
+        "vision_excellence": "comprehension_donnees, intuition_imagination, rigueur",
+        "projet_datatech": "plateforme_ressources_academiques",
+        "technologies_mentionnees": "r, ia, application"
+      },
+      "verbatims_cles": {
+        "S2Q01": {
+          "texte": "J'aime les sport en général (football, tennis, basketball, etc); j'aime aussi la musique, la lecture, les animés et mangas et les nouvelles technologies.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S2Q02": {
+          "texte": "Je préfère travailler en équipe, car cela allège grandement le travail à faire, développe la communication et l'esprit d'équipe et permet de découvrir de nouvelles choses.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S2Q03": {
+          "texte": "Je choisirais un projet intéressant mais faiblement crédité. Je priorise en effet l'acquisition de nouvelles compétences solides qui m'aideront dans le futurs.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S3Q01": {
+          "texte": "D'habitude je laisse faire et j'attends pour voir si le conflit n'est que passager, car il faut le savoir : nombre de ces conflits créent de fortes amitiés.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S3Q02": {
+          "texte": "Je prends le temps de faire des recherches, je prends de l'avance. Si après avoir bien pris connaissance de la tâche à faire personne n'a toujours rien proposé, je prends les choses en main.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S3Q03": {
+          "texte": "Si la tâche est très lourde, j'opte pour la négociation. Sinon, je demande aux membres volontaires qu'on se répartissent sa tâche.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S3Q04": {
+          "texte": "Je préfère travailler sous la direction d’un responsable flexible. En effet, je pense que la meilleure façon de disposer du maximum des capacités des membres d'un groupe est que chacun est une certaine liberté de travail.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S4Q01": {
+          "texte": "Une application qui permet de mettre à disposition de toute l'école les anciens mémoires et rapport de stage des ainés. Ou encore, une application qui permet de mettre à la disposition de tous les étudiants les anciennes épreuves classées selon la classe la matière et l'année.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S4Q02": {
+          "texte": "Je propose qu'on aille dans un endroit nouveau, un peu exotique où on pourra faire de belles photos souvenir. ça peut être à la plage, piscine, restaurant, etc",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S4Q03": {
+          "texte": "Je commencerais par améliorer les infrastructures (bâtiments, bus, terrain de sport, etc) et à arranger le côté réseaux sociaux afin d'améliorer la visibilité de l'école au niveau national et international.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S5Q02": {
+          "texte": "Oui, cela ce vérifie lorsqu'on doit travailler sur les projets académiques. Je me sens capable dans ces cas d'utiliser ce que j'apprends en classe.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S5Q03a": {
+          "texte": "Je suis le plus à l'aise sur les matières informatiques (Machine learning, logiciels statistiques et programmation), et moyennement en économie.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S5Q03b": {
+          "texte": "Sa capacité à déceler, construire ou élaborer une problématique nouvelle dans un domaine nouveau pour lui et la rigueur qu'il met dans le traitement des données collectées.",
+          "qualite": "V_riche",
+          "interpretation": null
+        }
+      },
+      "n_reponses_valides": 16,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_007",
+      "id_original": "[ABEILLE]",
+      "horodateur": "2026-03-03 07:06:30",
+      "scores_engagement": {
+        "global": 0.63,
+        "coherence": "legèrement_contradictoire",
+        "orientation": 1
+      },
+      "ocean": {
+        "O": 1,
+        "C": 0.55,
+        "E": 0.5,
+        "A": 1,
+        "N": 0,
+        "confiance": 1,
+        "dominant": "Ouverture"
+      },
+      "profil_groupe": {
+        "dominant": "mediateur",
+        "mediateur": 1,
+        "analyste": 0,
+        "leader": 1,
+        "evitant": 1,
+        "confrontatif": 0
+      },
+      "classifications": {
+        "travail_style": "seul",
+        "travail_motivation": "autonomie",
+        "projet_choix": "interesant_1credit",
+        "projet_raisonnement": "vision_long_terme",
+        "methode_travail": "regulier_progressif",
+        "comprehension_niveau": "oui_pratique",
+        "rapport_autorite": "autonome",
+        "frustration_score": 2
+      },
+      "competences": {
+        "domaines_aisance": "statistiques, informatique_programmation",
+        "vision_excellence": "intuition_imagination",
+        "projet_datatech": "analyse_donnees_issea",
+        "technologies_mentionnees": "r, ia"
+      },
+      "verbatims_cles": {
+        "S3Q03": {
+          "texte": "Je l'ignore. Je n'ai pas le temps de gérer les humeurs des autres car moi aussi j'ai les problèmes",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S3Q04": {
+          "texte": "Flexible. Je n'aime pas travailler au rythme d'un autre mais au mien. Je rendrai néanmoins le travail demandé si l'échéance est convenable",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S4Q01": {
+          "texte": "Un projet sur la reconnaissance faciale des étudiants de l'ISSEA. Ou un projet sur la modélisation des amitiés à l'ISSEA.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S4Q04": {
+          "texte": "Améliorer les conditions d'apprentissage ( projecteur, rallonges, rideaux, tables bancs et SURTOUT climatisation). Les étudiants n'ont pas vraiment le temps de faire de vraies activités. Le confort est la priorité.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S5Q01": {
+          "texte": "Il va devoir serrer les dents[RIRE_FORT]. Et trouver un emplois de temps ou une méthode qui marche pour LUI et s'y tenir !",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S5Q02": {
+          "texte": "Oui. Je comprends les concepts de base et je suis capable de trouver l'application réel de ces que j'apprends. Bien-sûr je n'apprends pas tout notamment les matières qui ne m'intéresse pas du tout.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S5Q03a": {
+          "texte": "Statistique et outils numériques. Pour la statistique je comprends sa magie: faire parler des données et en tirer des conclusions fiables. Ce que j'ai beaucoup apprécié cette année c'est l'estimation et les tests: les soupçons créés par la statistique descriptive peuvent maintenant être confirmés ou infirmés avec une rigueur scientifique. Pour ce qui est des outils numériques, je pense qu'avec l'intelligence artificielle et de la détermination, je peux TOUT faire [RIRE] !",
+          "qualite": "V_riche",
+          "interpretation": null
+        }
+      },
+      "n_reponses_valides": 16,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_008",
+      "id_original": "Sabine",
+      "horodateur": "2026-03-03 07:48:43",
+      "scores_engagement": {
+        "global": 0.579,
+        "coherence": "legèrement_contradictoire",
+        "orientation": -1
+      },
+      "ocean": {
+        "O": 0.5,
+        "C": 1,
+        "E": 0.6,
+        "A": 0.5,
+        "N": 0.5,
+        "confiance": 1,
+        "dominant": "Conscienciosité"
+      },
+      "profil_groupe": {
+        "dominant": "leader",
+        "mediateur": 0,
+        "analyste": 0,
+        "leader": 2,
+        "evitant": 1,
+        "confrontatif": 0
+      },
+      "classifications": {
+        "travail_style": "seul",
+        "travail_motivation": "autonomie",
+        "projet_choix": "credite_15credits",
+        "projet_raisonnement": "pragmatisme_academique",
+        "methode_travail": "autodetermination",
+        "comprehension_niveau": "oui_pratique",
+        "rapport_autorite": "autonome",
+        "frustration_score": 1
+      },
+      "competences": {
+        "domaines_aisance": "informatique_programmation, mathematiques",
+        "vision_excellence": "non_classifie",
+        "projet_datatech": null,
+        "technologies_mentionnees": null
+      },
+      "verbatims_cles": {},
+      "n_reponses_valides": 14,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_009",
+      "id_original": "24082",
+      "horodateur": "2026-03-03 08:01:44",
+      "scores_engagement": {
+        "global": 0.596,
+        "coherence": "coherent",
+        "orientation": 0
+      },
+      "ocean": {
+        "O": 0.5,
+        "C": 1,
+        "E": 1,
+        "A": 0.5,
+        "N": 0.5,
+        "confiance": 1,
+        "dominant": "Conscienciosité"
+      },
+      "profil_groupe": {
+        "dominant": "mediateur",
+        "mediateur": 0,
+        "analyste": 0,
+        "leader": 0,
+        "evitant": 0,
+        "confrontatif": 0
+      },
+      "classifications": {
+        "travail_style": "equipe",
+        "travail_motivation": null,
+        "projet_choix": "interesant_1credit",
+        "projet_raisonnement": "vision_long_terme",
+        "methode_travail": "regulier_progressif",
+        "comprehension_niveau": "oui_pratique",
+        "rapport_autorite": "pragmatique",
+        "frustration_score": 2
+      },
+      "competences": {
+        "domaines_aisance": "statistiques, informatique_programmation",
+        "vision_excellence": "comprehension_donnees, analyse_interpretation",
+        "projet_datatech": null,
+        "technologies_mentionnees": null
+      },
+      "verbatims_cles": {
+        "S2Q02": {
+          "texte": "Je préfère travailler en équipe, on évolue toujours mieux quand on est nombreux . Mais une équipe d'au plus 5 personnes",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S4Q03": {
+          "texte": "La flexibilité trop de pression unitile, \nEssayez de copier ce que fais l'ENSEA d'Abidjan en terme d'ouverture pour les etudiant et d'activités extra académique",
+          "qualite": "V_riche",
+          "interpretation": null
+        }
+      },
+      "n_reponses_valides": 15,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_010",
+      "id_original": "Najb",
+      "horodateur": "2026-03-03 08:03:08",
+      "scores_engagement": {
+        "global": 0.616,
+        "coherence": "coherent",
+        "orientation": 0
+      },
+      "ocean": {
+        "O": 0.5,
+        "C": 1,
+        "E": 0,
+        "A": 0.5,
+        "N": 0.6,
+        "confiance": 1,
+        "dominant": "Conscienciosité"
+      },
+      "profil_groupe": {
+        "dominant": "evitant",
+        "mediateur": 0,
+        "analyste": 0,
+        "leader": 0,
+        "evitant": 3,
+        "confrontatif": 0
+      },
+      "classifications": {
+        "travail_style": "seul",
+        "travail_motivation": "autonomie",
+        "projet_choix": "ambigu",
+        "projet_raisonnement": null,
+        "methode_travail": "regulier_progressif",
+        "comprehension_niveau": "non_valider",
+        "rapport_autorite": "autoritaire",
+        "frustration_score": 1
+      },
+      "competences": {
+        "domaines_aisance": "economie, informatique_programmation",
+        "vision_excellence": "analyse_interpretation",
+        "projet_datatech": null,
+        "technologies_mentionnees": null
+      },
+      "verbatims_cles": {},
+      "n_reponses_valides": 15,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_011",
+      "id_original": "2026",
+      "horodateur": "2026-03-03 08:08:53",
+      "scores_engagement": {
+        "global": 0.621,
+        "coherence": "coherent",
+        "orientation": -1
+      },
+      "ocean": {
+        "O": 1,
+        "C": 1,
+        "E": 1,
+        "A": 0.5,
+        "N": 0.5,
+        "confiance": 1,
+        "dominant": "Ouverture"
+      },
+      "profil_groupe": {
+        "dominant": "analyste",
+        "mediateur": 0,
+        "analyste": 1,
+        "leader": 0,
+        "evitant": 1,
+        "confrontatif": 0
+      },
+      "classifications": {
+        "travail_style": "equipe",
+        "travail_motivation": null,
+        "projet_choix": "interesant_1credit",
+        "projet_raisonnement": "vision_long_terme",
+        "methode_travail": "regulier_progressif",
+        "comprehension_niveau": "oui_partiel",
+        "rapport_autorite": "autonome",
+        "frustration_score": 0
+      },
+      "competences": {
+        "domaines_aisance": "economie, informatique_programmation",
+        "vision_excellence": "non_classifie",
+        "projet_datatech": "ia_education",
+        "technologies_mentionnees": "r"
+      },
+      "verbatims_cles": {
+        "S4Q03": {
+          "texte": "Si j’ai le pouvoir j’installerai un wifi et je chercherai des accords avec les entreprises pour faciliter le stage des étudiants",
+          "qualite": "V_riche",
+          "interpretation": null
+        }
+      },
+      "n_reponses_valides": 16,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_012",
+      "id_original": "123",
+      "horodateur": "2026-03-03 08:12:54",
+      "scores_engagement": {
+        "global": 0.558,
+        "coherence": "coherent",
+        "orientation": 0
+      },
+      "ocean": {
+        "O": 1,
+        "C": 1,
+        "E": 1,
+        "A": 1,
+        "N": 1,
+        "confiance": 0.95,
+        "dominant": "Ouverture"
+      },
+      "profil_groupe": {
+        "dominant": "mediateur",
+        "mediateur": 1,
+        "analyste": 0,
+        "leader": 0,
+        "evitant": 0,
+        "confrontatif": 0
+      },
+      "classifications": {
+        "travail_style": "equipe",
+        "travail_motivation": null,
+        "projet_choix": "interesant_1credit",
+        "projet_raisonnement": "vision_long_terme",
+        "methode_travail": "regulier_progressif",
+        "comprehension_niveau": "oui_partiel",
+        "rapport_autorite": "autonome",
+        "frustration_score": 0
+      },
+      "competences": {
+        "domaines_aisance": "machine_learning",
+        "vision_excellence": null,
+        "projet_datatech": "infrastructure_services",
+        "technologies_mentionnees": "r"
+      },
+      "verbatims_cles": {},
+      "n_reponses_valides": 14,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_013",
+      "id_original": "Monster Kaido",
+      "horodateur": "2026-03-03 08:15:36",
+      "scores_engagement": {
+        "global": 0.602,
+        "coherence": "legèrement_contradictoire",
+        "orientation": 0
+      },
+      "ocean": {
+        "O": 1,
+        "C": 1,
+        "E": 0.5,
+        "A": 1,
+        "N": 0,
+        "confiance": 1,
+        "dominant": "Ouverture"
+      },
+      "profil_groupe": {
+        "dominant": "mediateur",
+        "mediateur": 1,
+        "analyste": 0,
+        "leader": 1,
+        "evitant": 0,
+        "confrontatif": 0
+      },
+      "classifications": {
+        "travail_style": "seul",
+        "travail_motivation": "autonomie",
+        "projet_choix": "interesant_1credit",
+        "projet_raisonnement": "vision_long_terme",
+        "methode_travail": "regulier_progressif",
+        "comprehension_niveau": "non_valider",
+        "rapport_autorite": "pragmatique",
+        "frustration_score": 1
+      },
+      "competences": {
+        "domaines_aisance": "economie, informatique_programmation",
+        "vision_excellence": "comprehension_donnees, vision_probleme",
+        "projet_datatech": null,
+        "technologies_mentionnees": null
+      },
+      "verbatims_cles": {
+        "S3Q04": {
+          "texte": "Pas d'avis prononcé. Dans le cas strict t'es obligé de travailler et c'est bien côté flexible si t'es pas motivé tu risques de Bâcler le taf",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S4Q03": {
+          "texte": "Mettre a disponibilités les infrastructures pour le confort et la bonne disposition des élèves (disponibilité de craie, bonne qualité de projecteurs, mise en place de WiFi et d'un réfectoire)",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S5Q02": {
+          "texte": "Dans le fond non, j'ai appris beaucoup de notions mais le rythme d'avancement ne me permet pas de les assimiler comme il se doit pour pouvoir en parler avec assurance et maîtrise",
+          "qualite": "V_riche",
+          "interpretation": null
+        }
+      },
+      "n_reponses_valides": 15,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_014",
+      "id_original": "MICHEL",
+      "horodateur": "2026-03-03 08:16:52",
+      "scores_engagement": {
+        "global": 0.617,
+        "coherence": "coherent",
+        "orientation": 0
+      },
+      "ocean": {
+        "O": 1,
+        "C": 1,
+        "E": 0.6,
+        "A": 0.5,
+        "N": 0.5,
+        "confiance": 1,
+        "dominant": "Ouverture"
+      },
+      "profil_groupe": {
+        "dominant": "leader",
+        "mediateur": 0,
+        "analyste": 0,
+        "leader": 1,
+        "evitant": 0,
+        "confrontatif": 0
+      },
+      "classifications": {
+        "travail_style": "equipe",
+        "travail_motivation": null,
+        "projet_choix": "interesant_1credit",
+        "projet_raisonnement": "passion_passionnes",
+        "methode_travail": "pragmatique_fax",
+        "comprehension_niveau": "oui_pratique",
+        "rapport_autorite": "autoritaire",
+        "frustration_score": 0
+      },
+      "competences": {
+        "domaines_aisance": "informatique_programmation, actuariat_finance",
+        "vision_excellence": "analyse_interpretation",
+        "projet_datatech": null,
+        "technologies_mentionnees": null
+      },
+      "verbatims_cles": {
+        "S2Q01": {
+          "texte": "Mes principaux centres d'intérêt en dehors des cours sont le sport automobile, avec une passion pour la Formule 1 et la MotoGP, ainsi que les sports de combat et collectifs, notamment le MMA et le basket-ball.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S2Q02": {
+          "texte": "Je préfère travailler en équipe, car la confrontation des idées et l'entraide permettent d'aboutir à un résultat plus riche et plus solide que ce que l'on pourrait produire individuellement.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S2Q03": {
+          "texte": "Je prioriserais le projet très intéressant mais faiblement crédité, car je considère que la motivation personnelle et le plaisir que l'on retire d'un travail sont des moteurs essentiels pour s'investir pleinement et produire un résultat de qualité. Un projet passionnant est également plus formateur sur le long terme qu'un projet suivi uniquement pour sa valeur académique.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S3Q01": {
+          "texte": "Lorsqu'un conflit apparaît dans un travail de groupe, je réagis en privilégiant d'abord l'écoute active pour comprendre le point de vue de chacun, puis je propose de recentrer la discussion sur l'objectif commun du projet afin de trouver une solution qui satisfait l'ensemble de l'équipe.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S5Q02": {
+          "texte": "Oui, je pense comprendre réellement ce que j'étudie au-delà des notes. À l'ISSEA, les disciplines comme les statistiques, l'actuariat, la finance et l'économie sont enseignées de manière à toujours relier la théorie à des cas pratiques et à des mises en situation concrètes, ce qui me permet de saisir la logique et la finalité des concepts plutôt que de les apprendre simplement pour les restituer lors des évaluations.",
+          "qualite": "V_riche",
+          "interpretation": null
+        }
+      },
+      "n_reponses_valides": 15,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_015",
+      "id_original": "M001_a",
+      "horodateur": "2026-03-03 08:26:57",
+      "scores_engagement": {
+        "global": 0.605,
+        "coherence": "coherent",
+        "orientation": 1
+      },
+      "ocean": {
+        "O": 0.6,
+        "C": 0.55,
+        "E": 0.333,
+        "A": 0.5,
+        "N": 0.6,
+        "confiance": 1,
+        "dominant": "Ouverture"
+      },
+      "profil_groupe": {
+        "dominant": "evitant",
+        "mediateur": 0,
+        "analyste": 0,
+        "leader": 0,
+        "evitant": 2,
+        "confrontatif": 0
+      },
+      "classifications": {
+        "travail_style": "seul",
+        "travail_motivation": "autonomie",
+        "projet_choix": "credite_15credits",
+        "projet_raisonnement": "pragmatisme_academique",
+        "methode_travail": "regulier_progressif",
+        "comprehension_niveau": "doute_imposteur",
+        "rapport_autorite": "autonome",
+        "frustration_score": 1
+      },
+      "competences": {
+        "domaines_aisance": "informatique_programmation",
+        "vision_excellence": "non_classifie",
+        "projet_datatech": null,
+        "technologies_mentionnees": null
+      },
+      "verbatims_cles": {
+        "S4Q04": {
+          "texte": "EPSI, EPSI et encore EPSI",
+          "qualite": "NR3_sarcasme",
+          "interpretation": "Priorité absolue: faire en sorte que la bourse EPSI arrive plus tôt"
+        },
+        "S5Q02": {
+          "texte": "Noho je veux juste valider",
+          "qualite": "NR3_sarcasme",
+          "interpretation": "Sarcasme/ironie détecté - annotation manuelle requise"
+        }
+      },
+      "n_reponses_valides": 15,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_016",
+      "id_original": "23036",
+      "horodateur": "2026-03-03 08:33:04",
+      "scores_engagement": {
+        "global": 0.61,
+        "coherence": "coherent",
+        "orientation": 0
+      },
+      "ocean": {
+        "O": 0.5,
+        "C": 1,
+        "E": 0.5,
+        "A": 0.5,
+        "N": 0.5,
+        "confiance": 1,
+        "dominant": "Conscienciosité"
+      },
+      "profil_groupe": {
+        "dominant": "mediateur",
+        "mediateur": 0,
+        "analyste": 0,
+        "leader": 0,
+        "evitant": 0,
+        "confrontatif": 0
+      },
+      "classifications": {
+        "travail_style": "les_deux",
+        "travail_motivation": null,
+        "projet_choix": "credite_15credits",
+        "projet_raisonnement": "pragmatisme_academique",
+        "methode_travail": "regulier_progressif",
+        "comprehension_niveau": "oui_partiel",
+        "rapport_autorite": "autonome",
+        "frustration_score": 0
+      },
+      "competences": {
+        "domaines_aisance": "non_specifie",
+        "vision_excellence": "non_classifie",
+        "projet_datatech": "ia_education",
+        "technologies_mentionnees": "r, ia"
+      },
+      "verbatims_cles": {
+        "S4Q04": {
+          "texte": "Je solliciterai des don, pour ouvrir une reprographie dans l'école, je mettrai une cagnotte pour l'aide santé, et je mettrai en place un comité de droits et des devoirs de l'étudiant.",
+          "qualite": "V_riche",
+          "interpretation": null
+        }
+      },
+      "n_reponses_valides": 16,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_017",
+      "id_original": "Rytgggy",
+      "horodateur": "2026-03-03 08:34:20",
+      "scores_engagement": {
+        "global": 0.531,
+        "coherence": "coherent",
+        "orientation": 1
+      },
+      "ocean": {
+        "O": 0.55,
+        "C": 1,
+        "E": 0.5,
+        "A": 0.5,
+        "N": 0.1,
+        "confiance": 0.95,
+        "dominant": "Conscienciosité"
+      },
+      "profil_groupe": {
+        "dominant": "evitant",
+        "mediateur": 0,
+        "analyste": 0,
+        "leader": 0,
+        "evitant": 1,
+        "confrontatif": 0
+      },
+      "classifications": {
+        "travail_style": "les_deux",
+        "travail_motivation": null,
+        "projet_choix": "credite_15credits",
+        "projet_raisonnement": "pragmatisme_academique",
+        "methode_travail": "regulier_progressif",
+        "comprehension_niveau": "oui_pratique",
+        "rapport_autorite": "pragmatique",
+        "frustration_score": 0
+      },
+      "competences": {
+        "domaines_aisance": "statistiques, economie, informatique_programmation",
+        "vision_excellence": null,
+        "projet_datatech": "competences_tech",
+        "technologies_mentionnees": "r, web, api"
+      },
+      "verbatims_cles": {},
+      "n_reponses_valides": 13,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_018",
+      "id_original": "DWFM",
+      "horodateur": "2026-03-03 08:35:54",
+      "scores_engagement": {
+        "global": 0.654,
+        "coherence": "coherent",
+        "orientation": -1
+      },
+      "ocean": {
+        "O": 0.5,
+        "C": 0.8,
+        "E": 0.5,
+        "A": 1,
+        "N": 0.5,
+        "confiance": 1,
+        "dominant": "Agréabilité"
+      },
+      "profil_groupe": {
+        "dominant": "mediateur",
+        "mediateur": 1,
+        "analyste": 0,
+        "leader": 0,
+        "evitant": 0,
+        "confrontatif": 0
+      },
+      "classifications": {
+        "travail_style": "contextuel",
+        "travail_motivation": null,
+        "projet_choix": "credite_15credits",
+        "projet_raisonnement": "pragmatisme_academique",
+        "methode_travail": "regulier_progressif",
+        "comprehension_niveau": "oui_partiel",
+        "rapport_autorite": "pragmatique",
+        "frustration_score": 1
+      },
+      "competences": {
+        "domaines_aisance": "statistiques, informatique_programmation",
+        "vision_excellence": "comprehension_donnees, adaptabilite_ia, communication_vulgarisation, vision_probleme",
+        "projet_datatech": "plateforme_ressources_academiques",
+        "technologies_mentionnees": "r, application, plateforme"
+      },
+      "verbatims_cles": {
+        "S3Q04": {
+          "texte": "J'aurais tendance à préférer travailler avec un chef plus flexible dans la mesure où je ne suis pas encore apte à supporter certains niveaux de pression de la part d'un chef très strict , j'aime également avoir des relations conviviales avec le chef",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S4Q01": {
+          "texte": "Projet portant sur la conception d'une application interactive sur un sujet précis (exemple : gestion des activités d'une entreprise ) et sur comment utiliser des outils innovants comme Github (plateforme utilisée par des développeurs pour collaborer sur des projets informatiques ) \nFormation sur de nouveaux logiciels d'analyse et de visualisation des données ,de Big Data et de cloud computing : exemple : power BI ,Eviews,Nvivo ,Spark ,Adobe Spark",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S4Q02": {
+          "texte": "Exemples de lieu : lieux de détente ( centres sportifs ) ,entreprises pour des journées portes ouvertes \nExemple d'activité : sport , immersion professionnelle , colloque ou Conférence",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S4Q03": {
+          "texte": "Développer des partenariats avec d'autres institutions (organismes internationaux , entreprises , Start Ups) pour faciliter l'insertion professionnelle des étudiants après leur formation ,l'obtention des stages académiques et l'élaboration de projets professionnels",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S4Q04": {
+          "texte": "Faciliter au maximum l'insertion professionnelle des étudiants à travers la diversification des partenariats ,des rencontres aînés -cadets pour la présentation des opportunités après la formation",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S5Q02": {
+          "texte": "Pour certaines matières je pense avoir une bonne compréhension du cours ,pour d'autres c'est un peu difficile vu le temps d'assimilation très court (pas assez de temps donné pour lire et comprendre ).",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S5Q03b": {
+          "texte": "La capacité d'une part à savoir identifier pour un problème donné la démarche statistique à adopter (choix des variables d'intérêt ,apurement des données , identification du modèle approprié ) et d'autre part sa capacité à communiquer et à présenter de manière simple ses résultats au grand public",
+          "qualite": "V_riche",
+          "interpretation": null
+        }
+      },
+      "n_reponses_valides": 16,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_019",
+      "id_original": "AJ_98",
+      "horodateur": "2026-03-03 08:44:18",
+      "scores_engagement": {
+        "global": 0.621,
+        "coherence": "legèrement_contradictoire",
+        "orientation": 0
+      },
+      "ocean": {
+        "O": 1,
+        "C": 1,
+        "E": 0,
+        "A": 0.5,
+        "N": 0.6,
+        "confiance": 1,
+        "dominant": "Ouverture"
+      },
+      "profil_groupe": {
+        "dominant": "evitant",
+        "mediateur": 0,
+        "analyste": 0,
+        "leader": 0,
+        "evitant": 1,
+        "confrontatif": 0
+      },
+      "classifications": {
+        "travail_style": "seul",
+        "travail_motivation": "efficacite",
+        "projet_choix": "interesant_1credit",
+        "projet_raisonnement": "vision_long_terme",
+        "methode_travail": "equilibriste_bien_etre",
+        "comprehension_niveau": "oui_pratique",
+        "rapport_autorite": "autoritaire",
+        "frustration_score": 0
+      },
+      "competences": {
+        "domaines_aisance": "economie, informatique_programmation, econometrie",
+        "vision_excellence": "comprehension_donnees, analyse_interpretation",
+        "projet_datatech": "analyse_donnees_issea",
+        "technologies_mentionnees": "r, ia"
+      },
+      "verbatims_cles": {},
+      "n_reponses_valides": 16,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_020",
+      "id_original": "7_a",
+      "horodateur": "2026-03-03 08:44:31",
+      "scores_engagement": {
+        "global": 0.608,
+        "coherence": "legèrement_contradictoire",
+        "orientation": 1
+      },
+      "ocean": {
+        "O": 1,
+        "C": 0.55,
+        "E": 0.333,
+        "A": 1,
+        "N": 0.5,
+        "confiance": 1,
+        "dominant": "Ouverture"
+      },
+      "profil_groupe": {
+        "dominant": "mediateur",
+        "mediateur": 1,
+        "analyste": 0,
+        "leader": 1,
+        "evitant": 0,
+        "confrontatif": 0
+      },
+      "classifications": {
+        "travail_style": "seul",
+        "travail_motivation": "autonomie",
+        "projet_choix": "ambigu",
+        "projet_raisonnement": null,
+        "methode_travail": "equilibriste_bien_etre",
+        "comprehension_niveau": "non_valider",
+        "rapport_autorite": "autonome",
+        "frustration_score": 2
+      },
+      "competences": {
+        "domaines_aisance": "informatique_programmation",
+        "vision_excellence": "adaptabilite_ia",
+        "projet_datatech": "plateforme_ressources_academiques",
+        "technologies_mentionnees": "r, web, ia, application"
+      },
+      "verbatims_cles": {
+        "S2Q02": {
+          "texte": "Seul parce que cela me permet d'être autonome et de ne pas dépendre des autres mais également de travailler en toute liberté",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S4Q01": {
+          "texte": "Une application web permettant de répertorier harmonieusement toutes les anciens sujets (fax) et mêmes les notes de cours de chaque classe et qui est accessible en ligne exclusivement pour les étudiants de l'ISSEA en demandant leur identité et leurs ID étudiant. L'accès en ligne permet",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S5Q01": {
+          "texte": "Garder toujours l'équilibre personnel en faisant du sport et se divertir de temps en temps, ainsi que discuter avec les autres",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S5Q03b": {
+          "texte": "La culture de l'excellence et l'integration des nouvelles technologies dans leurs professions pour booster la productivité et être en phase avec l'évolution technologique tels que L'I.A, R, Python, Docker, Git, Julia, Apache Spark, Mongodb, etc, au lieu des technologies archaïques tels que SPSS, CSPro, etc",
+          "qualite": "V_riche",
+          "interpretation": null
+        }
+      },
+      "n_reponses_valides": 15,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_021",
+      "id_original": "Ghost",
+      "horodateur": "2026-03-03 09:39:41",
+      "scores_engagement": {
+        "global": 0.62,
+        "coherence": "coherent",
+        "orientation": 0
+      },
+      "ocean": {
+        "O": 1,
+        "C": 1,
+        "E": 0.85,
+        "A": 0.5,
+        "N": 0.5,
+        "confiance": 0.95,
+        "dominant": "Ouverture"
+      },
+      "profil_groupe": {
+        "dominant": "leader",
+        "mediateur": 0,
+        "analyste": 0,
+        "leader": 2,
+        "evitant": 0,
+        "confrontatif": 0
+      },
+      "classifications": {
+        "travail_style": "contextuel",
+        "travail_motivation": null,
+        "projet_choix": "interesant_1credit",
+        "projet_raisonnement": "vision_long_terme",
+        "methode_travail": "equilibriste_bien_etre",
+        "comprehension_niveau": "oui_partiel",
+        "rapport_autorite": "autoritaire",
+        "frustration_score": 0
+      },
+      "competences": {
+        "domaines_aisance": null,
+        "vision_excellence": "non_classifie",
+        "projet_datatech": "plateforme_ressources_academiques",
+        "technologies_mentionnees": "r, ia, plateforme"
+      },
+      "verbatims_cles": {
+        "S2Q01": {
+          "texte": "Je m'intéresse beaucoup aux jeux vidéos et à la découverte de nouvelles technologies surtout sur l'IA. J'essaie d'apprendre deux trois trucs à l'occasion.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S2Q02": {
+          "texte": "Je préfère travailler seul, je trouve que je suis plus performant dans ces conditions et plus motivé. Toutefois, l'idée de travailler dans une équipe est bonne dans la mesure où le travail va vite et demande moins d'efforts (dans une équipe sérieuse bien sûr). Je dirais donc que ça dépend dee mes objectifs.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S3Q01": {
+          "texte": "Je m'éloigne du groupe et évite les problèmes, j'apporte ma contribution au travail et je m'arrête là. Mais bon si c'est moi le chef du groupe et que dois prendre une décision radicale pour la bonne avancée du travail, je n'hésiterais pas.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S3Q03": {
+          "texte": "Si son apport n'est pas indispensable je ne le gère tout simplement pas. Au cas contraire, je le raisonne et je fais en sorte qu'il s'implique.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S3Q04": {
+          "texte": "Les deux en même temps. J'estime qu'un responsable se doit d'être strict mais un peu relaxe de temps en temps, y a pas le feu.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S4Q01": {
+          "texte": "Un petit projet : Créer une plateforme bien qui pourrait recenser des documents (faxes) de tous les parcours, une sorte de bibliothèque de faxes. Et plus tard, pourquoi pas une IA qui pourrait automatiser la gestion de cette \"bibliothèque\".",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S4Q04": {
+          "texte": "La propriété serait de mettre en œuvre les stratégies nécessaires dans la préparation des étudiants aux examens pour qu'il n'y ait plus d'échoués.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S5Q01": {
+          "texte": "De bien répartir son temps de travail, de le respecter sérieusement et de toujours trouver un peu de temps pour s'amuser.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S5Q02": {
+          "texte": "Certaines matières je les valide tous simplement que je comprenne ou pas. Par contre, oui je comprends celles indispensables au métier même si la plupart du temps c'est de manière autodidacte.",
+          "qualite": "V_riche",
+          "interpretation": null
+        }
+      },
+      "n_reponses_valides": 15,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_022",
+      "id_original": "18093",
+      "horodateur": "2026-03-03 09:40:14",
+      "scores_engagement": {
+        "global": 0.623,
+        "coherence": "coherent",
+        "orientation": -1
+      },
+      "ocean": {
+        "O": 0.5,
+        "C": 1,
+        "E": 1,
+        "A": 1,
+        "N": 0.5,
+        "confiance": 1,
+        "dominant": "Conscienciosité"
+      },
+      "profil_groupe": {
+        "dominant": "mediateur",
+        "mediateur": 2,
+        "analyste": 0,
+        "leader": 0,
+        "evitant": 0,
+        "confrontatif": 0
+      },
+      "classifications": {
+        "travail_style": "les_deux",
+        "travail_motivation": null,
+        "projet_choix": "credite_15credits",
+        "projet_raisonnement": "pragmatisme_academique",
+        "methode_travail": "pragmatique_fax",
+        "comprehension_niveau": "oui_partiel",
+        "rapport_autorite": "autonome",
+        "frustration_score": 0
+      },
+      "competences": {
+        "domaines_aisance": "statistiques, informatique_programmation",
+        "vision_excellence": "non_classifie",
+        "projet_datatech": "ia_education",
+        "technologies_mentionnees": "r"
+      },
+      "verbatims_cles": {
+        "S4Q03": {
+          "texte": "Changer le Système d’évaluation des enseignants, privilégier les TDs ainsi que les cours lors de la proposition d’un examen",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S5Q02": {
+          "texte": "Naturellement, parfois les notes dans les matières mathématiques peuvent perturber l’état d’esprit des étudiants mais ce n’est pas mon cas, en tant que statisticien économiste, je comprends mon métier",
+          "qualite": "V_riche",
+          "interpretation": null
+        }
+      },
+      "n_reponses_valides": 16,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_023",
+      "id_original": "Q",
+      "horodateur": "2026-03-03 10:35:46",
+      "scores_engagement": {
+        "global": 0.582,
+        "coherence": "coherent",
+        "orientation": 1
+      },
+      "ocean": {
+        "O": 1,
+        "C": 1,
+        "E": 0.5,
+        "A": 0.5,
+        "N": 0.5,
+        "confiance": 0.95,
+        "dominant": "Ouverture"
+      },
+      "profil_groupe": {
+        "dominant": "analyste",
+        "mediateur": 0,
+        "analyste": 1,
+        "leader": 0,
+        "evitant": 0,
+        "confrontatif": 0
+      },
+      "classifications": {
+        "travail_style": "les_deux",
+        "travail_motivation": null,
+        "projet_choix": "credite_15credits",
+        "projet_raisonnement": "pragmatisme_academique",
+        "methode_travail": "regulier_progressif",
+        "comprehension_niveau": "oui_partiel",
+        "rapport_autorite": "autonome",
+        "frustration_score": 1
+      },
+      "competences": {
+        "domaines_aisance": "informatique_programmation",
+        "vision_excellence": null,
+        "projet_datatech": null,
+        "technologies_mentionnees": null
+      },
+      "verbatims_cles": {
+        "S2Q02": {
+          "texte": "Les deux mais en équipe c’est beaucoup plus quand j’ai déjà lu le cours.\nJe commence seul parce que ça me permet de voir mes limites.\nPuis en équipe quand j’en ai l’occasion car j’apprends aussi des autres.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S3Q01": {
+          "texte": "J’essaie de comprendre la raison du conflit. Si une des personnes du conflit a clairement raison j’essayerais de le faire comprendre à l’autre. Et si je le fais en vain je leur ferais comprendre qu’on peut pas tous être d'accord et qu’il faut avancer.",
+          "qualite": "V_riche",
+          "interpretation": null
+        }
+      },
+      "n_reponses_valides": 14,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_024",
+      "id_original": "MGM2K",
+      "horodateur": "2026-03-03 11:54:19",
+      "scores_engagement": {
+        "global": 0.614,
+        "coherence": "coherent",
+        "orientation": 0.5
+      },
+      "ocean": {
+        "O": 1,
+        "C": 1,
+        "E": 0.767,
+        "A": 0.5,
+        "N": 0.5,
+        "confiance": 1,
+        "dominant": "Ouverture"
+      },
+      "profil_groupe": {
+        "dominant": "leader",
+        "mediateur": 0,
+        "analyste": 0,
+        "leader": 1,
+        "evitant": 0,
+        "confrontatif": 0
+      },
+      "classifications": {
+        "travail_style": "contextuel",
+        "travail_motivation": null,
+        "projet_choix": "interesant_1credit",
+        "projet_raisonnement": "vision_long_terme",
+        "methode_travail": "pragmatique_fax",
+        "comprehension_niveau": "oui_pratique",
+        "rapport_autorite": "autonome",
+        "frustration_score": 2
+      },
+      "competences": {
+        "domaines_aisance": "informatique_programmation",
+        "vision_excellence": "comprehension_donnees",
+        "projet_datatech": "ia_education",
+        "technologies_mentionnees": "r"
+      },
+      "verbatims_cles": {
+        "S2Q02": {
+          "texte": "Je préfère seule en vrai. Je me sens parfois très frustrée en équipe ou pour d'autres cas, j'ai l'impression de perdre du temps",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S3Q03": {
+          "texte": "Je vais en sorte de le faire faire au moins une petite chose. Même s'il faut que je l'amadou. Généralement c'est ça",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S3Q04": {
+          "texte": "Flexible pour prendre les propositions. Et puis un travail serait encore meilleur s'il ya intégration et le génie de tous",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S5Q01": {
+          "texte": "Dans le meilleur des cas, un travail tous les jours et un programme stricte incluant des Moments de détente. \nDans le pire des cas, faxer, lire le cours et comprendre les fax",
+          "qualite": "V_riche",
+          "interpretation": null
+        }
+      },
+      "n_reponses_valides": 16,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_025",
+      "id_original": "16F2638",
+      "horodateur": "2026-03-03 13:02:54",
+      "scores_engagement": {
+        "global": 0.607,
+        "coherence": "coherent",
+        "orientation": 0
+      },
+      "ocean": {
+        "O": 0.5,
+        "C": 0.55,
+        "E": 1,
+        "A": 0.5,
+        "N": 0.5,
+        "confiance": 1,
+        "dominant": "Extraversion"
+      },
+      "profil_groupe": {
+        "dominant": "mediateur",
+        "mediateur": 0,
+        "analyste": 0,
+        "leader": 0,
+        "evitant": 0,
+        "confrontatif": 0
+      },
+      "classifications": {
+        "travail_style": "les_deux",
+        "travail_motivation": null,
+        "projet_choix": "interesant_1credit",
+        "projet_raisonnement": "vision_long_terme",
+        "methode_travail": "regulier_progressif",
+        "comprehension_niveau": "oui_partiel",
+        "rapport_autorite": "autoritaire",
+        "frustration_score": 2
+      },
+      "competences": {
+        "domaines_aisance": "informatique_programmation",
+        "vision_excellence": "comprehension_donnees",
+        "projet_datatech": null,
+        "technologies_mentionnees": null
+      },
+      "verbatims_cles": {
+        "S3Q03": {
+          "texte": "Ça peut être qu'il n'a pas aussi les capacités sur sa tâche donc on peut lui donner autre tâche",
+          "qualite": "V_riche",
+          "interpretation": null
+        }
+      },
+      "n_reponses_valides": 15,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_026",
+      "id_original": "#Nor",
+      "horodateur": "2026-03-03 13:32:33",
+      "scores_engagement": {
+        "global": 0.637,
+        "coherence": "coherent",
+        "orientation": -1
+      },
+      "ocean": {
+        "O": 1,
+        "C": 1,
+        "E": 0.767,
+        "A": 0.5,
+        "N": 0,
+        "confiance": 1,
+        "dominant": "Ouverture"
+      },
+      "profil_groupe": {
+        "dominant": "leader",
+        "mediateur": 0,
+        "analyste": 0,
+        "leader": 1,
+        "evitant": 0,
+        "confrontatif": 0
+      },
+      "classifications": {
+        "travail_style": "les_deux",
+        "travail_motivation": null,
+        "projet_choix": "interesant_1credit",
+        "projet_raisonnement": "vision_long_terme",
+        "methode_travail": "equilibriste_bien_etre",
+        "comprehension_niveau": "oui_pratique",
+        "rapport_autorite": "autonome",
+        "frustration_score": 0
+      },
+      "competences": {
+        "domaines_aisance": "economie, informatique_programmation, mathematiques, econometrie",
+        "vision_excellence": "comprehension_donnees, vision_probleme",
+        "projet_datatech": "competences_tech",
+        "technologies_mentionnees": "python"
+      },
+      "verbatims_cles": {},
+      "n_reponses_valides": 16,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_027",
+      "id_original": "111",
+      "horodateur": "2026-03-03 15:04:25",
+      "scores_engagement": {
+        "global": 0.604,
+        "coherence": "coherent",
+        "orientation": 1
+      },
+      "ocean": {
+        "O": 1,
+        "C": 1,
+        "E": 1,
+        "A": 0.5,
+        "N": 0,
+        "confiance": 1,
+        "dominant": "Ouverture"
+      },
+      "profil_groupe": {
+        "dominant": "leader",
+        "mediateur": 0,
+        "analyste": 0,
+        "leader": 1,
+        "evitant": 0,
+        "confrontatif": 1
+      },
+      "classifications": {
+        "travail_style": "equipe",
+        "travail_motivation": null,
+        "projet_choix": "credite_15credits",
+        "projet_raisonnement": "objectivisme",
+        "methode_travail": "regulier_progressif",
+        "comprehension_niveau": "oui_pratique",
+        "rapport_autorite": "autonome",
+        "frustration_score": 2
+      },
+      "competences": {
+        "domaines_aisance": "statistiques, informatique_programmation, machine_learning",
+        "vision_excellence": "non_classifie",
+        "projet_datatech": "analyse_donnees_issea",
+        "technologies_mentionnees": "r, ia"
+      },
+      "verbatims_cles": {
+        "S2Q03": {
+          "texte": "Le projet plus crédité, parce que je juge que dans la vie il faut savoir prendre en main les choses même sans motivation. Il faut savoir être objectif.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S3Q04": {
+          "texte": "Un responsable flexible parce que je priorise le côté dans tous mes rapports. Je déteste être traité comme une machine comme je n’aime pas traiter les autres comme des machines.",
+          "qualite": "V_riche",
+          "interpretation": null
+        }
+      },
+      "n_reponses_valides": 16,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_028",
+      "id_original": "Comment nous on choisit un identifiant ? Cest seriueux ca ?",
+      "horodateur": "2026-03-03 15:10:34",
+      "scores_engagement": {
+        "global": 0.544,
+        "coherence": "coherent",
+        "orientation": 0
+      },
+      "ocean": {
+        "O": 1,
+        "C": 1,
+        "E": 0.1,
+        "A": 0.5,
+        "N": 0.5,
+        "confiance": 1,
+        "dominant": "Ouverture"
+      },
+      "profil_groupe": {
+        "dominant": "leader",
+        "mediateur": 0,
+        "analyste": 0,
+        "leader": 1,
+        "evitant": 1,
+        "confrontatif": 0
+      },
+      "classifications": {
+        "travail_style": "seul",
+        "travail_motivation": "autonomie",
+        "projet_choix": "interesant_1credit",
+        "projet_raisonnement": "vision_long_terme",
+        "methode_travail": "autodetermination",
+        "comprehension_niveau": "oui_partiel",
+        "rapport_autorite": "autoritaire",
+        "frustration_score": 0
+      },
+      "competences": {
+        "domaines_aisance": "economie",
+        "vision_excellence": "non_classifie",
+        "projet_datatech": null,
+        "technologies_mentionnees": null
+      },
+      "verbatims_cles": {},
+      "n_reponses_valides": 13,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_029",
+      "id_original": "7_b",
+      "horodateur": "2026-03-03 15:41:34",
+      "scores_engagement": {
+        "global": 0.628,
+        "coherence": "legèrement_contradictoire",
+        "orientation": -1
+      },
+      "ocean": {
+        "O": 0.5,
+        "C": 0.05,
+        "E": 0.5,
+        "A": 1,
+        "N": 0.5,
+        "confiance": 1,
+        "dominant": "Agréabilité"
+      },
+      "profil_groupe": {
+        "dominant": "mediateur",
+        "mediateur": 1,
+        "analyste": 0,
+        "leader": 1,
+        "evitant": 0,
+        "confrontatif": 0
+      },
+      "classifications": {
+        "travail_style": "seul",
+        "travail_motivation": "autonomie",
+        "projet_choix": "credite_15credits",
+        "projet_raisonnement": "pragmatisme_academique",
+        "methode_travail": "equilibriste_bien_etre",
+        "comprehension_niveau": "oui_pratique",
+        "rapport_autorite": "autoritaire",
+        "frustration_score": 1
+      },
+      "competences": {
+        "domaines_aisance": "economie, mathematiques",
+        "vision_excellence": "rigueur",
+        "projet_datatech": "plateforme_ressources_academiques",
+        "technologies_mentionnees": "r, ia, application"
+      },
+      "verbatims_cles": {
+        "S2Q03": {
+          "texte": "Plus crédité. Car au final, le plus crédité, malgré son manque de motivation, a une motivation indirecte : ça comptera plus dans la moyenne",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S4Q01": {
+          "texte": "Une application qui pourrait montrer la progression de chaque cours dans chaque classe et afficher aussi la date éventuelle de l'interrogation de la matière en fonction des années précédentes. Celà permettra un suivi global des matières par les étudiants, car parfois on n'oublie et on est surpris par le volume du cours.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S4Q02": {
+          "texte": "N'importe quel lieu et activités me conviendraient à condition que les dites activités demandent la participation active et simultané des participants (pas de chacun sur son téléphone ou de ceux ayant la tête dans les nuages)",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S4Q03": {
+          "texte": "Je mettra sur place un lieu où on peut apprendre n'importe quand et à n'importe quel moment, avec wifi et des livres. Une sorte de bibliothèque...",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S4Q04": {
+          "texte": "Je pense que le problème principal de la plupart des camarades est de pouvoir valider sans trop de stress, pour ce faire, je mettrai en place des groupes d'aînés qui s'en sortent afin de périodiquement travailler avec des cadets, pour que de 1, on évite l'accumulation des cours et de 2, on évite le travail inutile grâce à l'expérience des aînés. Les aînés auront bien sûr une motivation",
+          "qualite": "V_riche",
+          "interpretation": null
+        }
+      },
+      "n_reponses_valides": 16,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_030",
+      "id_original": "A12B34",
+      "horodateur": "2026-03-03 15:49:16",
+      "scores_engagement": {
+        "global": 0.633,
+        "coherence": "coherent",
+        "orientation": 0
+      },
+      "ocean": {
+        "O": 1,
+        "C": 1,
+        "E": 0.75,
+        "A": 1,
+        "N": 0.5,
+        "confiance": 1,
+        "dominant": "Ouverture"
+      },
+      "profil_groupe": {
+        "dominant": "mediateur",
+        "mediateur": 1,
+        "analyste": 0,
+        "leader": 1,
+        "evitant": 0,
+        "confrontatif": 0
+      },
+      "classifications": {
+        "travail_style": "les_deux",
+        "travail_motivation": null,
+        "projet_choix": "interesant_1credit",
+        "projet_raisonnement": "vision_long_terme",
+        "methode_travail": "equilibriste_bien_etre",
+        "comprehension_niveau": "oui_pratique",
+        "rapport_autorite": "autonome",
+        "frustration_score": 2
+      },
+      "competences": {
+        "domaines_aisance": "informatique_programmation, mathematiques",
+        "vision_excellence": "adaptabilite_ia",
+        "projet_datatech": "ia_education",
+        "technologies_mentionnees": "r, ia"
+      },
+      "verbatims_cles": {
+        "S2Q02": {
+          "texte": "En équipe par moment car avec la multitude, il y'a plusieurs idées. Il y'a néanmoins des situations où j'aime travailler seule car cela me permet de mieux traiter mes lacunes",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S2Q03": {
+          "texte": "Je prioriserai le projet intéressant mais faiblement crédité. Car, plus le projet est intéressant, plus il permet d'apprendre de nouvelles notions",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S3Q03": {
+          "texte": "Dans le cas où la non implication n'est pas justifiée, je lui mets la pression pour qu'il se mette au travail",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S3Q04": {
+          "texte": "Je préfère les responsables flexibles parce qu'en dehors du travail de groupe, il y'a aussi le savoir vivre en société.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S4Q03": {
+          "texte": "En priorité, j'allègerais un peu les programmes. J'ai l'impression qu'on touche à beaucoup de choses sans vraiment approfondir certaines que je trouve pourtant importantes",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S4Q04": {
+          "texte": "Travailler pour que les étudiants se sentent à l'aise d'appartenir à l'ISSEA en les aidant par exemple à participer à la vie de la communauté estudiantine. Travailler à une bonne communication étudiants - administration",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S5Q01": {
+          "texte": "Bien s'organiser , bien gérer le temps\nÉquilibrer entre travail et repos car un cerveau reposé peut mieux restituer les connaissances",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S5Q02": {
+          "texte": "Oui je comprends certaines notions d'autres pas encore. Celles que je comprends sont celles pour lesquelles je cherche leur utilité dans la vie réelle",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S5Q03b": {
+          "texte": "Avec l'émergence de l'IA, je crois que la distinction sera au niveau de la capacité à intégrer l'IA dans la resolution des problèmes",
+          "qualite": "V_riche",
+          "interpretation": null
+        }
+      },
+      "n_reponses_valides": 16,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_031",
+      "id_original": "BZ11",
+      "horodateur": "2026-03-03 15:51:39",
+      "scores_engagement": {
+        "global": 0.534,
+        "coherence": "legèrement_contradictoire",
+        "orientation": 0
+      },
+      "ocean": {
+        "O": 1,
+        "C": 0,
+        "E": 0.5,
+        "A": 1,
+        "N": 0,
+        "confiance": 0.95,
+        "dominant": "Ouverture"
+      },
+      "profil_groupe": {
+        "dominant": "mediateur",
+        "mediateur": 1,
+        "analyste": 1,
+        "leader": 1,
+        "evitant": 1,
+        "confrontatif": 0
+      },
+      "classifications": {
+        "travail_style": "seul",
+        "travail_motivation": "protection_sociale",
+        "projet_choix": "interesant_1credit",
+        "projet_raisonnement": "passion_passionnes",
+        "methode_travail": "pragmatique_fax",
+        "comprehension_niveau": "oui_pratique",
+        "rapport_autorite": "autonome",
+        "frustration_score": 2
+      },
+      "competences": {
+        "domaines_aisance": "informatique_programmation, machine_learning",
+        "vision_excellence": null,
+        "projet_datatech": null,
+        "technologies_mentionnees": null
+      },
+      "verbatims_cles": {},
+      "n_reponses_valides": 13,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_032",
+      "id_original": "Identifiant personnel",
+      "horodateur": "2026-03-03 16:38:34",
+      "scores_engagement": {
+        "global": 0.563,
+        "coherence": "coherent",
+        "orientation": 0
+      },
+      "ocean": {
+        "O": 0.5,
+        "C": 0.6,
+        "E": 1,
+        "A": 0.5,
+        "N": 0.1,
+        "confiance": 0.95,
+        "dominant": "Extraversion"
+      },
+      "profil_groupe": {
+        "dominant": "evitant",
+        "mediateur": 0,
+        "analyste": 0,
+        "leader": 0,
+        "evitant": 1,
+        "confrontatif": 0
+      },
+      "classifications": {
+        "travail_style": "equipe",
+        "travail_motivation": null,
+        "projet_choix": "ambigu",
+        "projet_raisonnement": null,
+        "methode_travail": "regulier_progressif",
+        "comprehension_niveau": "oui_partiel",
+        "rapport_autorite": "autonome",
+        "frustration_score": 1
+      },
+      "competences": {
+        "domaines_aisance": null,
+        "vision_excellence": "non_classifie",
+        "projet_datatech": "analyse_donnees_issea",
+        "technologies_mentionnees": "r, ia, dashboard"
+      },
+      "verbatims_cles": {
+        "S5Q03b": {
+          "texte": "Un excellent statisticien n'a pas peur de la difficulté et trouve toujours des moyens pour s'en sortir dans les problèmes qui lui sont soumis.",
+          "qualite": "V_riche",
+          "interpretation": null
+        }
+      },
+      "n_reponses_valides": 14,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_033",
+      "id_original": "Ax",
+      "horodateur": "2026-03-03 19:50:28",
+      "scores_engagement": {
+        "global": 0.609,
+        "coherence": "coherent",
+        "orientation": 0.33
+      },
+      "ocean": {
+        "O": 1,
+        "C": 0.55,
+        "E": 0.333,
+        "A": 0.5,
+        "N": 0.5,
+        "confiance": 1,
+        "dominant": "Ouverture"
+      },
+      "profil_groupe": {
+        "dominant": "analyste",
+        "mediateur": 0,
+        "analyste": 1,
+        "leader": 1,
+        "evitant": 1,
+        "confrontatif": 0
+      },
+      "classifications": {
+        "travail_style": "seul",
+        "travail_motivation": "autonomie",
+        "projet_choix": "interesant_1credit",
+        "projet_raisonnement": "vision_long_terme",
+        "methode_travail": "regulier_progressif",
+        "comprehension_niveau": "oui_pratique",
+        "rapport_autorite": "autoritaire",
+        "frustration_score": 0
+      },
+      "competences": {
+        "domaines_aisance": "statistiques, informatique_programmation, mathematiques",
+        "vision_excellence": "comprehension_donnees, analyse_interpretation",
+        "projet_datatech": "plateforme_ressources_academiques",
+        "technologies_mentionnees": "r"
+      },
+      "verbatims_cles": {
+        "S3Q01": {
+          "texte": "Généralement, j’essaye de trouver un terrain d’entente ou d’analyser et de voir celui qui a raison afin de faire avancer le projet.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S4Q01": {
+          "texte": "La création d’une bibliothèque numérique en ligne ou l’on reporté les sujets ,les fiches, les tutoriels, les cours et les logiciels.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S5Q01": {
+          "texte": "Il faudrait essayer d’organiser dès le premier jour ses heures d’apprentissage de loisirs et privilégier la révision au jour le jour",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S5Q03b": {
+          "texte": "Ce qui distingue les deux qu’un excellent data scientist maîtrise la théorie et est capable de comprendre et interpréter très bien les données et les résultats",
+          "qualite": "V_riche",
+          "interpretation": null
+        }
+      },
+      "n_reponses_valides": 16,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_034",
+      "id_original": "271997",
+      "horodateur": "2026-03-03 21:51:54",
+      "scores_engagement": {
+        "global": 0.547,
+        "coherence": "legèrement_contradictoire",
+        "orientation": 0
+      },
+      "ocean": {
+        "O": 1,
+        "C": 0.5,
+        "E": 0.6,
+        "A": 0.5,
+        "N": 0.5,
+        "confiance": 1,
+        "dominant": "Ouverture"
+      },
+      "profil_groupe": {
+        "dominant": "leader",
+        "mediateur": 0,
+        "analyste": 0,
+        "leader": 1,
+        "evitant": 1,
+        "confrontatif": 0
+      },
+      "classifications": {
+        "travail_style": "seul",
+        "travail_motivation": "autonomie",
+        "projet_choix": "ambigu",
+        "projet_raisonnement": null,
+        "methode_travail": "regulier_progressif",
+        "comprehension_niveau": "oui_partiel",
+        "rapport_autorite": "autonome",
+        "frustration_score": 1
+      },
+      "competences": {
+        "domaines_aisance": "statistiques, economie",
+        "vision_excellence": "analyse_interpretation, communication_vulgarisation",
+        "projet_datatech": null,
+        "technologies_mentionnees": null
+      },
+      "verbatims_cles": {},
+      "n_reponses_valides": 14,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_035",
+      "id_original": "M001_b",
+      "horodateur": "2026-03-03 22:18:26",
+      "scores_engagement": {
+        "global": 0.643,
+        "coherence": "coherent",
+        "orientation": 1
+      },
+      "ocean": {
+        "O": 1,
+        "C": 1,
+        "E": 0.5,
+        "A": 0.5,
+        "N": 0.5,
+        "confiance": 1,
+        "dominant": "Ouverture"
+      },
+      "profil_groupe": {
+        "dominant": "analyste",
+        "mediateur": 0,
+        "analyste": 1,
+        "leader": 0,
+        "evitant": 0,
+        "confrontatif": 0
+      },
+      "classifications": {
+        "travail_style": "les_deux",
+        "travail_motivation": null,
+        "projet_choix": "interesant_1credit",
+        "projet_raisonnement": "vision_long_terme",
+        "methode_travail": "regulier_progressif",
+        "comprehension_niveau": "oui_partiel",
+        "rapport_autorite": "autonome",
+        "frustration_score": 2
+      },
+      "competences": {
+        "domaines_aisance": "informatique_programmation",
+        "vision_excellence": "non_classifie",
+        "projet_datatech": "plateforme_ressources_academiques",
+        "technologies_mentionnees": "application"
+      },
+      "verbatims_cles": {},
+      "n_reponses_valides": 16,
+      "n_questions_total": 16
+    },
+    {
+      "id_technique": "ID_036",
+      "id_original": "A",
+      "horodateur": "2026-03-03 22:18:47",
+      "scores_engagement": {
+        "global": 0.62,
+        "coherence": "coherent",
+        "orientation": 0
+      },
+      "ocean": {
+        "O": 1,
+        "C": 0.717,
+        "E": 0.5,
+        "A": 0.5,
+        "N": 0.1,
+        "confiance": 1,
+        "dominant": "Ouverture"
+      },
+      "profil_groupe": {
+        "dominant": "mediateur",
+        "mediateur": 1,
+        "analyste": 0,
+        "leader": 1,
+        "evitant": 1,
+        "confrontatif": 1
+      },
+      "classifications": {
+        "travail_style": "equipe",
+        "travail_motivation": null,
+        "projet_choix": "interesant_1credit",
+        "projet_raisonnement": "vision_long_terme",
+        "methode_travail": "regulier_progressif",
+        "comprehension_niveau": "oui_pratique",
+        "rapport_autorite": "autoritaire",
+        "frustration_score": 3
+      },
+      "competences": {
+        "domaines_aisance": "informatique_programmation",
+        "vision_excellence": "non_classifie",
+        "projet_datatech": "competences_tech",
+        "technologies_mentionnees": "r"
+      },
+      "verbatims_cles": {
+        "S3Q01": {
+          "texte": "J'essaie de prendre le dessus et calmer la situation en mettant chacun à sa place. Pas de façon douce, mais de façon imposante.",
+          "qualite": "V_riche",
+          "interpretation": null
+        },
+        "S5Q02": {
+          "texte": "Oui oui, je m'engage à bie comprendre parceque c'est le plus important pour aspirer à être un bon Statisticien",
+          "qualite": "V_riche",
+          "interpretation": null
+        }
+      },
+      "n_reponses_valides": 16,
+      "n_questions_total": 16
+    }
+  ]
+}
