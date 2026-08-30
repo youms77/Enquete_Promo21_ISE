@@ -25,15 +25,19 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 20
-          cache: "npm"
 
-      - name: Installer les dépendances
-        # `npm ci` refuse d'installer une dependance absente du verrou. Or
-        # package-lock.json a ete genere sous Windows : il ne contient pas le
-        # binaire Linux de rollup (@rollup/rollup-linux-x64-gnu), que le
-        # runner Ubuntu reclame. `npm install` resout les dependances propres
-        # a la plateforme courante et ajoute ce binaire.
-        run: npm install --no-audit --no-fund
+      - name: Installer les dependances
+        # Le package-lock.json du depot a ete produit sur une machine Windows,
+        # avec Bun dans la boucle : il ne reference aucune des variantes Linux
+        # des binaires natifs, a commencer par @rollup/rollup-linux-x64-gnu que
+        # Vite reclame ici. Ni `npm ci`, ni `npm install` ne peuvent ajouter une
+        # dependance absente du verrou. On regenere donc la resolution pour la
+        # plateforme du runner. A refaire proprement un jour : regenerer le
+        # verrou en local et le committer, pour retrouver des builds identiques
+        # d'une execution a l'autre.
+        run: |
+          rm -f package-lock.json
+          npm install --no-audit --no-fund
 
       - name: Construire le site (npm run build)
         run: npm run build
