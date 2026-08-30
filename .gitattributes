@@ -1,0 +1,5 @@
+# Fins de ligne Unix pour tout ce qui doit rester exécutable côté Linux
+*.sh text eol=lf
+*.R text eol=lf
+Dockerfile text eol=lf
+*.yml text eol=lf
