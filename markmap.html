@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Enquête Promo 21 ISE, carte mentale</title>
+<style>
+  * { margin: 0; padding: 0; }
+  html {
+    font-family: ui-sans-serif, system-ui, sans-serif, 'Segoe UI Emoji', 'Noto Color Emoji';
+  }
+  .markmap { display: block; width: 100vw; height: 100vh; }
+  .markmap > svg { width: 100%; height: 100%; }
+  @media (prefers-color-scheme: dark) {
+    html { background: #27272a; color: #fff; }
+  }
+</style>
+</head>
+<body>
+
+<!--
+  La carte est écrite en Markdown ci-dessous, et markmap-autoloader la
+  transforme dans le navigateur : on corrige du texte, pas un arbre JSON.
+  Le fichier s'ouvre par double-clic, sans serveur, mais il a besoin d'une
+  connexion, d3 et markmap étant chargés depuis jsdelivr.
+-->
+<div class="markmap">
+<script type="text/template">
+---
+markmap:
+  colorFreezeLevel: 2
+  initialExpandLevel: 2
+  maxWidth: 340
+---
+
+# Enquête Promo 21 ISE
+
+## Présentation
+
+### Ce que c'est
+- Dashboard d'analyse d'un questionnaire d'opinions
+- Soumis à la 21e promotion d'ISE de l'ISSEA, Yaoundé
+- Réponses ouvertes traitées par NLP, pas seulement comptées
+- Interface en français, README en anglais
+
+### État au 30 août 2026
+- Les huit pages sont livrées et vérifiées en ligne
+- [Démo publique](https://youms77.github.io/Enquete_Promo21_ISE/)
+- Aucun backend : tout est précalculé et embarqué
+
+### Auteur
+- Joël Youmbi Billong, ISE 4e année à l'ISSEA
+- Président du Club DataTech
+- Licence MIT
+
+## Le problème traité
+
+### Ce qui tue une enquête étudiante
+- Les réponses ouvertes sont trop longues à coder à la main, donc abandonnées
+- Les réponses fermées finissent en diaporama de barres que personne ne rouvre
+
+### Le parti pris inverse
+- Les 16 questions passent par le NLP, ouvertes comprises
+- Le résultat se navigue au lieu de se feuilleter
+- Il répond à des questions qu'un tri croisé ne sait pas poser
+
+## L'enquête
+
+### Population
+- 21e promotion d'ISE, ISSEA Yaoundé
+- 36 répondants
+- 93,2 % de taux de réponse global
+- Collecte du 3 février au 3 mars 2026
+
+### Cinq sections, seize questions
+- **S1 Identité** : identifiant auto-choisi
+- **S2 Manière de travailler** : centres d'intérêt, seul ou en équipe, intérêt contre crédits
+- **S3 Comportement en groupe** : conflits, absence d'initiative, passager clandestin, autorité
+- **S4 École et club** : idée de projet DataTech, sortie de semestre, améliorer l'école, priorité du président
+- **S5 Compétences et avenir** : conseil au filleul, compréhension réelle, domaines d'aisance, vision de l'excellence
+
+## Le pipeline NLP
+
+### Il tourne une fois, hors ligne
+- Produit 12 fichiers JSON et 1 CSV
+- Journal dans `src/data/pipeline_log.json`
+- Aucun serveur au moment de la consultation
+
+### Extraction des thèmes
+- Classification zero-shot, `facebook/bart-large-mnli`
+- `multi_label=True`
+- Traduction automatique du français vers l'anglais
+- De 15 à 20 thèmes par section
+- La confiance moyenne du modèle est conservée ET affichée
+
+### Scores Big Five
+- Sortie d'un classifieur transformeur
+- Renormalisation par trait sur la promotion
+- Confiance et nombre de réponses valides conservés
+- Valeurs brutes et renormalisées toutes deux livrées
+
+### Mesures dérivées
+- Score d'engagement dans [0, 1]
+- Classes de qualité des réponses
+- Sentiment et marqueurs de sarcasme
+- Corrélations de Spearman
+
+### Replis assumés
+- Les synthèses par question viennent de gabarits, pas d'un LLM
+- Une partie du travail thématique est retombée sur TF-IDF et k-moyennes
+- Cause unique : le pipeline a tourné sans accès réseau
+
+## Les huit pages
+
+### Accueil
+- Accroche et trois indicateurs
+- Liens vers les sept facettes
+- Présentation du club
+
+### Portrait
+- Quatre indicateurs animés
+- Radar OCEAN agrégé
+- Carte de chaleur des 36 personnalités
+- Distribution de l'engagement
+
+### Par question
+- Sélecteur de question
+- Nuage de mots
+- Distribution de qualité et de sentiment
+- Verbatims par catégorie
+
+### Par thème
+- Sélecteur de bloc
+- Bulles de thèmes, taille proportionnelle
+- Réseau sémantique de co-occurrences
+- La confiance BART expliquée au lecteur
+
+### Profils individuels
+- Filtres : recherche et profil de groupe
+- 36 fiches avec mini-barres OCEAN
+- Tiroir de détail par répondant
+
+### Analyses croisées
+- Cinq onglets de croisement
+- Nuages de points colorés par profil
+- Tableaux de contingence
+- Matrice de corrélation de Spearman
+
+### La voix de la promo
+- Citations marquantes
+- Sarcasme annoté et interprété
+- Doléances sur l'école
+- Conseils aux filleuls
+
+### ADN du club
+- Projets DataTech proposés
+- Technologies citées
+- Radar des compétences de la promotion
+- Vision déclarée face à la demande du marché
+- Points forts et angles morts
+
+## Garde-fous méthodologiques
+
+### Statistique
+- n = 36 : tout est descriptif, rien ne se généralise
+- Plusieurs cases des tris croisés sont très peu remplies
+
+### Méthodologique
+- Une personnalité inférée d'un texte n'est PAS une mesure psychométrique
+- Le zero-shot sur du texte traduit empile deux sources d'erreur
+- Les scores sont affichés avec leur confiance, exprès
+
+## Données et confidentialité
+
+### Ce qui est publié, tel quel
+- L'identifiant auto-choisi par chaque répondant
+- L'horodatage de la réponse
+- Les verbatims, critiques sur l'école comprises
+
+### Ce que cela implique
+- Ni nom, ni courriel, ni matricule n'ont été DEMANDÉS
+- Mais certains identifiants choisis sont des prénoms
+- D'autres ressemblent à des matricules
+- Dans une promotion de 36 personnes qui se connaissent, c'est réidentifiable
+
+### L'engagement pris
+- Retrait ou remplacement d'un identifiant sur simple demande
+- Sans justification à fournir
+
+## Déploiement
+
+### Hébergement
+- GitHub Pages, construit par GitHub Actions à chaque poussée sur `main`
+- `base` de Vite à `/Enquete_Promo21_ISE/`, à la construction seulement
+- [Site en ligne](https://youms77.github.io/Enquete_Promo21_ISE/)
+
+### Choix techniques qui le rendent possible
+- `HashRouter` : Pages est un serveur de fichiers, sans réécriture d'URL
+- Sans lui, rafraîchir une page interne renverrait une 404
+- Données embarquées dans le bundle : aucun service à maintenir
+
+### Socle
+- React 18, TypeScript, Vite 5
+- Tailwind et shadcn/ui
+- Recharts, Framer Motion
+
+## Références
+
+- [README du dépôt](README.md)
+- [Diagramme de composants](docs/architecture.mmd)
+- [Notes d'analyse complémentaires](docs/Informations_supplémentaires.md)
+- [Journal du pipeline](src/data/pipeline_log.json)
+</script>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/markmap-autoloader@0.18"></script>
+</body>
+</html>

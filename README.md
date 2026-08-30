@@ -140,9 +140,13 @@ src/
   hooks/          useDashboardData, the single data-loading hook
   types/          TypeScript shapes for every data file
 docs/
-  mindmap.md      markmap view of the whole project
   architecture.mmd  Mermaid component diagram
+markmap.html      self-contained mind map of the whole project
 ```
+
+[`markmap.html`](markmap.html) opens by double-click and lays out the survey, the NLP
+pipeline, the eight pages, the privacy position and the deployment chain on one page. It
+is written in French and needs a connection, since d3 and markmap load from a CDN.
 
 ## Author
 
