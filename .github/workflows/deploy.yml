@@ -28,7 +28,12 @@ jobs:
           cache: "npm"
 
       - name: Installer les dépendances
-        run: npm ci
+        # `npm ci` refuse d'installer une dependance absente du verrou. Or
+        # package-lock.json a ete genere sous Windows : il ne contient pas le
+        # binaire Linux de rollup (@rollup/rollup-linux-x64-gnu), que le
+        # runner Ubuntu reclame. `npm install` resout les dependances propres
+        # a la plateforme courante et ajoute ce binaire.
+        run: npm install --no-audit --no-fund
 
       - name: Construire le site (npm run build)
         run: npm run build
