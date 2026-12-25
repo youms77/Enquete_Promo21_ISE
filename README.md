@@ -1,3 +1,5 @@
+[Version française](README.fr.md)
+
 # ISE Class of 21 &middot; Data Science Club Dashboard
 
 **What a class of 36 statistics students actually thinks about their school, their
