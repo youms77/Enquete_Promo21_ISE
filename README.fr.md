@@ -1,11 +1,25 @@
 [English version](README.md)
 
-# Portrait d'une promotion d'ingénieurs statisticiens économistes
+# Portrait de la 21e promotion d'ingénieurs statisticiens économistes de l'ISSEA
 
-Que pensent réellement les élèves d'une promotion de leur école, de leurs camarades et de leur avenir ? Le tableau de bord exploite un questionnaire soumis à la 21e promotion des Ingénieurs Statisticiens Économistes de l'ISSEA, qui compte 36 étudiants.
+## Présentation
 
-Les réponses libres sont traitées par des méthodes de traitement du langage, pour lire les thèmes et les profils au-delà d'un simple tableau de synthèse.
+Ce tableau de bord exploite un questionnaire de 15 questions soumis à la 21e promotion d'ingénieurs statisticiens économistes de l'ISSEA. Il porte sur l'école, la vie de la promotion et les projets des étudiants ; 36 personnes y ont répondu.
 
-- [Voir en ligne](https://youms77.github.io/Enquete_Promo21_ISE/)
+Les réponses libres sont analysées par des méthodes de traitement automatique du langage, qui en dégagent les thèmes, le sentiment et les profils.
 
-Auteur : YOUMBI BILLONG Joël.
+## Contenu
+
+- Portrait de la promotion et traits de personnalité
+- Analyse par question
+- Thèmes et réseau de cooccurrences
+- Profils
+- Corrélations de Spearman
+
+## Consultation
+
+- [Ouvrir le tableau de bord](https://youms77.github.io/Enquete_Promo21_ISE/)
+
+## Auteur
+
+YOUMBI BILLONG Joël.

@@ -2,44 +2,43 @@
   "id": "Enquete_Promo21_ISE",
   "type": "club-session",
   "title": {
-    "fr": "Portrait d'une promotion d'ingénieurs statisticiens économistes",
+    "fr": "Portrait de la 21e promotion d'ingénieurs statisticiens économistes de l'ISSEA",
     "en": "Portrait of a class of statistician-economists"
   },
   "summary": {
-    "fr": "Tableau de bord d'un questionnaire d'opinions, avec réponses libres traitées par NLP.",
+    "fr": "Analyse d'un questionnaire d'opinions rempli par 36 étudiants, avec traitement automatique des réponses libres.",
     "en": "Dashboard of an opinion survey, with open answers processed by NLP."
   },
   "description": {
     "fr": [
-      "Que pensent réellement les élèves d'une promotion de leur école, de leurs camarades et de leur avenir ? Le tableau de bord exploite un questionnaire soumis à la 21e promotion des Ingénieurs Statisticiens Économistes de l'ISSEA, qui compte 36 étudiants.",
-      "Les réponses libres sont traitées par des méthodes de traitement du langage, pour lire les thèmes et les profils au-delà d'un simple tableau de synthèse."
+      "Ce tableau de bord exploite un questionnaire de 15 questions soumis à la 21e promotion d'ingénieurs statisticiens économistes de l'ISSEA. Il porte sur l'école, la vie de la promotion et les projets des étudiants ; 36 personnes y ont répondu.",
+      "Les réponses libres sont analysées par des méthodes de traitement automatique du langage, qui en dégagent les thèmes, le sentiment et les profils."
     ],
     "en": [
       "What do the students of one class really think about their school, their peers and their future? The dashboard analyses a survey submitted to the 21st class of statistician-economist engineers at ISSEA, a class of 36 students.",
       "Open answers are processed with natural language processing, so that themes and profiles can be read beyond a simple summary table."
     ]
   },
-  "methods": [
-    "Natural language processing",
-    "Survey analysis"
-  ],
-  "tools": [
-    "React",
-    "TypeScript"
-  ],
+  "features": {
+    "fr": [
+      "Portrait de la promotion et traits de personnalité",
+      "Analyse par question",
+      "Thèmes et réseau de cooccurrences",
+      "Profils",
+      "Corrélations de Spearman"
+    ]
+  },
+  "methods": ["Natural language processing", "Survey analysis"],
+  "tools": ["React", "TypeScript"],
   "date": "2026",
-  "authors": [
-    "YOUMBI BILLONG Joël"
-  ],
+  "authors": ["YOUMBI BILLONG Joël"],
   "role": {
     "fr": "Auteur.",
     "en": "Author."
   },
   "languages": {
     "report": [],
-    "app": [
-      "fr"
-    ]
+    "app": ["fr"]
   },
   "links": {
     "repo": "https://github.com/youms77/Enquete_Promo21_ISE",
